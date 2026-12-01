@@ -1,0 +1,108 @@
+# GWD5 Batch 1: self-contained palette; sRGB Kd; integrated faction inlays
+newmtl centipede_shell
+Kd 0.905 0.895 0.850
+
+newmtl centipede_shell_shade
+Kd 0.775 0.770 0.730
+
+newmtl centipede_faction
+Kd 0.905 0.895 0.850
+
+newmtl centipede_dark
+Kd 0.215 0.225 0.235
+
+newmtl centipede_under
+Kd 0.165 0.175 0.185
+
+newmtl centipede_fang
+Kd 0.285 0.295 0.305
+
+newmtl centipede_lens
+Kd 0.085 0.095 0.105
+
+newmtl centipede_lens_rim
+Kd 0.155 0.165 0.175
+
+newmtl centipede_lens_hi
+Kd 0.480 0.500 0.520
+
+newmtl centipede_gun_body
+Kd 0.590 0.545 0.485
+
+newmtl centipede_gun_dark
+Kd 0.245 0.250 0.260
+
+newmtl centipede_gun_core
+Kd 0.720 0.880 0.960
+
+newmtl centipede_burner_vent
+Kd 0.815 0.355 0.135
+
+newmtl centipede_gun_steel
+Kd 0.460 0.470 0.480
+
+newmtl plasma_sword_shell
+Kd 0.905 0.895 0.850
+
+newmtl plasma_sword_shade
+Kd 0.775 0.770 0.730
+
+newmtl plasma_sword_faction
+Kd 0.905 0.895 0.850
+
+newmtl plasma_sword_dark
+Kd 0.215 0.225 0.235
+
+newmtl plasma_sword_under
+Kd 0.145 0.155 0.165
+
+newmtl plasma_sword_visor
+Kd 0.085 0.095 0.105
+
+newmtl plasma_sword_steel
+Kd 0.540 0.550 0.550
+
+newmtl plasma_sword_hub
+Kd 0.620 0.630 0.610
+
+newmtl plasma_sword_pack
+Kd 0.420 0.440 0.430
+
+newmtl plasma_sword_pack_dark
+Kd 0.290 0.310 0.300
+
+newmtl glow_plasma_sword_lime
+Kd 0.850 0.910 0.200
+
+newmtl glow_plasma_sword_cyan
+Kd 0.620 0.860 0.880
+
+newmtl glow_plasma_sword_red
+Kd 0.800 0.075 0.065
+
+newmtl plasma_sword_blade
+Kd 0.840 0.850 0.840
+
+newmtl plasma_sword_blade_edge
+Kd 0.640 0.660 0.650
+
+newmtl plasma_sword_taupe
+Kd 0.590 0.545 0.485
+
+newmtl plasma_sword_gun_dark
+Kd 0.235 0.225 0.215
+
+newmtl plasma_sword_olive
+Kd 0.480 0.520 0.430
+
+newmtl glow_plasma_sword_gold
+Kd 1.000 0.790 0.015
+
+newmtl glow_plasma_sword_orange
+Kd 1.000 0.400 0.015
+
+newmtl glow_plasma_sword_core
+Kd 1.000 0.640 0.015
+
+newmtl plasma_sword_guide
+Kd 0.600 0.610 0.590

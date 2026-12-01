@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>GWD5 IsoRim Compatibility</name>
+  <author>Guldfisk5682</author>
+  <packageId>guldfisk.GWD5IsoRimCompat</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Peren.IsoRim17</packageId>
+      <displayName>IsoRim Waylith</displayName>
+    </li>
+    <li>
+      <packageId>fxz.glitterworlddestroyer.mk5</packageId>
+      <displayName>Glitterworld Destroyer 5 - Mechanoid Addon</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Peren.IsoRim17</li>
+    <li>fxz.glitterworlddestroyer.mk5</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+    <li>guldfisk.BetterIsoRimMechModel</li>
+  </loadAfter>
+  <description>Vanilla-faithful 3D models for Glitterworld Destroyer 5 (mechanoids, weapons, apparel, and core buildings) built for IsoRim Waylith 1.7.</description>
+</ModMetaData>

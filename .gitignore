@@ -1,0 +1,8 @@
+# Local workspace tools, scripts, renders, references, audit outputs
+.local/
+*.blend
+*.blend1
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,66 @@
+# GWD5 Batch 1: self-contained palette; sRGB Kd; integrated faction inlays
+newmtl marine_lancer_shell
+Kd 0.905 0.895 0.850
+
+newmtl marine_lancer_shade
+Kd 0.775 0.770 0.730
+
+newmtl marine_lancer_faction
+Kd 0.905 0.895 0.850
+
+newmtl marine_lancer_dark
+Kd 0.215 0.225 0.235
+
+newmtl marine_lancer_under
+Kd 0.145 0.155 0.165
+
+newmtl marine_lancer_visor
+Kd 0.085 0.095 0.105
+
+newmtl marine_lancer_steel
+Kd 0.540 0.550 0.550
+
+newmtl marine_lancer_hub
+Kd 0.620 0.630 0.610
+
+newmtl marine_lancer_pack
+Kd 0.420 0.440 0.430
+
+newmtl marine_lancer_pack_dark
+Kd 0.290 0.310 0.300
+
+newmtl glow_marine_lancer_lime
+Kd 0.850 0.910 0.200
+
+newmtl glow_marine_lancer_cyan
+Kd 0.620 0.860 0.880
+
+newmtl glow_marine_lancer_red
+Kd 0.800 0.075 0.065
+
+newmtl marine_lancer_blade
+Kd 0.840 0.850 0.840
+
+newmtl marine_lancer_blade_edge
+Kd 0.640 0.660 0.650
+
+newmtl marine_lancer_taupe
+Kd 0.590 0.545 0.485
+
+newmtl marine_lancer_gun_dark
+Kd 0.235 0.225 0.215
+
+newmtl marine_lancer_olive
+Kd 0.480 0.520 0.430
+
+newmtl glow_marine_lancer_gold
+Kd 1.000 0.790 0.015
+
+newmtl glow_marine_lancer_orange
+Kd 1.000 0.400 0.015
+
+newmtl glow_marine_lancer_core
+Kd 1.000 0.640 0.015
+
+newmtl marine_lancer_guide
+Kd 0.600 0.610 0.590

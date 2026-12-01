@@ -1,0 +1,66 @@
+# GWD5 Batch 1: self-contained palette; sRGB Kd; integrated faction inlays
+newmtl recon_scyther_shell
+Kd 0.905 0.895 0.850
+
+newmtl recon_scyther_shade
+Kd 0.775 0.770 0.730
+
+newmtl recon_scyther_faction
+Kd 0.905 0.895 0.850
+
+newmtl recon_scyther_dark
+Kd 0.215 0.225 0.235
+
+newmtl recon_scyther_under
+Kd 0.145 0.155 0.165
+
+newmtl recon_scyther_visor
+Kd 0.085 0.095 0.105
+
+newmtl recon_scyther_steel
+Kd 0.540 0.550 0.550
+
+newmtl recon_scyther_hub
+Kd 0.620 0.630 0.610
+
+newmtl recon_scyther_pack
+Kd 0.420 0.440 0.430
+
+newmtl recon_scyther_pack_dark
+Kd 0.290 0.310 0.300
+
+newmtl glow_recon_scyther_lime
+Kd 0.850 0.910 0.200
+
+newmtl glow_recon_scyther_cyan
+Kd 0.620 0.860 0.880
+
+newmtl glow_recon_scyther_red
+Kd 0.800 0.075 0.065
+
+newmtl recon_scyther_blade
+Kd 0.840 0.850 0.840
+
+newmtl recon_scyther_blade_edge
+Kd 0.640 0.660 0.650
+
+newmtl recon_scyther_taupe
+Kd 0.590 0.545 0.485
+
+newmtl recon_scyther_gun_dark
+Kd 0.235 0.225 0.215
+
+newmtl recon_scyther_olive
+Kd 0.480 0.520 0.430
+
+newmtl glow_recon_scyther_gold
+Kd 1.000 0.790 0.015
+
+newmtl glow_recon_scyther_orange
+Kd 1.000 0.400 0.015
+
+newmtl glow_recon_scyther_core
+Kd 1.000 0.640 0.015
+
+newmtl recon_scyther_guide
+Kd 0.600 0.610 0.590

@@ -1,0 +1,78 @@
+# Batch 2 fixed noir palette; no faction tint; sRGB Kd.
+newmtl noir_shell
+Kd 0.620 0.630 0.560
+
+newmtl noir_shade
+Kd 0.490 0.510 0.440
+
+newmtl noir_dark
+Kd 0.170 0.170 0.190
+
+newmtl noir_under
+Kd 0.120 0.120 0.140
+
+newmtl noir_visor
+Kd 0.080 0.080 0.090
+
+newmtl noir_cloth
+Kd 0.140 0.140 0.160
+
+newmtl noir_trim
+Kd 0.220 0.220 0.250
+
+newmtl noir_lining
+Kd 0.290 0.290 0.310
+
+newmtl noir_hat
+Kd 0.140 0.140 0.160
+
+newmtl noir_band
+Kd 0.340 0.340 0.360
+
+newmtl noir_leather
+Kd 0.380 0.220 0.120
+
+newmtl noir_brass
+Kd 0.720 0.580 0.240
+
+newmtl noir_steel
+Kd 0.680 0.700 0.690
+
+newmtl noir_blade
+Kd 0.810 0.830 0.820
+
+newmtl noir_blade_edge
+Kd 0.380 0.410 0.400
+
+newmtl noir_pack
+Kd 0.470 0.490 0.480
+
+newmtl noir_pack_dark
+Kd 0.290 0.310 0.300
+
+newmtl glow_noir_cyan
+Kd 0.440 0.760 0.800
+
+newmtl glow_noir_white
+Kd 0.910 0.930 0.910
+
+newmtl glow_noir_yellow
+Kd 0.870 0.820 0.200
+
+newmtl glow_noir_red
+Kd 0.860 0.170 0.130
+
+newmtl noir_flower
+Kd 0.940 0.950 0.900
+
+newmtl noir_stem
+Kd 0.280 0.380 0.140
+
+newmtl noir_gun_body
+Kd 0.470 0.450 0.390
+
+newmtl noir_gun_dark
+Kd 0.200 0.210 0.220
+
+newmtl noir_gun_steel
+Kd 0.490 0.510 0.500

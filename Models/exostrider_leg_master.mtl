@@ -1,0 +1,12 @@
+# Batch 9 / matte GWD5 Exostrider and vertical pillar
+newmtl exo_armor
+Kd 0.761 0.765 0.710
+
+newmtl exo_edge
+Kd 0.682 0.686 0.631
+
+newmtl exo_high
+Kd 0.831 0.831 0.792
+
+newmtl exo_dark
+Kd 0.204 0.216 0.235

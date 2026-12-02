@@ -1,0 +1,21 @@
+# Batch 9 / matte GWD5 Exostrider and vertical pillar
+newmtl exo_dark
+Kd 0.204 0.216 0.235
+
+newmtl exo_steel
+Kd 0.333 0.349 0.376
+
+newmtl exo_recess
+Kd 0.125 0.137 0.157
+
+newmtl exo_bronze
+Kd 0.557 0.498 0.431
+
+newmtl exo_bronze_dark
+Kd 0.447 0.392 0.337
+
+newmtl exo_bronze_high
+Kd 0.682 0.631 0.553
+
+newmtl glow_styx
+Kd 0.933 0.416 0.102

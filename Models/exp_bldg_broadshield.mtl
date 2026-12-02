@@ -1,0 +1,48 @@
+# Original Batch 11 architecture. Matte sRGB Kd only.
+newmtl ivory
+Kd 0.875 0.878 0.831
+
+newmtl shade
+Kd 0.749 0.761 0.710
+
+newmtl edge
+Kd 0.616 0.678 0.612
+
+newmtl sage
+Kd 0.451 0.494 0.420
+
+newmtl steel
+Kd 0.408 0.431 0.439
+
+newmtl slate
+Kd 0.298 0.314 0.318
+
+newmtl charcoal
+Kd 0.200 0.212 0.224
+
+newmtl recess
+Kd 0.133 0.157 0.173
+
+newmtl taupe
+Kd 0.467 0.478 0.408
+
+newmtl gold
+Kd 0.835 0.808 0.271
+
+newmtl eye
+Kd 0.957 0.933 0.576
+
+newmtl cyan
+Kd 0.341 0.600 0.682
+
+newmtl screen
+Kd 0.208 0.298 0.345
+
+newmtl bronze
+Kd 0.659 0.584 0.412
+
+newmtl orange
+Kd 0.757 0.431 0.271
+
+newmtl red
+Kd 0.616 0.282 0.200

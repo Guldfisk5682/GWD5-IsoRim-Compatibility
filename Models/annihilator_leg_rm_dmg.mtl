@@ -1,0 +1,57 @@
+# Batch 5 Player palette; world-cell scale. Damage uses original GWD5 corrosion UV crop.
+newmtl armor
+Kd 0.900 0.890 0.860
+
+newmtl armor_hi
+Kd 0.980 0.980 0.960
+
+newmtl armor_edge
+Kd 0.690 0.700 0.690
+
+newmtl armor_shade
+Kd 0.560 0.580 0.580
+
+newmtl steel
+Kd 0.320 0.340 0.350
+
+newmtl steel_hi
+Kd 0.470 0.490 0.500
+
+newmtl dark
+Kd 0.190 0.205 0.215
+
+newmtl under
+Kd 0.125 0.140 0.150
+
+newmtl recess
+Kd 0.065 0.075 0.080
+
+newmtl lens
+Kd 0.105 0.120 0.125
+
+newmtl lens_glint
+Kd 0.290 0.330 0.340
+
+newmtl glow_energy
+Kd 0.110 0.910 1.000
+
+newmtl bronze
+Kd 0.590 0.520 0.450
+
+newmtl bronze_edge
+Kd 0.400 0.350 0.310
+
+newmtl capacitor
+Kd 0.810 0.830 0.810
+
+newmtl rust
+Kd 0.340 0.180 0.105
+
+newmtl scorch
+Kd 0.180 0.150 0.125
+
+newmtl chip
+Kd 0.440 0.420 0.360
+
+newmtl glow_dead
+Kd 0.700 0.120 0.065

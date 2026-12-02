@@ -179,6 +179,48 @@
             <smoothShading>true</smoothShading>
           </value>
         </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Annihilator"]</xpath>
+          <value>
+            <thingDef>Mech_Annihilator</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_AnnihilatorCharge"]</xpath>
+          <value>
+            <thingDef>Turret_Annihilator_Charge</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_AnnihilatorArc"]</xpath>
+          <value>
+            <thingDef>Turret_Annihilator_Arc</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_AnnihilatorBlueprint"]</xpath>
+          <value>
+            <thingDef>PlayerBuilding_Annihilator</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_AnnihilatorCorpse"]</xpath>
+          <value>
+            <thingDef>AnnihilatorCorpse</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_AnnihilatorCorpseAncient"]</xpath>
+          <value>
+            <thingDef>AnnihilatorCorpse_Ancient</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
       </operations>
     </apply>
   </Operation>

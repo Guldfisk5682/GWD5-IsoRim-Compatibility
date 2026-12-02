@@ -1,0 +1,36 @@
+# Batch 6 fixed charcoal / silver. No stuff tint. glow_* is native unlit material.
+newmtl gd_charcoal
+Kd 0.133 0.141 0.157
+
+newmtl gd_cloth
+Kd 0.165 0.176 0.196
+
+newmtl gd_fold
+Kd 0.188 0.204 0.227
+
+newmtl gd_shadow
+Kd 0.090 0.102 0.118
+
+newmtl gd_lining
+Kd 0.239 0.255 0.278
+
+newmtl gd_brocade
+Kd 0.333 0.353 0.384
+
+newmtl gd_silver
+Kd 0.773 0.788 0.808
+
+newmtl gd_metal
+Kd 0.863 0.878 0.902
+
+newmtl gd_groove
+Kd 0.455 0.490 0.537
+
+newmtl gd_strap
+Kd 0.255 0.282 0.318
+
+newmtl glow_gd_scroll
+Kd 0.925 0.937 0.961
+
+newmtl glow_gd_gold
+Kd 0.910 0.863 0.290

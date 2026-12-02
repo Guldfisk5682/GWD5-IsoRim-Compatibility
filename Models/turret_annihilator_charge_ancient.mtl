@@ -1,0 +1,57 @@
+# Batch 5 Ancient palette; crimson energy, weathered olive armor.
+newmtl armor
+Kd 0.650 0.670 0.560
+
+newmtl armor_hi
+Kd 0.780 0.790 0.660
+
+newmtl armor_edge
+Kd 0.480 0.500 0.410
+
+newmtl armor_shade
+Kd 0.390 0.410 0.340
+
+newmtl steel
+Kd 0.280 0.290 0.260
+
+newmtl steel_hi
+Kd 0.410 0.420 0.350
+
+newmtl dark
+Kd 0.190 0.205 0.215
+
+newmtl under
+Kd 0.125 0.140 0.150
+
+newmtl recess
+Kd 0.065 0.075 0.080
+
+newmtl lens
+Kd 0.105 0.120 0.125
+
+newmtl lens_glint
+Kd 0.290 0.330 0.340
+
+newmtl glow_energy
+Kd 0.220 0.847 0.933
+
+newmtl bronze
+Kd 0.590 0.520 0.450
+
+newmtl bronze_edge
+Kd 0.400 0.350 0.310
+
+newmtl capacitor
+Kd 0.810 0.830 0.810
+
+newmtl rust
+Kd 0.340 0.180 0.105
+
+newmtl scorch
+Kd 0.180 0.150 0.125
+
+newmtl chip
+Kd 0.390 0.330 0.240
+
+newmtl glow_dead
+Kd 0.700 0.120 0.065

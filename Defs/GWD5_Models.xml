@@ -662,4 +662,40 @@
     <rotation>-18</rotation>
     <layFlat>true</layFlat>
   </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Annihilator</defName>
+    <model>Models/annihilator_assembled.obj</model>
+    <scale>1</scale>
+    <mech>true</mech>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_AnnihilatorCharge</defName>
+    <model>Models/turret_annihilator_charge.obj</model>
+    <scale>1</scale>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_AnnihilatorArc</defName>
+    <model>Models/turret_annihilator_arc.obj</model>
+    <scale>1</scale>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_AnnihilatorBlueprint</defName>
+    <model>Models/annihilator_assembled.obj</model>
+    <scale>1</scale>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_AnnihilatorCorpse</defName>
+    <model>Models/annihilator_corpse.obj</model>
+    <scale>1</scale>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_AnnihilatorCorpseAncient</defName>
+    <model>Models/annihilator_corpse_ancient.obj</model>
+    <scale>1</scale>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
 </Defs>

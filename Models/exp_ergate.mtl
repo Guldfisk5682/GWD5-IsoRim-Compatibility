@@ -1,0 +1,57 @@
+# Batch10B v3: rounded ivory, charcoal, slate collars, crimson thermal caps; no emissive materials.
+newmtl exp_ergate_shell
+Kd 0.925 0.922 0.894
+
+newmtl exp_ergate_shade
+Kd 0.855 0.847 0.808
+
+newmtl exp_ergate_faction
+Kd 0.925 0.922 0.894
+
+newmtl exp_ergate_dark
+Kd 0.169 0.180 0.200
+
+newmtl exp_ergate_under
+Kd 0.115 0.127 0.143
+
+newmtl exp_ergate_steel
+Kd 0.290 0.320 0.340
+
+newmtl exp_ergate_rim
+Kd 0.200 0.230 0.250
+
+newmtl exp_ergate_lens
+Kd 0.040 0.047 0.055
+
+newmtl exp_ergate_lens_hi
+Kd 0.340 0.380 0.410
+
+newmtl exp_ergate_thermal
+Kd 0.880 0.240 0.080
+
+newmtl exp_ergate_amber
+Kd 0.886 0.533 0.125
+
+newmtl exp_ergate_jointcyan
+Kd 0.380 0.560 0.580
+
+newmtl exp_ergate_taupe
+Kd 0.570 0.510 0.450
+
+newmtl exp_ergate_guntrim
+Kd 0.400 0.350 0.300
+
+newmtl exp_ergate_gunsteel
+Kd 0.420 0.460 0.480
+
+newmtl exp_ergate_chargeglass
+Kd 0.360 0.620 0.700
+
+newmtl exp_ergate_slate
+Kd 0.380 0.410 0.430
+
+newmtl exp_ergate_slate_edge
+Kd 0.520 0.550 0.550
+
+newmtl exp_ergate_amber_edge
+Kd 0.670 0.350 0.090

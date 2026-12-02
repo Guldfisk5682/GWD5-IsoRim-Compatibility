@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="IsoRimPackGate.PatchOperation_IfIsoRimApi">
+    <minVersion>69</minVersion>
+    <apply Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_Mech_BayonetHermitCrab"]</xpath>
+          <value>
+            <thingDef>Mech_BayonetHermitCrab</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_Mech_GrenadierPikeman"]</xpath>
+          <value>
+            <thingDef>Mech_GrenadierPikeman</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_Mech_LegionHermitCrab"]</xpath>
+          <value>
+            <thingDef>Mech_LegionHermitCrab</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_ConstructionLegionHermitCrab"]</xpath>
+          <value>
+            <thingDef>QCWF_ConstructionLegionHermitCrab</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_Mech_KnightLegionary"]</xpath>
+          <value>
+            <thingDef>Mech_KnightLegionary</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_Mech_Notircopa"]</xpath>
+          <value>
+            <thingDef>Mech_Notircopa</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_Mech_PhoenixTesseron"]</xpath>
+          <value>
+            <thingDef>Mech_PhoenixTesseron</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_Mech_PitTruck"]</xpath>
+          <value>
+            <thingDef>Mech_PitTruck</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_BigSniper"]</xpath>
+          <value>
+            <thingDef>BigSniper</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_DeathRays"]</xpath>
+          <value>
+            <thingDef>DeathRays</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_QCWF_IceAge"]</xpath>
+          <value>
+            <thingDef>QCWF_IceAge</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_QCWFNailgun"]</xpath>
+          <value>
+            <thingDef>QCWFNailgun</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_Mech_BlackScyther_player"]</xpath>
+          <value>
+            <thingDef>Mech_BlackScyther_player</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_Mech_BlackLancer_player"]</xpath>
+          <value>
+            <thingDef>Mech_BlackLancer_player</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_Mech_BlackLegionary_player"]</xpath>
+          <value>
+            <thingDef>Mech_BlackLegionary_player</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_Mech_BlackTesseron_player"]</xpath>
+          <value>
+            <thingDef>Mech_BlackTesseron_player</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_Mech_BlackNotircopa"]</xpath>
+          <value>
+            <thingDef>Mech_BlackNotircopa</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_QCWF_Gun_HighChargeLance"]</xpath>
+          <value>
+            <thingDef>QCWF_Gun_HighChargeLance</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_QCWF_NailgunBlack"]</xpath>
+          <value>
+            <thingDef>QCWF_NailgunBlack</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Exp10A_QCWF_BlackCane"]</xpath>
+          <value>
+            <thingDef>QCWF_BlackCane</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Expanded_Ergate"]</xpath>
+          <value>
+            <thingDef>Mech_Ergate</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Expanded_March"]</xpath>
+          <value>
+            <thingDef>Mech_march</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Expanded_Tyrant"]</xpath>
+          <value>
+            <thingDef>Mech_tyrant</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Expanded_BuildingDestroyer"]</xpath>
+          <value>
+            <thingDef>Gun_BuildingDestroyer</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Expanded_MarchingDestroyerCannon"]</xpath>
+          <value>
+            <thingDef>QCWF_MarchingDestroyerCannon</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+      </operations>
+    </apply>
+  </Operation>
+</Patch>

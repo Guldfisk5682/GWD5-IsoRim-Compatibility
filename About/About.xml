@@ -25,9 +25,10 @@
     <li>brrainz.harmony</li>
     <li>Peren.IsoRim17</li>
     <li>fxz.glitterworlddestroyer.mk5</li>
+    <li>qiuci.GD5.Expansion</li>
     <li>Ludeon.RimWorld.Biotech</li>
     <li>Ludeon.RimWorld.Odyssey</li>
     <li>guldfisk.BetterIsoRimMechModel</li>
   </loadAfter>
-  <description>Vanilla-faithful 3D models for Glitterworld Destroyer 5 (mechanoids, weapons, apparel, and core buildings) built for IsoRim Waylith 1.7.</description>
+  <description>Vanilla-faithful 3D models for Glitterworld Destroyer 5 (mechanoids, weapons, apparel, core buildings, and optional GWD5 Expansion support) built for IsoRim Waylith 1.7.</description>
 </ModMetaData>

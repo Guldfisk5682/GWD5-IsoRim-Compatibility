@@ -1,0 +1,25 @@
+# IsoRim MechModel: exp_notircopa_anchor
+mtllib exp_notircopa_palette.mtl
+o exp_notircopa_anchor
+v -0.012000 0.946225 0.062000
+v -0.012000 0.970225 0.062000
+v -0.012000 0.946225 0.038000
+v -0.012000 0.970225 0.038000
+v 0.012000 0.946225 0.062000
+v 0.012000 0.970225 0.062000
+v 0.012000 0.946225 0.038000
+v 0.012000 0.970225 0.038000
+s 1
+usemtl exp_notircopa_under
+f 2 3 1
+f 3 5 1
+f 1 6 2
+f 4 7 3
+f 3 2 4
+f 2 8 4
+f 1 5 6
+f 6 5 7
+f 2 6 8
+f 3 7 5
+f 4 8 7
+f 7 8 6

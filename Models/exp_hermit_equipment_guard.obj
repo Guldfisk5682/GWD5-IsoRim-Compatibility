@@ -1,0 +1,25 @@
+# IsoRim MechModel: exp_hermit_equipment_guard
+mtllib exp_hermit_palette.mtl
+o exp_hermit_equipment_guard
+v -0.011000 0.179000 -0.289000
+v -0.011000 0.201000 -0.289000
+v -0.011000 0.179000 -0.311000
+v -0.011000 0.201000 -0.311000
+v 0.011000 0.179000 -0.289000
+v 0.011000 0.201000 -0.289000
+v 0.011000 0.179000 -0.311000
+v 0.011000 0.201000 -0.311000
+s 1
+usemtl exp_hermit_under
+f 2 3 1
+f 3 5 1
+f 1 6 2
+f 4 7 3
+f 3 2 4
+f 2 8 4
+f 1 5 6
+f 6 5 7
+f 2 6 8
+f 3 7 5
+f 4 8 7
+f 7 8 6

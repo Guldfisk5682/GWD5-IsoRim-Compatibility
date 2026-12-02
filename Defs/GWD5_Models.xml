@@ -133,7 +133,6 @@
     <rotation>-18</rotation>
     <layFlat>true</layFlat>
   </IsoRim.ModelDef>
-
   <IsoRim.ModelDef>
     <defName>R3D_GWD5_BlackMilitor</defName>
     <model>Models/black_militor_body.obj</model>
@@ -334,6 +333,332 @@
   <IsoRim.ModelDef>
     <defName>R3D_GWD5_FloatingCannon_Inferno</defName>
     <model>Models/floating_cannon_inferno.obj</model>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Observer</defName>
+    <model>Models/observer_anchor.obj</model>
+    <mech>true</mech>
+    <outlineMinSize>0.02</outlineMinSize>
+    <factionMaterials>
+      <li>observer_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/observer_body.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/observer_cowl.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>observer_body</parent>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_ArchoHunter</defName>
+    <model>Models/archo_hunter_anchor.obj</model>
+    <mech>true</mech>
+    <outlineMinSize>0.02</outlineMinSize>
+    <mechParts>
+      <li>
+        <model>Models/archo_hunter_cradle.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/archo_hunter_core.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>archo_hunter_cradle</parent>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Firefly</defName>
+    <model>Models/firefly_anchor.obj</model>
+    <mech>true</mech>
+    <outlineMinSize>0.02</outlineMinSize>
+    <factionMaterials>
+      <li>firefly_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/firefly_abdomen.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/firefly_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>firefly_abdomen</parent>
+      </li>
+      <li>
+        <model>Models/firefly_thorax.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>firefly_abdomen</parent>
+      </li>
+      <li>
+        <model>Models/firefly_collar.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>firefly_abdomen</parent>
+      </li>
+      <li>
+        <model>Models/firefly_leg_-1_0.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>firefly_abdomen</parent>
+      </li>
+      <li>
+        <model>Models/firefly_leg_-1_1.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>firefly_abdomen</parent>
+      </li>
+      <li>
+        <model>Models/firefly_leg_-1_2.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>firefly_abdomen</parent>
+      </li>
+      <li>
+        <model>Models/firefly_leg_1_0.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>firefly_abdomen</parent>
+      </li>
+      <li>
+        <model>Models/firefly_leg_1_1.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>firefly_abdomen</parent>
+      </li>
+      <li>
+        <model>Models/firefly_leg_1_2.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>firefly_abdomen</parent>
+      </li>
+      <li>
+        <model>Models/firefly_wing_-1.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>firefly_abdomen</parent>
+      </li>
+      <li>
+        <model>Models/firefly_wing_1.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>firefly_abdomen</parent>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Mosquito</defName>
+    <model>Models/mosquito_anchor.obj</model>
+    <mech>true</mech>
+    <outlineMinSize>0.02</outlineMinSize>
+    <factionMaterials>
+      <li>mosquito_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/mosquito_nose.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/mosquito_torso.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_intake_-1.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_claw_-1_0.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_claw_-1_1.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_claw_-1_2.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_intake_1.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_claw_1_0.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_claw_1_1.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_claw_1_2.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_tail_plate_0.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_tail_plate_1.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_tail_plate_2.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_exhaust.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_wing_-1_0.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_wing_-1_1.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_wing_1_0.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+      <li>
+        <model>Models/mosquito_wing_1_1.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>mosquito_nose</parent>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_CataphractCentipede</defName>
+    <model>Models/cataphract_centipede_anchor.obj</model>
+    <mech>true</mech>
+    <scale>2.66666667</scale>
+    <stride>0.8</stride>
+    <factionMaterials>
+      <li>cataphract_centipede_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/cataphract_centipede_body.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_seg2.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>cataphract_centipede_body</parent>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_seg3.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>cataphract_centipede_body</parent>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_seg4.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>cataphract_centipede_body</parent>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_seg5.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>cataphract_centipede_body</parent>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_seg6.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>cataphract_centipede_body</parent>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>cataphract_centipede_body</parent>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_bridge.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>cataphract_centipede_body</parent>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_weapon_fy.obj</model>
+        <motion>weapon</motion>
+        <pivot>(1.025, 0.87, 0.2)</pivot>
+        <parent>cataphract_centipede_body</parent>
+        <weapon>CataphractCentipede_FY</weapon>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_weapon_sr.obj</model>
+        <motion>weapon</motion>
+        <pivot>(1.025, 0.87, 0.2)</pivot>
+        <parent>cataphract_centipede_body</parent>
+        <weapon>CataphractCentipede_SR</weapon>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_CataphractCentipede_FY</defName>
+    <model>Models/weapon_cataphract_fy.obj</model>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_CataphractCentipede_SR</defName>
+    <model>Models/weapon_cataphract_sr.obj</model>
     <rotation>-18</rotation>
     <layFlat>true</layFlat>
   </IsoRim.ModelDef>

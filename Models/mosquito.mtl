@@ -1,0 +1,18 @@
+# Batch 3A original GWD5 sprite palette; no external textures
+newmtl mosquito_shell
+Kd 0.900 0.890 0.860
+
+newmtl mosquito_shade
+Kd 0.710 0.720 0.690
+
+newmtl mosquito_dark
+Kd 0.190 0.200 0.200
+
+newmtl mosquito_lens
+Kd 0.085 0.095 0.095
+
+newmtl mosquito_rim
+Kd 0.300 0.320 0.300
+
+newmtl mosquito_faction
+Kd 0.900 0.890 0.860

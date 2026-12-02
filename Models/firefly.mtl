@@ -1,0 +1,24 @@
+# Batch 3A original GWD5 sprite palette; no external textures
+newmtl firefly_shell
+Kd 0.900 0.890 0.860
+
+newmtl firefly_shade
+Kd 0.710 0.720 0.690
+
+newmtl firefly_dark
+Kd 0.190 0.200 0.200
+
+newmtl firefly_lens
+Kd 0.085 0.095 0.095
+
+newmtl firefly_rim
+Kd 0.300 0.320 0.300
+
+newmtl firefly_faction
+Kd 0.580 0.660 0.460
+
+newmtl firefly_grid
+Kd 0.250 0.310 0.200
+
+newmtl firefly_lens_hi
+Kd 0.290 0.315 0.310

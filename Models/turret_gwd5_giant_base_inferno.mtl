@@ -1,0 +1,63 @@
+# Batch 7 original GWD5 turret kit; +X turret forward, +Y OBJ up.
+newmtl g7_ivory
+Kd 0.847 0.839 0.800
+
+newmtl g7_edge
+Kd 0.769 0.761 0.714
+
+newmtl g7_olive
+Kd 0.667 0.655 0.604
+
+newmtl g7_steel
+Kd 0.322 0.337 0.361
+
+newmtl g7_dark
+Kd 0.212 0.224 0.243
+
+newmtl g7_recess
+Kd 0.090 0.100 0.120
+
+newmtl g7_taupe
+Kd 0.557 0.498 0.439
+
+newmtl g7_taupe_dark
+Kd 0.451 0.400 0.353
+
+newmtl g7_taupe_light
+Kd 0.718 0.682 0.627
+
+newmtl g7_blue
+Kd 0.190 0.260 0.330
+
+newmtl g7_blue_hi
+Kd 0.310 0.380 0.450
+
+newmtl g7_navy
+Kd 0.130 0.180 0.250
+
+newmtl g7_brass
+Kd 0.580 0.450 0.260
+
+newmtl g7_scorch
+Kd 0.210 0.190 0.160
+
+newmtl g7_rust
+Kd 0.380 0.290 0.220
+
+newmtl g7_ice
+Kd 0.659 0.722 0.753
+
+newmtl g7_ice_channel
+Kd 0.616 0.714 0.769
+
+newmtl g7_amber
+Kd 0.640 0.520 0.340
+
+newmtl g7_red
+Kd 0.500 0.230 0.220
+
+newmtl g7_crimson
+Kd 0.370 0.190 0.180
+
+newmtl g7_lens
+Kd 0.150 0.190 0.220

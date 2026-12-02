@@ -1,0 +1,93 @@
+# GWD5 Batch 8 v2: matte vanilla pale warm grey-white. Muted sprite-faithful accents; no emissive building materials.
+newmtl armor
+Kd 0.847 0.839 0.800
+
+newmtl armor_shade
+Kd 0.776 0.769 0.722
+
+newmtl steel
+Kd 0.369 0.384 0.408
+
+newmtl dark
+Kd 0.231 0.243 0.259
+
+newmtl recess
+Kd 0.286 0.298 0.314
+
+newmtl lining
+Kd 0.333 0.349 0.325
+
+newmtl olive
+Kd 0.776 0.769 0.722
+
+newmtl olive_light
+Kd 0.847 0.839 0.800
+
+newmtl olive_shade
+Kd 0.671 0.659 0.608
+
+newmtl bronze
+Kd 0.592 0.525 0.361
+
+newmtl bronze_dark
+Kd 0.443 0.408 0.310
+
+newmtl archo_olive
+Kd 0.647 0.647 0.545
+
+newmtl screen
+Kd 0.306 0.349 0.341
+
+newmtl telemetry_blue
+Kd 0.510 0.604 0.639
+
+newmtl pale_ice
+Kd 0.706 0.769 0.800
+
+newmtl etch_yellow
+Kd 0.737 0.729 0.482
+
+newmtl emblem_gold
+Kd 0.769 0.745 0.451
+
+newmtl neutral_indicator
+Kd 0.718 0.690 0.486
+
+newmtl indicator_red
+Kd 0.604 0.396 0.376
+
+newmtl indicator_green
+Kd 0.451 0.565 0.431
+
+newmtl slit_red
+Kd 0.471 0.349 0.329
+
+newmtl plasma_amber
+Kd 0.788 0.569 0.302
+
+newmtl plasma_highlight
+Kd 0.835 0.631 0.349
+
+newmtl deck_silver
+Kd 0.722 0.714 0.682
+
+newmtl deck_shade
+Kd 0.635 0.627 0.596
+
+newmtl hex_pad
+Kd 0.408 0.420 0.408
+
+newmtl hex_pad_face
+Kd 0.486 0.498 0.475
+
+newmtl coil_metal
+Kd 0.608 0.616 0.592
+
+newmtl coil_highlight
+Kd 0.761 0.761 0.725
+
+newmtl rib_steel
+Kd 0.553 0.561 0.545
+
+newmtl receiver_gray
+Kd 0.604 0.612 0.600

@@ -847,4 +847,35 @@
     <rotation>-18</rotation>
     <layFlat>true</layFlat>
   </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Expanded_ExostriderPlayer</defName>
+    <model>Models/exp_exostrider_player_hull.obj</model>
+    <scale>1</scale>
+    <builtFor>(9, 9)</builtFor>
+    <ignoreRotation>true</ignoreRotation>
+    <topModel>Models/exostrider_cannon_main.obj</topModel>
+    <topHeight>4.64</topHeight>
+    <byState>
+      <li>
+        <state>gwd5_exostrider_wounded</state>
+        <model>Models/exp_exostrider_player_hull_wounded.obj</model>
+      </li>
+    </byState>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Expanded_ExostriderMainPlayer</defName>
+    <model>Models/exostrider_cannon_main.obj</model>
+    <scale>1</scale>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+    <overArt>true</overArt>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Expanded_ExostriderSubPlayer</defName>
+    <model>Models/exostrider_cannon_sub.obj</model>
+    <scale>1</scale>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+    <overArt>true</overArt>
+  </IsoRim.ModelDef>
 </Defs>

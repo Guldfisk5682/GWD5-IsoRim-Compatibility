@@ -1,0 +1,33 @@
+# Batch 11 / ivory-white player GWD5 Exostrider
+newmtl exo_armor
+Kd 0.933 0.933 0.922
+
+newmtl exo_edge
+Kd 0.847 0.851 0.839
+
+newmtl exo_high
+Kd 0.976 0.976 0.969
+
+newmtl exo_dark
+Kd 0.184 0.196 0.212
+
+newmtl exo_steel
+Kd 0.345 0.361 0.384
+
+newmtl exo_recess
+Kd 0.106 0.118 0.133
+
+newmtl exo_lens
+Kd 0.067 0.075 0.086
+
+newmtl exo_glint
+Kd 0.482 0.506 0.522
+
+newmtl exo_rust
+Kd 0.455 0.376 0.302
+
+newmtl exo_scorch
+Kd 0.318 0.278 0.243
+
+newmtl glow_thermal
+Kd 0.880 0.220 0.140

@@ -179,6 +179,27 @@
             <smoothShading>true</smoothShading>
           </value>
         </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Expanded_ExostriderPlayer"]</xpath>
+          <value>
+            <thingDef>QCWF_ExostriderPlayer</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Expanded_ExostriderMainPlayer"]</xpath>
+          <value>
+            <thingDef>Artillery_ExostriderPlayer</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Expanded_ExostriderSubPlayer"]</xpath>
+          <value>
+            <thingDef>Artillery_Exostrider_SubPlayer</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
       </operations>
     </apply>
   </Operation>

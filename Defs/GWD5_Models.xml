@@ -637,14 +637,14 @@
       <li>
         <model>Models/cataphract_centipede_weapon_fy.obj</model>
         <motion>weapon</motion>
-        <pivot>(1.025, 0.87, 0.2)</pivot>
+        <pivot>(0.92, 0.87, 0.2)</pivot>
         <parent>cataphract_centipede_body</parent>
         <weapon>CataphractCentipede_FY</weapon>
       </li>
       <li>
         <model>Models/cataphract_centipede_weapon_sr.obj</model>
         <motion>weapon</motion>
-        <pivot>(1.025, 0.87, 0.2)</pivot>
+        <pivot>(0.92, 0.87, 0.2)</pivot>
         <parent>cataphract_centipede_body</parent>
         <weapon>CataphractCentipede_SR</weapon>
       </li>

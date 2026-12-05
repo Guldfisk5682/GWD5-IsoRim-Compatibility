@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<operations>
+  <li Class="PatchOperationAdd">
+    <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Observer"]</xpath>
+    <value>
+      <thingDef>Mech_Observer</thingDef>
+      <smoothShading>true</smoothShading>
+    </value>
+  </li>
+  <li Class="PatchOperationAdd">
+    <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_ArchoHunter"]</xpath>
+    <value>
+      <thingDef>Drone_ArchoHunter</thingDef>
+      <smoothShading>true</smoothShading>
+    </value>
+  </li>
+  <li Class="PatchOperationAdd">
+    <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Firefly"]</xpath>
+    <value>
+      <thingDef>Mech_Firefly</thingDef>
+      <smoothShading>true</smoothShading>
+    </value>
+  </li>
+  <li Class="PatchOperationAdd">
+    <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Mosquito"]</xpath>
+    <value>
+      <thingDef>Mech_Mosquito</thingDef>
+      <smoothShading>true</smoothShading>
+    </value>
+  </li>
+</operations>

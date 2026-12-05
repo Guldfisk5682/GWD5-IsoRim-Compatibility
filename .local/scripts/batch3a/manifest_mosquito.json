@@ -1,0 +1,615 @@
+{
+  "name": "mosquito",
+  "label": "Mosquito",
+  "thingDef": "Mech_Mosquito",
+  "defName": "R3D_GWD5_Mosquito",
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "mosquito.mtl",
+  "body": "Models/mosquito_anchor.obj",
+  "parts": [
+    {
+      "model": "Models/mosquito_nose.obj",
+      "motion": "upper",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Models/mosquito_torso.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_intake_-1.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_claw_-1_0.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_claw_-1_1.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_claw_-1_2.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_intake_1.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_claw_1_0.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_claw_1_1.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_claw_1_2.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_tail_plate_0.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_tail_plate_1.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_tail_plate_2.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_exhaust.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_wing_-1_0.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_wing_-1_1.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_wing_1_0.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    },
+    {
+      "model": "Models/mosquito_wing_1_1.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "mosquito_nose"
+    }
+  ],
+  "stats": [
+    {
+      "name": "mosquito_anchor",
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "volume": 0.0,
+      "bounds_blender": {
+        "x": [
+          -0.003,
+          0.003
+        ],
+        "y_north": [
+          -0.003,
+          0.003
+        ],
+        "z_up": [
+          0.0,
+          0.006
+        ]
+      },
+      "model": "Models/mosquito_anchor.obj"
+    },
+    {
+      "name": "mosquito_nose",
+      "triangles": 848,
+      "non_manifold_edges": 0,
+      "volume": 0.03185,
+      "bounds_blender": {
+        "x": [
+          -0.214,
+          0.214
+        ],
+        "y_north": [
+          0.181,
+          0.531
+        ],
+        "z_up": [
+          0.201,
+          0.619
+        ]
+      },
+      "model": "Models/mosquito_nose.obj"
+    },
+    {
+      "name": "mosquito_torso",
+      "triangles": 724,
+      "non_manifold_edges": 0,
+      "volume": 0.11904,
+      "bounds_blender": {
+        "x": [
+          -0.2726,
+          0.2726
+        ],
+        "y_north": [
+          -0.745,
+          0.175
+        ],
+        "z_up": [
+          0.1523,
+          0.6677
+        ]
+      },
+      "model": "Models/mosquito_torso.obj"
+    },
+    {
+      "name": "mosquito_intake_-1",
+      "triangles": 124,
+      "non_manifold_edges": 0,
+      "volume": 0.00031,
+      "bounds_blender": {
+        "x": [
+          -0.3509,
+          -0.2789
+        ],
+        "y_north": [
+          -0.0569,
+          0.0211
+        ],
+        "z_up": [
+          0.3861,
+          0.4641
+        ]
+      },
+      "model": "Models/mosquito_intake_-1.obj"
+    },
+    {
+      "name": "mosquito_claw_-1_0",
+      "triangles": 118,
+      "non_manifold_edges": 0,
+      "volume": 0.00019,
+      "bounds_blender": {
+        "x": [
+          -0.2355,
+          -0.1564
+        ],
+        "y_north": [
+          0.0182,
+          0.1367
+        ],
+        "z_up": [
+          0.1109,
+          0.2192
+        ]
+      },
+      "model": "Models/mosquito_claw_-1_0.obj"
+    },
+    {
+      "name": "mosquito_claw_-1_1",
+      "triangles": 118,
+      "non_manifold_edges": 0,
+      "volume": 0.00019,
+      "bounds_blender": {
+        "x": [
+          -0.2388,
+          -0.1596
+        ],
+        "y_north": [
+          -0.1622,
+          -0.0437
+        ],
+        "z_up": [
+          0.1059,
+          0.2142
+        ]
+      },
+      "model": "Models/mosquito_claw_-1_1.obj"
+    },
+    {
+      "name": "mosquito_claw_-1_2",
+      "triangles": 118,
+      "non_manifold_edges": 0,
+      "volume": 0.00019,
+      "bounds_blender": {
+        "x": [
+          -0.2346,
+          -0.1554
+        ],
+        "y_north": [
+          -0.3337,
+          -0.2152
+        ],
+        "z_up": [
+          0.1057,
+          0.2252
+        ]
+      },
+      "model": "Models/mosquito_claw_-1_2.obj"
+    },
+    {
+      "name": "mosquito_intake_1",
+      "triangles": 124,
+      "non_manifold_edges": 0,
+      "volume": 0.00031,
+      "bounds_blender": {
+        "x": [
+          0.2789,
+          0.3509
+        ],
+        "y_north": [
+          -0.0569,
+          0.0211
+        ],
+        "z_up": [
+          0.3861,
+          0.4641
+        ]
+      },
+      "model": "Models/mosquito_intake_1.obj"
+    },
+    {
+      "name": "mosquito_claw_1_0",
+      "triangles": 118,
+      "non_manifold_edges": 0,
+      "volume": 0.00019,
+      "bounds_blender": {
+        "x": [
+          0.1564,
+          0.2355
+        ],
+        "y_north": [
+          0.0182,
+          0.1367
+        ],
+        "z_up": [
+          0.1109,
+          0.2192
+        ]
+      },
+      "model": "Models/mosquito_claw_1_0.obj"
+    },
+    {
+      "name": "mosquito_claw_1_1",
+      "triangles": 118,
+      "non_manifold_edges": 0,
+      "volume": 0.00019,
+      "bounds_blender": {
+        "x": [
+          0.1599,
+          0.2391
+        ],
+        "y_north": [
+          -0.1647,
+          -0.0462
+        ],
+        "z_up": [
+          0.1055,
+          0.2139
+        ]
+      },
+      "model": "Models/mosquito_claw_1_1.obj"
+    },
+    {
+      "name": "mosquito_claw_1_2",
+      "triangles": 118,
+      "non_manifold_edges": 0,
+      "volume": 0.00019,
+      "bounds_blender": {
+        "x": [
+          0.1554,
+          0.2346
+        ],
+        "y_north": [
+          -0.3337,
+          -0.2152
+        ],
+        "z_up": [
+          0.1057,
+          0.2252
+        ]
+      },
+      "model": "Models/mosquito_claw_1_2.obj"
+    },
+    {
+      "name": "mosquito_tail_plate_0",
+      "triangles": 152,
+      "non_manifold_edges": 0,
+      "volume": 0.00403,
+      "bounds_blender": {
+        "x": [
+          -0.3436,
+          0.3436
+        ],
+        "y_north": [
+          -0.53,
+          -0.24
+        ],
+        "z_up": [
+          0.3533,
+          0.7045
+        ]
+      },
+      "model": "Models/mosquito_tail_plate_0.obj"
+    },
+    {
+      "name": "mosquito_tail_plate_1",
+      "triangles": 152,
+      "non_manifold_edges": 0,
+      "volume": 0.00171,
+      "bounds_blender": {
+        "x": [
+          -0.2297,
+          0.2297
+        ],
+        "y_north": [
+          -0.69,
+          -0.46
+        ],
+        "z_up": [
+          0.331,
+          0.5649
+        ]
+      },
+      "model": "Models/mosquito_tail_plate_1.obj"
+    },
+    {
+      "name": "mosquito_tail_plate_2",
+      "triangles": 152,
+      "non_manifold_edges": 0,
+      "volume": 0.0003,
+      "bounds_blender": {
+        "x": [
+          -0.0905,
+          0.0905
+        ],
+        "y_north": [
+          -0.78,
+          -0.64
+        ],
+        "z_up": [
+          0.3185,
+          0.4109
+        ]
+      },
+      "model": "Models/mosquito_tail_plate_2.obj"
+    },
+    {
+      "name": "mosquito_exhaust",
+      "triangles": 28,
+      "non_manifold_edges": 0,
+      "volume": 5e-05,
+      "bounds_blender": {
+        "x": [
+          -0.022,
+          0.022
+        ],
+        "y_north": [
+          -0.825,
+          -0.79
+        ],
+        "z_up": [
+          0.293,
+          0.337
+        ]
+      },
+      "model": "Models/mosquito_exhaust.obj"
+    },
+    {
+      "name": "mosquito_wing_-1_0",
+      "triangles": 140,
+      "non_manifold_edges": 0,
+      "volume": 0.00779,
+      "bounds_blender": {
+        "x": [
+          -0.7329,
+          -0.216
+        ],
+        "y_north": [
+          -0.6328,
+          -0.0256
+        ],
+        "z_up": [
+          0.5385,
+          0.9256
+        ]
+      },
+      "model": "Models/mosquito_wing_-1_0.obj"
+    },
+    {
+      "name": "mosquito_wing_-1_1",
+      "triangles": 140,
+      "non_manifold_edges": 0,
+      "volume": 0.00778,
+      "bounds_blender": {
+        "x": [
+          -0.7925,
+          -0.2866
+        ],
+        "y_north": [
+          -0.745,
+          -0.122
+        ],
+        "z_up": [
+          0.4537,
+          0.7937
+        ]
+      },
+      "model": "Models/mosquito_wing_-1_1.obj"
+    },
+    {
+      "name": "mosquito_wing_1_0",
+      "triangles": 140,
+      "non_manifold_edges": 0,
+      "volume": 0.00779,
+      "bounds_blender": {
+        "x": [
+          0.216,
+          0.7329
+        ],
+        "y_north": [
+          -0.6328,
+          -0.0256
+        ],
+        "z_up": [
+          0.5385,
+          0.9256
+        ]
+      },
+      "model": "Models/mosquito_wing_1_0.obj"
+    },
+    {
+      "name": "mosquito_wing_1_1",
+      "triangles": 140,
+      "non_manifold_edges": 0,
+      "volume": 0.00778,
+      "bounds_blender": {
+        "x": [
+          0.2866,
+          0.7925
+        ],
+        "y_north": [
+          -0.745,
+          -0.122
+        ],
+        "z_up": [
+          0.4537,
+          0.7937
+        ]
+      },
+      "model": "Models/mosquito_wing_1_1.obj"
+    }
+  ],
+  "total_triangles": 3584,
+  "triangle_budget": 3600,
+  "factionMaterials": [
+    "mosquito_faction"
+  ],
+  "smoothShading": true,
+  "scale": 1,
+  "outlineMinSize": 0.02,
+  "preview": {
+    "outline_mode": "isorim",
+    "head_target": [
+      0,
+      0.48,
+      0.42
+    ],
+    "head_ortho_scale": 0.72
+  },
+  "notes": [
+    "V4 approved v3 vertices/triangles/materials as the fixed source; only three anatomical transforms.",
+    "Three slightly raised convex nose lenses replace the recessed sensors.",
+    "Paired wings pitch upward to 20-30 degrees while preserving their exact camber, bevels and relative layering.",
+    "Abdomen, tucked claws and dorsal petals share a gentle monotonic downward centerline toward the tail.",
+    "Original palettes, rings, intakes, petal shapes, wing stripes, claw profiles and all triangle indices are retained."
+  ]
+}

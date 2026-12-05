@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="IsoRimPackGate.PatchOperation_IfIsoRimApi">
+    <minVersion>69</minVersion>
+    <apply Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_CataphractCentipede"]</xpath>
+          <value>
+            <thingDef>Mech_CataphractCentipede</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_CataphractCentipede_FY"]</xpath>
+          <value>
+            <thingDef>CataphractCentipede_FY</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_CataphractCentipede_SR"]</xpath>
+          <value>
+            <thingDef>CataphractCentipede_SR</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+      </operations>
+    </apply>
+  </Operation>
+</Patch>

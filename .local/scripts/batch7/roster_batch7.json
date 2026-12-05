@@ -1,0 +1,296 @@
+[
+  {
+    "thing": "Turret_GiantChargeBlaster",
+    "defName": "R3D_GWD5_Turret_GiantChargeBlaster",
+    "base": "Models/turret_gwd5_giant_base_charge.obj",
+    "builtFor": [
+      4,
+      4
+    ],
+    "top": "Models/turret_gwd5_giant_top_charge.obj",
+    "topHeight": 1.535,
+    "surfaceHeight": 0,
+    "reference": "GiantMechTurret/GiantMechTurret_Charge.png",
+    "group": "giant"
+  },
+  {
+    "thing": "PlayerTurret_GiantChargeBlaster",
+    "defName": "R3D_GWD5_PlayerTurret_GiantChargeBlaster",
+    "base": "Models/turret_gwd5_giant_base_charge.obj",
+    "builtFor": [
+      4,
+      4
+    ],
+    "top": "Models/turret_gwd5_giant_top_charge.obj",
+    "topHeight": 1.535,
+    "surfaceHeight": 0,
+    "reference": "GiantMechTurret/GiantMechTurret_Charge.png",
+    "group": "giant"
+  },
+  {
+    "thing": "Turret_GiantChargeInferno",
+    "defName": "R3D_GWD5_Turret_GiantChargeInferno",
+    "base": "Models/turret_gwd5_giant_base_inferno.obj",
+    "builtFor": [
+      4,
+      4
+    ],
+    "top": "Models/turret_gwd5_giant_top_inferno.obj",
+    "topHeight": 1.535,
+    "surfaceHeight": 0,
+    "reference": "GiantMechTurret/GiantMechTurret_Inferno.png",
+    "group": "giant"
+  },
+  {
+    "thing": "Turret_GiantAutoMortar",
+    "defName": "R3D_GWD5_Turret_GiantAutoMortar",
+    "base": "Models/turret_gwd5_giant_base_mortar.obj",
+    "builtFor": [
+      5,
+      5
+    ],
+    "top": "Models/turret_gwd5_giant_top_mortar.obj",
+    "topHeight": 1.815,
+    "surfaceHeight": 0,
+    "reference": "GiantMechTurret/GiantMortarTurret.png",
+    "group": "giant"
+  },
+  {
+    "thing": "Turret_GiantAutoMortar_Script",
+    "defName": "R3D_GWD5_Turret_GiantAutoMortar_Script",
+    "base": "Models/turret_gwd5_giant_base_mortar.obj",
+    "builtFor": [
+      5,
+      5
+    ],
+    "top": "Models/turret_gwd5_giant_top_mortar.obj",
+    "topHeight": 1.815,
+    "surfaceHeight": 0,
+    "reference": "GiantMechTurret/GiantMortarTurret.png",
+    "group": "giant"
+  },
+  {
+    "thing": "PlayerTurret_EMPArtillery",
+    "defName": "R3D_GWD5_PlayerTurret_EMPArtillery",
+    "base": "Models/turret_gwd5_emp_artillery_base.obj",
+    "builtFor": [
+      3,
+      3
+    ],
+    "top": "Models/turret_gwd5_emp_artillery_top.obj",
+    "topHeight": 1.115,
+    "surfaceHeight": 0,
+    "reference": "EMPArtillery_Top.png",
+    "group": "heavy"
+  },
+  {
+    "thing": "PlayerTurret_AntiAirMachineGun",
+    "defName": "R3D_GWD5_PlayerTurret_AntiAirMachineGun",
+    "base": "Models/turret_gwd5_aa_base.obj",
+    "builtFor": [
+      2,
+      2
+    ],
+    "top": "Models/turret_gwd5_aa_mg_top.obj",
+    "topHeight": 0.975,
+    "surfaceHeight": 0,
+    "reference": "AntiAirMachineGun.png",
+    "group": "heavy"
+  },
+  {
+    "thing": "PlayerTurret_AntiAirRocketPod",
+    "defName": "R3D_GWD5_PlayerTurret_AntiAirRocketPod",
+    "base": "Models/turret_gwd5_aa_base.obj",
+    "builtFor": [
+      2,
+      2
+    ],
+    "top": "Models/turret_gwd5_aa_rocket_top.obj",
+    "topHeight": 0.975,
+    "surfaceHeight": 0,
+    "reference": "AntiAirRocketPod.png",
+    "group": "heavy"
+  },
+  {
+    "thing": "PlayerTurret_ChargeSleetTurret",
+    "defName": "R3D_GWD5_PlayerTurret_ChargeSleetTurret",
+    "base": "Models/turret_gwd5_mech_base_2x2.obj",
+    "builtFor": [
+      2,
+      2
+    ],
+    "top": "Models/turret_gwd5_charge_sleet_top.obj",
+    "topHeight": 0.915,
+    "surfaceHeight": 0,
+    "reference": "ChargeSleetTurret_Top.png",
+    "group": "heavy"
+  },
+  {
+    "thing": "PlayerTurret_RailgunTurret",
+    "defName": "R3D_GWD5_PlayerTurret_RailgunTurret",
+    "base": "Models/turret_gwd5_mech_base_2x2.obj",
+    "builtFor": [
+      2,
+      2
+    ],
+    "top": "Models/turret_gwd5_railgun_top.obj",
+    "topHeight": 0.915,
+    "surfaceHeight": 0,
+    "reference": "RailgunTurret_Top.png",
+    "group": "heavy"
+  },
+  {
+    "thing": "PlayerTurret_ArcTurret",
+    "defName": "R3D_GWD5_PlayerTurret_ArcTurret",
+    "base": "Models/turret_gwd5_mech_base_2x2.obj",
+    "builtFor": [
+      2,
+      2
+    ],
+    "top": "Models/turret_gwd5_arc_top.obj",
+    "topHeight": 0.915,
+    "surfaceHeight": 0,
+    "reference": "ArcThrower_Top.png",
+    "group": "heavy"
+  },
+  {
+    "thing": "Turret_LandingAutoMortar",
+    "defName": "R3D_GWD5_Turret_LandingAutoMortar",
+    "base": "Models/turret_gwd5_landing_mortar_base.obj",
+    "builtFor": [
+      2,
+      2
+    ],
+    "top": "Models/turret_gwd5_mech_mortar_top.obj",
+    "topHeight": 0.875,
+    "surfaceHeight": 0,
+    "reference": "MortarMechLarge_Base.png",
+    "group": "heavy"
+  },
+  {
+    "thing": "PlayerTurret_LandingAutoMortar",
+    "defName": "R3D_GWD5_PlayerTurret_LandingAutoMortar",
+    "base": "Models/turret_gwd5_landing_mortar_base.obj",
+    "builtFor": [
+      2,
+      2
+    ],
+    "top": "Models/turret_gwd5_mech_mortar_top.obj",
+    "topHeight": 0.875,
+    "surfaceHeight": 0,
+    "reference": "MortarMechLarge_Base.png",
+    "group": "heavy"
+  },
+  {
+    "thing": "PlayerTurret_Broken",
+    "defName": "R3D_GWD5_PlayerTurret_Broken",
+    "base": "Models/turret_gwd5_broken.obj",
+    "builtFor": [
+      2,
+      2
+    ],
+    "top": null,
+    "topHeight": 0,
+    "surfaceHeight": 0,
+    "reference": "BrokenTurret.png",
+    "group": "heavy"
+  },
+  {
+    "thing": "PlayerTurret_AutoMiniTurret",
+    "defName": "R3D_GWD5_PlayerTurret_AutoMiniTurret",
+    "base": "Models/turret_gwd5_mech_base_1x1.obj",
+    "builtFor": [
+      1,
+      1
+    ],
+    "top": "Models/turret_gwd5_mech_mini_top.obj",
+    "topHeight": 0.835,
+    "surfaceHeight": 0,
+    "reference": "vanilla/TurretMechMini_Top.png",
+    "group": "mech"
+  },
+  {
+    "thing": "PlayerTurret_AutoChargeBlaster",
+    "defName": "R3D_GWD5_PlayerTurret_AutoChargeBlaster",
+    "base": "Models/turret_gwd5_mech_base_2x2.obj",
+    "builtFor": [
+      2,
+      2
+    ],
+    "top": "Models/turret_gwd5_mech_charge_top.obj",
+    "topHeight": 0.915,
+    "surfaceHeight": 0,
+    "reference": "GiantMechTurret/GiantMechTurret_Charge.png",
+    "group": "mech"
+  },
+  {
+    "thing": "PlayerTurret_AutoInferno",
+    "defName": "R3D_GWD5_PlayerTurret_AutoInferno",
+    "base": "Models/turret_gwd5_mech_base_2x2.obj",
+    "builtFor": [
+      2,
+      2
+    ],
+    "top": "Models/turret_gwd5_mech_inferno_top.obj",
+    "topHeight": 0.915,
+    "surfaceHeight": 0,
+    "reference": "GiantMechTurret/GiantMechTurret_Inferno.png",
+    "group": "mech"
+  },
+  {
+    "thing": "PlayerTurret_AutoMortar",
+    "defName": "R3D_GWD5_PlayerTurret_AutoMortar",
+    "base": "Models/turret_gwd5_mech_base_2x2.obj",
+    "builtFor": [
+      2,
+      2
+    ],
+    "top": "Models/turret_gwd5_mech_mortar_top.obj",
+    "topHeight": 0.915,
+    "surfaceHeight": 0,
+    "reference": "GiantMechTurret/GiantMortarTurret.png",
+    "group": "mech"
+  },
+  {
+    "thing": "GD_FullAngelShieldProjector",
+    "defName": "R3D_GWD5_GD_FullAngelShieldProjector",
+    "base": "Models/shield_gwd5_high_angle.obj",
+    "builtFor": [
+      1,
+      1
+    ],
+    "top": null,
+    "topHeight": 0,
+    "surfaceHeight": 0,
+    "reference": "vanilla/BroadshieldProjector.png",
+    "group": "mech"
+  },
+  {
+    "thing": "GD_LowAngelShieldProjector",
+    "defName": "R3D_GWD5_GD_LowAngelShieldProjector",
+    "base": "Models/shield_gwd5_low_angle.obj",
+    "builtFor": [
+      1,
+      1
+    ],
+    "top": null,
+    "topHeight": 0,
+    "surfaceHeight": 0,
+    "reference": "vanilla/BroadshieldProjector.png",
+    "group": "mech"
+  },
+  {
+    "thing": "GD_AbilityShieldProjector",
+    "defName": "R3D_GWD5_GD_AbilityShieldProjector",
+    "base": "Models/shield_gwd5_high_angle.obj",
+    "builtFor": [
+      1,
+      1
+    ],
+    "top": null,
+    "topHeight": 0,
+    "surfaceHeight": 0,
+    "reference": "vanilla/BroadshieldProjector.png",
+    "group": "mech"
+  }
+]

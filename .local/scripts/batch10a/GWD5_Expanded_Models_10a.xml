@@ -1,0 +1,615 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_Mech_BayonetHermitCrab</defName>
+    <model>Models/exp_bayonet_anchor.obj</model>
+    <mech>true</mech>
+    <scale>1</scale>
+    <outlineMinSize>0.025</outlineMinSize>
+    <factionMaterials>
+      <li>exp_bayonet_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/exp_bayonet_body.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/exp_bayonet_shell.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>exp_bayonet_body</parent>
+      </li>
+      <li>
+        <model>Models/exp_bayonet_leg_lfront.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.02, -0.1)</pivot>
+        <parent>exp_bayonet_body</parent>
+        <beat>0.0</beat>
+        <swing>4</swing>
+      </li>
+      <li>
+        <model>Models/exp_bayonet_leg_lrear.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.02, -0.36)</pivot>
+        <parent>exp_bayonet_body</parent>
+        <beat>0.5</beat>
+        <swing>4</swing>
+      </li>
+      <li>
+        <model>Models/exp_bayonet_leg_rfront.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.02, -0.1)</pivot>
+        <parent>exp_bayonet_body</parent>
+        <beat>0.0</beat>
+        <swing>4</swing>
+      </li>
+      <li>
+        <model>Models/exp_bayonet_leg_rrear.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.02, -0.36)</pivot>
+        <parent>exp_bayonet_body</parent>
+        <beat>0.5</beat>
+        <swing>4</swing>
+      </li>
+      <li>
+        <model>Models/exp_bayonet_claw_l.obj</model>
+        <motion>arm</motion>
+        <pivot>(0, 0.24, 0.32)</pivot>
+        <parent>exp_bayonet_body</parent>
+        <swing>3</swing>
+        <beat>0</beat>
+      </li>
+      <li>
+        <model>Models/exp_bayonet_claw_r.obj</model>
+        <motion>arm</motion>
+        <pivot>(0, 0.24, 0.32)</pivot>
+        <parent>exp_bayonet_body</parent>
+        <swing>3</swing>
+        <beat>0</beat>
+      </li>
+      <li>
+        <model>Models/exp_bayonet_equipment_guard.obj</model>
+        <motion>weapon</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>exp_bayonet_body</parent>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_Mech_GrenadierPikeman</defName>
+    <model>Models/exp_grenadier_anchor.obj</model>
+    <mech>true</mech>
+    <scale>1</scale>
+    <outlineMinSize>0.025</outlineMinSize>
+    <factionMaterials>
+      <li>exp_grenadier_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/exp_grenadier_carapace.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/exp_grenadier_face.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>exp_grenadier_carapace</parent>
+      </li>
+      <li>
+        <model>Models/exp_grenadier_mortar.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>exp_grenadier_carapace</parent>
+      </li>
+      <li>
+        <model>Models/exp_grenadier_leg_lf.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.03, 0.27)</pivot>
+        <parent>exp_grenadier_carapace</parent>
+        <beat>0</beat>
+        <swing>5</swing>
+      </li>
+      <li>
+        <model>Models/exp_grenadier_leg_lr.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.03, -0.29)</pivot>
+        <parent>exp_grenadier_carapace</parent>
+        <beat>0.5</beat>
+        <swing>5</swing>
+      </li>
+      <li>
+        <model>Models/exp_grenadier_leg_rf.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.03, 0.27)</pivot>
+        <parent>exp_grenadier_carapace</parent>
+        <beat>0.5</beat>
+        <swing>5</swing>
+      </li>
+      <li>
+        <model>Models/exp_grenadier_leg_rr.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.03, -0.29)</pivot>
+        <parent>exp_grenadier_carapace</parent>
+        <beat>0</beat>
+        <swing>5</swing>
+      </li>
+      <li>
+        <model>Models/exp_grenadier_equipment_guard.obj</model>
+        <motion>weapon</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>exp_grenadier_carapace</parent>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_Mech_LegionHermitCrab</defName>
+    <model>Models/exp_hermit_anchor.obj</model>
+    <mech>true</mech>
+    <scale>1</scale>
+    <outlineMinSize>0.025</outlineMinSize>
+    <factionMaterials>
+      <li>exp_hermit_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/exp_hermit_body.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/exp_hermit_shell.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>exp_hermit_body</parent>
+      </li>
+      <li>
+        <model>Models/exp_hermit_leg_lfront.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.02, -0.1)</pivot>
+        <parent>exp_hermit_body</parent>
+        <beat>0.0</beat>
+        <swing>4</swing>
+      </li>
+      <li>
+        <model>Models/exp_hermit_leg_lrear.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.02, -0.36)</pivot>
+        <parent>exp_hermit_body</parent>
+        <beat>0.5</beat>
+        <swing>4</swing>
+      </li>
+      <li>
+        <model>Models/exp_hermit_leg_rfront.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.02, -0.1)</pivot>
+        <parent>exp_hermit_body</parent>
+        <beat>0.0</beat>
+        <swing>4</swing>
+      </li>
+      <li>
+        <model>Models/exp_hermit_leg_rrear.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.02, -0.36)</pivot>
+        <parent>exp_hermit_body</parent>
+        <beat>0.5</beat>
+        <swing>4</swing>
+      </li>
+      <li>
+        <model>Models/exp_hermit_claw_l.obj</model>
+        <motion>arm</motion>
+        <pivot>(0, 0.24, 0.32)</pivot>
+        <parent>exp_hermit_body</parent>
+        <swing>3</swing>
+        <beat>0</beat>
+      </li>
+      <li>
+        <model>Models/exp_hermit_claw_r.obj</model>
+        <motion>arm</motion>
+        <pivot>(0, 0.24, 0.32)</pivot>
+        <parent>exp_hermit_body</parent>
+        <swing>3</swing>
+        <beat>0</beat>
+      </li>
+      <li>
+        <model>Models/exp_hermit_equipment_guard.obj</model>
+        <motion>weapon</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>exp_hermit_body</parent>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_ConstructionLegionHermitCrab</defName>
+    <model>Models/exp_hermit_anchor.obj</model>
+    <mech>true</mech>
+    <scale>1</scale>
+    <outlineMinSize>0.025</outlineMinSize>
+    <factionMaterials>
+      <li>exp_hermit_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/exp_hermit_body.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/exp_hermit_shell.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>exp_hermit_body</parent>
+      </li>
+      <li>
+        <model>Models/exp_hermit_leg_lfront.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.02, -0.1)</pivot>
+        <parent>exp_hermit_body</parent>
+        <beat>0.0</beat>
+        <swing>4</swing>
+      </li>
+      <li>
+        <model>Models/exp_hermit_leg_lrear.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.02, -0.36)</pivot>
+        <parent>exp_hermit_body</parent>
+        <beat>0.5</beat>
+        <swing>4</swing>
+      </li>
+      <li>
+        <model>Models/exp_hermit_leg_rfront.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.02, -0.1)</pivot>
+        <parent>exp_hermit_body</parent>
+        <beat>0.0</beat>
+        <swing>4</swing>
+      </li>
+      <li>
+        <model>Models/exp_hermit_leg_rrear.obj</model>
+        <motion>leg</motion>
+        <pivot>(0, 0.02, -0.36)</pivot>
+        <parent>exp_hermit_body</parent>
+        <beat>0.5</beat>
+        <swing>4</swing>
+      </li>
+      <li>
+        <model>Models/exp_hermit_claw_l.obj</model>
+        <motion>arm</motion>
+        <pivot>(0, 0.24, 0.32)</pivot>
+        <parent>exp_hermit_body</parent>
+        <swing>3</swing>
+        <beat>0</beat>
+      </li>
+      <li>
+        <model>Models/exp_hermit_claw_r.obj</model>
+        <motion>arm</motion>
+        <pivot>(0, 0.24, 0.32)</pivot>
+        <parent>exp_hermit_body</parent>
+        <swing>3</swing>
+        <beat>0</beat>
+      </li>
+      <li>
+        <model>Models/exp_hermit_equipment_guard.obj</model>
+        <motion>weapon</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>exp_hermit_body</parent>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_Mech_KnightLegionary</defName>
+    <model>Models/exp_knight_base.obj</model>
+    <mech>true</mech>
+    <scale>1</scale>
+    <outlineMinSize>0.025</outlineMinSize>
+    <factionMaterials>
+      <li>exp_knight_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/exp_knight_torso.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0.62, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/exp_knight_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>exp_knight_torso</parent>
+      </li>
+      <li>
+        <model>Models/exp_knight_weapon.obj</model>
+        <motion>weapon</motion>
+        <pivot>(0.4, 0.7, 0.19)</pivot>
+        <parent>exp_knight_torso</parent>
+        <weapon>QCWFNailgun</weapon>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_Mech_Notircopa</defName>
+    <model>Models/exp_notircopa_anchor.obj</model>
+    <mech>true</mech>
+    <scale>1</scale>
+    <outlineMinSize>0.025</outlineMinSize>
+    <factionMaterials>
+      <li>exp_notircopa_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/exp_notircopa_body.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, -0.0417752, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/exp_notircopa_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, -0.0417752, 0)</pivot>
+        <parent>exp_notircopa_body</parent>
+      </li>
+      <li>
+        <model>Models/exp_notircopa_weapon.obj</model>
+        <motion>weapon</motion>
+        <pivot>(0.55, 0.958225, 0.39)</pivot>
+        <parent>exp_notircopa_body</parent>
+        <weapon>Gun_ToxicNeedle</weapon>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_Mech_PhoenixTesseron</defName>
+    <model>Models/exp_phoenix_base.obj</model>
+    <mech>true</mech>
+    <scale>1</scale>
+    <outlineMinSize>0.025</outlineMinSize>
+    <factionMaterials>
+      <li>exp_phoenix_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/exp_phoenix_wheel.obj</model>
+        <motion>wheel</motion>
+        <pivot>(0, 0.2552, 0.035)</pivot>
+        <radius>0.2552</radius>
+      </li>
+      <li>
+        <model>Models/exp_phoenix_torso.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0.69, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/exp_phoenix_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>exp_phoenix_torso</parent>
+      </li>
+      <li>
+        <model>Models/exp_phoenix_weapon.obj</model>
+        <motion>weapon</motion>
+        <pivot>(0.43, 0.77, 0.15)</pivot>
+        <parent>exp_phoenix_torso</parent>
+        <weapon>DeathRays</weapon>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_Mech_PitTruck</defName>
+    <model>Models/exp_pit_truck_tracks.obj</model>
+    <mech>true</mech>
+    <scale>1</scale>
+    <outlineMinSize>0.025</outlineMinSize>
+    <factionMaterials>
+      <li>exp_pit_truck_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/exp_pit_truck_cab.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, -0.000115415, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/exp_pit_truck_scoop.obj</model>
+        <motion>arm</motion>
+        <pivot>(0, 0.0132846, 0.335)</pivot>
+        <swing>1</swing>
+      </li>
+      <li>
+        <model>Models/exp_pit_truck_hopper.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, -0.000115415, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/exp_pit_truck_hydraulics.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, -0.000115415, 0)</pivot>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_BigSniper</defName>
+    <model>Models/exp_weapon_big_sniper.obj</model>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+    <anyArt>true</anyArt>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_DeathRays</defName>
+    <model>Models/exp_weapon_deathrays.obj</model>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+    <anyArt>true</anyArt>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_QCWF_IceAge</defName>
+    <model>Models/exp_weapon_ice_age.obj</model>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+    <anyArt>true</anyArt>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_QCWFNailgun</defName>
+    <model>Models/exp_weapon_nailgun.obj</model>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+    <anyArt>true</anyArt>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_Mech_BlackScyther_player</defName>
+    <model>Models/black_scyther_body.obj</model>
+    <mech>true</mech>
+    <scale>1.066667</scale>
+    <mechParts>
+      <li>
+        <model>Models/black_scyther_upper.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0.7, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/black_scyther_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 1.3, 0)</pivot>
+        <parent>black_scyther_upper</parent>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_Mech_BlackLancer_player</defName>
+    <model>Models/black_lancer_body.obj</model>
+    <mech>true</mech>
+    <scale>1.066667</scale>
+    <mechParts>
+      <li>
+        <model>Models/black_lancer_upper.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0.675, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/black_lancer_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 1.29, 0)</pivot>
+        <parent>black_lancer_upper</parent>
+      </li>
+      <li>
+        <model>Models/black_lancer_weapon.obj</model>
+        <motion>weapon</motion>
+        <pivot>(0.4214, 0.65, 0.1)</pivot>
+        <parent>black_lancer_upper</parent>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_Mech_BlackLegionary_player</defName>
+    <model>Models/black_legionary_body.obj</model>
+    <mech>true</mech>
+    <scale>0.9333333</scale>
+    <stride>0.8</stride>
+    <mechParts>
+      <li>
+        <model>Models/black_legionary_upper.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0.64, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/black_legionary_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 1.13, 0)</pivot>
+        <parent>black_legionary_upper</parent>
+      </li>
+      <li>
+        <model>Models/black_legionary_weapon.obj</model>
+        <motion>weapon</motion>
+        <pivot>(0.511, 0.625, 0.01)</pivot>
+        <parent>black_legionary_upper</parent>
+      </li>
+      <li>
+        <model>Models/black_legionary_leg_left.obj</model>
+        <motion>leg</motion>
+        <pivot>(-0.145, 0.06, 0)</pivot>
+        <beat>0</beat>
+        <swing>10</swing>
+      </li>
+      <li>
+        <model>Models/black_legionary_leg_right.obj</model>
+        <motion>leg</motion>
+        <pivot>(0.145, 0.06, 0)</pivot>
+        <beat>0.5</beat>
+        <swing>10</swing>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_Mech_BlackTesseron_player</defName>
+    <model>Models/black_tesseron_body.obj</model>
+    <mech>true</mech>
+    <scale>0.9333333</scale>
+    <mechParts>
+      <li>
+        <model>Models/black_tesseron_upper.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0.68, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/black_tesseron_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 1.19, 0)</pivot>
+        <parent>black_tesseron_upper</parent>
+      </li>
+      <li>
+        <model>Models/black_tesseron_weapon.obj</model>
+        <motion>weapon</motion>
+        <pivot>(0.496, 0.61, 0.025)</pivot>
+        <parent>black_tesseron_upper</parent>
+        <weapon>Gun_BeamGraser</weapon>
+      </li>
+      <li>
+        <model>Models/black_tesseron_wheel.obj</model>
+        <motion>wheel</motion>
+        <pivot>(0, 0.22, 0.03)</pivot>
+        <radius>0.22</radius>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_Mech_BlackNotircopa</defName>
+    <model>Models/black_apocriton_body.obj</model>
+    <mech>true</mech>
+    <mechParts>
+      <li>
+        <model>Models/black_apocriton_upper.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/black_apocriton_cane.obj</model>
+        <motion>weapon</motion>
+        <pivot>(0.55, 1, 0.39)</pivot>
+        <parent>black_apocriton_upper</parent>
+        <weapon>QCWF_BlackCane</weapon>
+      </li>
+    </mechParts>
+    <scale>1</scale>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_QCWF_Gun_HighChargeLance</defName>
+    <model>Models/weapon_high_charge_lance.obj</model>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+    <anyArt>true</anyArt>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_QCWF_NailgunBlack</defName>
+    <model>Models/weapon_needle_launcher_defence.obj</model>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+    <anyArt>true</anyArt>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp10A_QCWF_BlackCane</defName>
+    <model>Models/black_apocriton_cane.obj</model>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+    <anyArt>true</anyArt>
+  </IsoRim.ModelDef>
+</Defs>

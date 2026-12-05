@@ -1,0 +1,49 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models",
+  "mtl": "black_mech.mtl",
+  "body": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/showcase_beam_graser.obj",
+  "parts": [],
+  "smoothShading": true,
+  "total_triangles": 332,
+  "stats": [
+    {
+      "name": "showcase_beam_graser",
+      "triangles": 332,
+      "non_manifold_edges": 0,
+      "volume": 0.00434,
+      "bounds_blender": {
+        "x": [
+          -0.236,
+          0.236
+        ],
+        "y_north": [
+          -0.1,
+          0.1
+        ],
+        "z_up": [
+          -0.079,
+          0.079
+        ]
+      }
+    }
+  ],
+  "bounds_blender": {
+    "x": [
+      -0.236,
+      0.236
+    ],
+    "y_north": [
+      -0.1,
+      0.1
+    ],
+    "z_up": [
+      -0.079,
+      0.079
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim"
+  },
+  "preview_only": true,
+  "centered_weapon": true
+}

@@ -1,0 +1,181 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "marine_lancer.mtl",
+  "smoothShading": true,
+  "factionMaterials": [
+    "marine_lancer_faction"
+  ],
+  "body": "Models/marine_lancer_body.obj",
+  "parts": [
+    {
+      "model": "Models/marine_lancer_upper.obj",
+      "motion": "upper",
+      "pivot": [
+        0,
+        0.915,
+        0
+      ]
+    },
+    {
+      "model": "Models/marine_lancer_head.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        1.26,
+        0
+      ],
+      "parent": "marine_lancer_upper"
+    },
+    {
+      "model": "Models/marine_lancer_weapon_psy.obj",
+      "motion": "weapon",
+      "pivot": [
+        0.43,
+        1.04,
+        0.1
+      ],
+      "parent": "marine_lancer_upper",
+      "weapon": "Gun_MarinePsyLance"
+    }
+  ],
+  "stats": [
+    {
+      "name": "marine_lancer_body",
+      "triangles": 1394,
+      "non_manifold_edges": 0,
+      "volume": 0.32348,
+      "bounds_blender": {
+        "x": [
+          -0.4794,
+          0.4794
+        ],
+        "y_north": [
+          -0.47,
+          0.47
+        ],
+        "z_up": [
+          0.0,
+          0.9
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "marine_lancer_upper",
+      "triangles": 804,
+      "non_manifold_edges": 0,
+      "volume": 0.09562,
+      "bounds_blender": {
+        "x": [
+          -0.3287,
+          0.325
+        ],
+        "y_north": [
+          -0.5,
+          0.27
+        ],
+        "z_up": [
+          0.926,
+          1.6437
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "marine_lancer_head",
+      "triangles": 484,
+      "non_manifold_edges": 0,
+      "volume": 0.03486,
+      "bounds_blender": {
+        "x": [
+          -0.195,
+          0.195
+        ],
+        "y_north": [
+          -0.219,
+          0.2777
+        ],
+        "z_up": [
+          1.255,
+          1.64
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "marine_lancer_weapon_charge",
+      "triangles": 672,
+      "non_manifold_edges": 0,
+      "volume": 0.0369,
+      "bounds_blender": {
+        "x": [
+          0.375,
+          0.485
+        ],
+        "y_north": [
+          -0.27,
+          0.975
+        ],
+        "z_up": [
+          0.755,
+          1.325
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "marine_lancer_weapon_psy",
+      "triangles": 236,
+      "non_manifold_edges": 0,
+      "volume": 0.02221,
+      "bounds_blender": {
+        "x": [
+          0.38,
+          0.48
+        ],
+        "y_north": [
+          -0.215,
+          1.015
+        ],
+        "z_up": [
+          0.94,
+          1.22
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "total_triangles": 3590,
+  "bounds_blender": {
+    "x": [
+      -0.4794,
+      0.485
+    ],
+    "y_north": [
+      -0.5,
+      1.015
+    ],
+    "z_up": [
+      0.0,
+      1.6437
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim",
+    "front_ortho_scale": 1.93,
+    "head_target": [
+      0,
+      0.03,
+      1.43
+    ],
+    "head_ortho_scale": 0.65
+  },
+  "defName": "R3D_GWD5_MarineLancer",
+  "thingDef": "Mech_MarineLancer",
+  "equipment_variants": [
+    "Gun_MarineChargeLance",
+    "Gun_MarinePsyLance"
+  ],
+  "reference_scale": 1.2,
+  "preview_equipment": "Gun_MarinePsyLance"
+}

@@ -1,0 +1,57 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "black_mech.mtl",
+  "body": "Models/floating_cannon_bomb.obj",
+  "parts": [],
+  "smoothShading": true,
+  "stats": [
+    {
+      "name": "floating_cannon_bomb",
+      "triangles": 384,
+      "non_manifold_edges": 0,
+      "volume": 0.00862,
+      "bounds_blender": {
+        "x": [
+          -0.085,
+          0.079
+        ],
+        "y_north": [
+          -0.1528,
+          0.1528
+        ],
+        "z_up": [
+          -0.1528,
+          0.1528
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "total_triangles": 384,
+  "bounds_blender": {
+    "x": [
+      -0.085,
+      0.079
+    ],
+    "y_north": [
+      -0.1528,
+      0.1528
+    ],
+    "z_up": [
+      -0.1528,
+      0.1528
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim",
+    "head_target": [
+      0,
+      0,
+      0
+    ],
+    "head_ortho_scale": 0.66
+  },
+  "centered_weapon": true,
+  "defName": "R3D_GWD5_FloatingCannon_Bomb",
+  "thingDef": "Gun_ExplodeFloatingTurret"
+}

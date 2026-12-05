@@ -1,0 +1,332 @@
+{
+  "key": "exp_grenadier",
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "exp_grenadier_palette.mtl",
+  "body": "Models/exp_grenadier_anchor.obj",
+  "parts": [
+    {
+      "model": "Models/exp_grenadier_carapace.obj",
+      "motion": "upper",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Models/exp_grenadier_face.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "exp_grenadier_carapace"
+    },
+    {
+      "model": "Models/exp_grenadier_mortar.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "exp_grenadier_carapace"
+    },
+    {
+      "model": "Models/exp_grenadier_leg_lf.obj",
+      "motion": "leg",
+      "pivot": [
+        0,
+        0.03,
+        0.27
+      ],
+      "parent": "exp_grenadier_carapace",
+      "beat": 0,
+      "swing": 5
+    },
+    {
+      "model": "Models/exp_grenadier_leg_lr.obj",
+      "motion": "leg",
+      "pivot": [
+        0,
+        0.03,
+        -0.29
+      ],
+      "parent": "exp_grenadier_carapace",
+      "beat": 0.5,
+      "swing": 5
+    },
+    {
+      "model": "Models/exp_grenadier_leg_rf.obj",
+      "motion": "leg",
+      "pivot": [
+        0,
+        0.03,
+        0.27
+      ],
+      "parent": "exp_grenadier_carapace",
+      "beat": 0.5,
+      "swing": 5
+    },
+    {
+      "model": "Models/exp_grenadier_leg_rr.obj",
+      "motion": "leg",
+      "pivot": [
+        0,
+        0.03,
+        -0.29
+      ],
+      "parent": "exp_grenadier_carapace",
+      "beat": 0,
+      "swing": 5
+    },
+    {
+      "model": "Models/exp_grenadier_equipment_guard.obj",
+      "motion": "weapon",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "exp_grenadier_carapace"
+    }
+  ],
+  "stats": [
+    {
+      "name": "exp_grenadier_anchor",
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "volume": 1e-05,
+      "bounds_blender": {
+        "x": [
+          -0.012,
+          0.012
+        ],
+        "y_north": [
+          -0.012,
+          0.012
+        ],
+        "z_up": [
+          0.408,
+          0.432
+        ]
+      },
+      "minimum_area": 0.0002880000101868063
+    },
+    {
+      "name": "exp_grenadier_carapace",
+      "triangles": 1062,
+      "non_manifold_edges": 0,
+      "volume": 0.29771,
+      "bounds_blender": {
+        "x": [
+          -0.46,
+          0.46
+        ],
+        "y_north": [
+          -0.52,
+          0.4334
+        ],
+        "z_up": [
+          0.11,
+          0.76
+        ]
+      },
+      "minimum_area": 1.329703263763804e-05
+    },
+    {
+      "name": "exp_grenadier_face",
+      "triangles": 734,
+      "non_manifold_edges": 0,
+      "volume": 0.01394,
+      "bounds_blender": {
+        "x": [
+          -0.195,
+          0.195
+        ],
+        "y_north": [
+          0.385,
+          0.575
+        ],
+        "z_up": [
+          0.215,
+          0.665
+        ]
+      },
+      "minimum_area": 1.143250847235322e-05
+    },
+    {
+      "name": "exp_grenadier_mortar",
+      "triangles": 240,
+      "non_manifold_edges": 0,
+      "volume": 0.03696,
+      "bounds_blender": {
+        "x": [
+          -0.145,
+          0.145
+        ],
+        "y_north": [
+          -0.2811,
+          0.3411
+        ],
+        "z_up": [
+          0.78,
+          1.2866
+        ]
+      },
+      "minimum_area": 2.7857193344971165e-05
+    },
+    {
+      "name": "exp_grenadier_leg_lf",
+      "triangles": 150,
+      "non_manifold_edges": 0,
+      "volume": 0.02142,
+      "bounds_blender": {
+        "x": [
+          -0.7477,
+          -0.3752
+        ],
+        "y_north": [
+          0.1842,
+          0.4542
+        ],
+        "z_up": [
+          0.0,
+          0.7138
+        ]
+      },
+      "minimum_area": 1.2344526112428866e-05
+    },
+    {
+      "name": "exp_grenadier_leg_lr",
+      "triangles": 148,
+      "non_manifold_edges": 0,
+      "volume": 0.02142,
+      "bounds_blender": {
+        "x": [
+          -0.7477,
+          -0.3752
+        ],
+        "y_north": [
+          -0.4742,
+          -0.2042
+        ],
+        "z_up": [
+          0.0,
+          0.7138
+        ]
+      },
+      "minimum_area": 1.2344588867563289e-05
+    },
+    {
+      "name": "exp_grenadier_leg_rf",
+      "triangles": 150,
+      "non_manifold_edges": 0,
+      "volume": 0.02142,
+      "bounds_blender": {
+        "x": [
+          0.3752,
+          0.7477
+        ],
+        "y_north": [
+          0.1842,
+          0.4542
+        ],
+        "z_up": [
+          0.0,
+          0.7138
+        ]
+      },
+      "minimum_area": 1.2344526112428866e-05
+    },
+    {
+      "name": "exp_grenadier_leg_rr",
+      "triangles": 148,
+      "non_manifold_edges": 0,
+      "volume": 0.02142,
+      "bounds_blender": {
+        "x": [
+          0.3752,
+          0.7477
+        ],
+        "y_north": [
+          -0.4742,
+          -0.2042
+        ],
+        "z_up": [
+          0.0,
+          0.7138
+        ]
+      },
+      "minimum_area": 1.2344588867563289e-05
+    },
+    {
+      "name": "exp_grenadier_equipment_guard",
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "volume": 1e-05,
+      "bounds_blender": {
+        "x": [
+          -0.011,
+          0.011
+        ],
+        "y_north": [
+          0.244,
+          0.266
+        ],
+        "z_up": [
+          1.159,
+          1.181
+        ]
+      },
+      "minimum_area": 0.0002419994998490438
+    }
+  ],
+  "total_triangles": 2656,
+  "bounds_blender": {
+    "x": [
+      -0.7477,
+      0.7477
+    ],
+    "y_north": [
+      -0.52,
+      0.575
+    ],
+    "z_up": [
+      0.0,
+      1.2866
+    ]
+  },
+  "thingDef": "Mech_GrenadierPikeman",
+  "defName": "R3D_GWD5_Exp10A_Mech_GrenadierPikeman",
+  "drawSize": 2.4,
+  "scale": 1,
+  "smoothShading": true,
+  "factionMaterials": [
+    "exp_grenadier_faction"
+  ],
+  "outlineMinSize": 0.025,
+  "notes": [
+    "Thick crescent blade-legs hugging the carapace flanks cleanly without spindly bent knees."
+  ],
+  "triangle_budget": 3500,
+  "centered_weapon": false,
+  "preview": {
+    "outline_mode": "isorim",
+    "material_properties": {
+      "exp_grenadier_visor": {
+        "Roughness": 0.24
+      },
+      "exp_grenadier_cyan": {
+        "Roughness": 0.2
+      }
+    },
+    "head_target": [
+      0,
+      0.48,
+      0.45
+    ],
+    "head_ortho_scale": 0.65
+  }
+}

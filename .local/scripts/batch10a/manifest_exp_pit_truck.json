@@ -1,0 +1,198 @@
+{
+  "key": "exp_pit_truck",
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "exp_pit_truck_palette.mtl",
+  "body": "Models/exp_pit_truck_tracks.obj",
+  "parts": [
+    {
+      "model": "Models/exp_pit_truck_cab.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        -0.00011541522690095007,
+        0
+      ]
+    },
+    {
+      "model": "Models/exp_pit_truck_scoop.obj",
+      "motion": "arm",
+      "pivot": [
+        0,
+        0.01328458477309905,
+        0.335
+      ],
+      "swing": 1
+    },
+    {
+      "model": "Models/exp_pit_truck_hopper.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        -0.00011541522690095007,
+        0
+      ]
+    },
+    {
+      "model": "Models/exp_pit_truck_hydraulics.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        -0.00011541522690095007,
+        0
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "name": "exp_pit_truck_tracks",
+      "triangles": 1046,
+      "non_manifold_edges": 0,
+      "volume": 0.04673,
+      "bounds_blender": {
+        "x": [
+          -0.3082,
+          0.3082
+        ],
+        "y_north": [
+          -0.3685,
+          0.2881
+        ],
+        "z_up": [
+          0.0,
+          0.2009
+        ]
+      },
+      "minimum_area": 2.2506403183797374e-05
+    },
+    {
+      "name": "exp_pit_truck_cab",
+      "triangles": 344,
+      "non_manifold_edges": 0,
+      "volume": 0.01387,
+      "bounds_blender": {
+        "x": [
+          -0.1742,
+          0.1742
+        ],
+        "y_north": [
+          0.067,
+          0.2948
+        ],
+        "z_up": [
+          0.1607,
+          0.4287
+        ]
+      },
+      "minimum_area": 1.819016324589029e-05
+    },
+    {
+      "name": "exp_pit_truck_scoop",
+      "triangles": 88,
+      "non_manifold_edges": 0,
+      "volume": 0.0057,
+      "bounds_blender": {
+        "x": [
+          -0.2345,
+          0.2345
+        ],
+        "y_north": [
+          0.1943,
+          0.5055
+        ],
+        "z_up": [
+          0.0052,
+          0.2779
+        ]
+      },
+      "minimum_area": 0.00018944413750432432
+    },
+    {
+      "name": "exp_pit_truck_hopper",
+      "triangles": 92,
+      "non_manifold_edges": 0,
+      "volume": 0.03963,
+      "bounds_blender": {
+        "x": [
+          -0.2412,
+          0.2412
+        ],
+        "y_north": [
+          -0.4322,
+          0.057
+        ],
+        "z_up": [
+          0.2009,
+          0.5292
+        ]
+      },
+      "minimum_area": 0.0009374207584187388
+    },
+    {
+      "name": "exp_pit_truck_hydraulics",
+      "triangles": 802,
+      "non_manifold_edges": 0,
+      "volume": 0.00138,
+      "bounds_blender": {
+        "x": [
+          -0.3048,
+          0.3048
+        ],
+        "y_north": [
+          -0.2399,
+          -0.1889
+        ],
+        "z_up": [
+          0.1674,
+          0.6297
+        ]
+      },
+      "minimum_area": 1.8997545339516364e-05
+    }
+  ],
+  "total_triangles": 2372,
+  "bounds_blender": {
+    "x": [
+      -0.3082,
+      0.3082
+    ],
+    "y_north": [
+      -0.4322,
+      0.5055
+    ],
+    "z_up": [
+      0.0,
+      0.6297
+    ]
+  },
+  "thingDef": "Mech_PitTruck",
+  "defName": "R3D_GWD5_Exp10A_Mech_PitTruck",
+  "drawSize": 1.4,
+  "scale": 1,
+  "smoothShading": true,
+  "factionMaterials": [
+    "exp_pit_truck_faction"
+  ],
+  "outlineMinSize": 0.025,
+  "notes": [
+    "LightMechanoid compact utility scale (~0.62x0.63x0.94); dual crawlers, scoop, khaki bed, hydraulic struts."
+  ],
+  "triangle_budget": 2400,
+  "centered_weapon": false,
+  "preview": {
+    "outline_mode": "isorim",
+    "material_properties": {
+      "exp_pit_truck_visor": {
+        "Roughness": 0.24
+      },
+      "exp_pit_truck_cyan": {
+        "Roughness": 0.2
+      }
+    },
+    "head_target": [
+      0,
+      0.28,
+      0.45
+    ],
+    "head_ortho_scale": 0.65
+  }
+}

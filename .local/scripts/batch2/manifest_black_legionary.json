@@ -1,0 +1,226 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "black_mech.mtl",
+  "body": "Models/black_legionary_body.obj",
+  "parts": [
+    {
+      "model": "Models/black_legionary_upper.obj",
+      "motion": "upper",
+      "pivot": [
+        0.0,
+        0.64,
+        0.0
+      ]
+    },
+    {
+      "model": "Models/black_legionary_head.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        1.13,
+        0
+      ],
+      "parent": "black_legionary_upper"
+    },
+    {
+      "model": "Models/black_legionary_weapon.obj",
+      "motion": "weapon",
+      "pivot": [
+        0.511,
+        0.625,
+        0.01
+      ],
+      "parent": "black_legionary_upper",
+      "weapon": "Gun_NeedleLauncher_Defence"
+    },
+    {
+      "model": "Models/black_legionary_leg_left.obj",
+      "motion": "leg",
+      "pivot": [
+        -0.145,
+        0.06,
+        0.0
+      ],
+      "beat": 0,
+      "swing": 10
+    },
+    {
+      "model": "Models/black_legionary_leg_right.obj",
+      "motion": "leg",
+      "pivot": [
+        0.145,
+        0.06,
+        0.0
+      ],
+      "beat": 0.5,
+      "swing": 10
+    }
+  ],
+  "smoothShading": true,
+  "stats": [
+    {
+      "name": "black_legionary_body",
+      "triangles": 576,
+      "non_manifold_edges": 0,
+      "volume": 0.12465,
+      "bounds_blender": {
+        "x": [
+          -0.4251,
+          0.4251
+        ],
+        "y_north": [
+          -0.3752,
+          0.3292
+        ],
+        "z_up": [
+          0.09,
+          0.577
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_legionary_upper",
+      "triangles": 1430,
+      "non_manifold_edges": 0,
+      "volume": 0.03766,
+      "bounds_blender": {
+        "x": [
+          -0.5066,
+          0.5066
+        ],
+        "y_north": [
+          -0.354,
+          0.3681
+        ],
+        "z_up": [
+          0.596,
+          1.067
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_legionary_head",
+      "triangles": 914,
+      "non_manifold_edges": 0,
+      "volume": 0.08031,
+      "bounds_blender": {
+        "x": [
+          -0.327,
+          0.3166
+        ],
+        "y_north": [
+          -0.3567,
+          0.2866
+        ],
+        "z_up": [
+          0.745,
+          1.3347
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_legionary_weapon",
+      "triangles": 156,
+      "non_manifold_edges": 0,
+      "volume": 0.00354,
+      "bounds_blender": {
+        "x": [
+          0.426,
+          0.562
+        ],
+        "y_north": [
+          -0.165,
+          0.415
+        ],
+        "z_up": [
+          0.563,
+          0.687
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_legionary_leg_left",
+      "triangles": 120,
+      "non_manifold_edges": 0,
+      "volume": 0.00526,
+      "bounds_blender": {
+        "x": [
+          -0.26,
+          -0.03
+        ],
+        "y_north": [
+          -0.195,
+          0.195
+        ],
+        "z_up": [
+          0.0,
+          0.125
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_legionary_leg_right",
+      "triangles": 120,
+      "non_manifold_edges": 0,
+      "volume": 0.00526,
+      "bounds_blender": {
+        "x": [
+          0.03,
+          0.26
+        ],
+        "y_north": [
+          -0.195,
+          0.195
+        ],
+        "z_up": [
+          0.0,
+          0.125
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "total_triangles": 3316,
+  "bounds_blender": {
+    "x": [
+      -0.5066,
+      0.562
+    ],
+    "y_north": [
+      -0.3752,
+      0.415
+    ],
+    "z_up": [
+      0.0,
+      1.3347
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim",
+    "head_target": [
+      0,
+      0,
+      1.13
+    ],
+    "head_ortho_scale": 0.66
+  },
+  "defName": "R3D_GWD5_BlackLegionary",
+  "thingDef": "Mech_BlackLegionary",
+  "drawSize": 1.6,
+  "chassis_source": "/home/txc_king/dev/MechModel/.local/scripts",
+  "fixed_noir_colors": true,
+  "age_stage": "Cutout, no mask",
+  "waist_clearance": "Closed horizontal seam; full yaw checked on exported OBJ",
+  "stride": 0.8,
+  "revision": "batch2_v2",
+  "waist_mount_blender": [
+    0.5109999775886536,
+    0.009999999776482582,
+    0.625
+  ]
+}

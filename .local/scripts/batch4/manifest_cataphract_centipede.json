@@ -1,0 +1,382 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "cataphract_centipede.mtl",
+  "body": "Models/cataphract_centipede_anchor.obj",
+  "parts": [
+    {
+      "model": "Models/cataphract_centipede_body.obj",
+      "motion": "upper",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Models/cataphract_centipede_seg2.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "cataphract_centipede_body"
+    },
+    {
+      "model": "Models/cataphract_centipede_seg3.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "cataphract_centipede_body"
+    },
+    {
+      "model": "Models/cataphract_centipede_seg4.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "cataphract_centipede_body"
+    },
+    {
+      "model": "Models/cataphract_centipede_seg5.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "cataphract_centipede_body"
+    },
+    {
+      "model": "Models/cataphract_centipede_seg6.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "cataphract_centipede_body"
+    },
+    {
+      "model": "Models/cataphract_centipede_head.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "cataphract_centipede_body"
+    },
+    {
+      "model": "Models/cataphract_centipede_bridge.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "cataphract_centipede_body"
+    },
+    {
+      "model": "Models/cataphract_centipede_weapon_fy.obj",
+      "motion": "weapon",
+      "pivot": [
+        0.92,
+        0.87,
+        0.2
+      ],
+      "parent": "cataphract_centipede_body",
+      "weapon": "CataphractCentipede_FY"
+    },
+    {
+      "model": "Models/cataphract_centipede_weapon_sr.obj",
+      "motion": "weapon",
+      "pivot": [
+        0.92,
+        0.87,
+        0.2
+      ],
+      "parent": "cataphract_centipede_body",
+      "weapon": "CataphractCentipede_SR"
+    }
+  ],
+  "factionMaterials": [
+    "cataphract_centipede_faction"
+  ],
+  "smoothShading": true,
+  "scale": 2.6666666666666665,
+  "stats": [
+    {
+      "name": "cataphract_centipede_anchor",
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "volume": 1e-05,
+      "bounds_blender": {
+        "x": [
+          -0.012,
+          0.012
+        ],
+        "y_north": [
+          -0.012,
+          0.012
+        ],
+        "z_up": [
+          0.063,
+          0.087
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "cataphract_centipede_body",
+      "triangles": 660,
+      "non_manifold_edges": 0,
+      "volume": 0.48353,
+      "bounds_blender": {
+        "x": [
+          -0.7515,
+          0.7515
+        ],
+        "y_north": [
+          -0.9259,
+          1.2662
+        ],
+        "z_up": [
+          0.0,
+          1.385
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "cataphract_centipede_seg2",
+      "triangles": 312,
+      "non_manifold_edges": 0,
+      "volume": 0.09323,
+      "bounds_blender": {
+        "x": [
+          -0.72,
+          0.72
+        ],
+        "y_north": [
+          -0.5046,
+          0.375
+        ],
+        "z_up": [
+          0.1618,
+          1.36
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "cataphract_centipede_seg3",
+      "triangles": 390,
+      "non_manifold_edges": 0,
+      "volume": 0.07917,
+      "bounds_blender": {
+        "x": [
+          -0.6711,
+          0.6711
+        ],
+        "y_north": [
+          -0.8018,
+          0.055
+        ],
+        "z_up": [
+          0.1151,
+          1.28
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "cataphract_centipede_seg4",
+      "triangles": 336,
+      "non_manifold_edges": 0,
+      "volume": 0.06601,
+      "bounds_blender": {
+        "x": [
+          -0.6055,
+          0.6033
+        ],
+        "y_north": [
+          -1.0708,
+          -0.235
+        ],
+        "z_up": [
+          0.1016,
+          1.15
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "cataphract_centipede_seg5",
+      "triangles": 324,
+      "non_manifold_edges": 0,
+      "volume": 0.07127,
+      "bounds_blender": {
+        "x": [
+          -0.5087,
+          0.5087
+        ],
+        "y_north": [
+          -1.3045,
+          -0.495
+        ],
+        "z_up": [
+          0.0947,
+          1.01
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "cataphract_centipede_seg6",
+      "triangles": 188,
+      "non_manifold_edges": 0,
+      "volume": 0.03762,
+      "bounds_blender": {
+        "x": [
+          -0.3769,
+          0.3769
+        ],
+        "y_north": [
+          -1.365,
+          -1.0012
+        ],
+        "z_up": [
+          0.2274,
+          0.8893
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "cataphract_centipede_head",
+      "triangles": 888,
+      "non_manifold_edges": 0,
+      "volume": 0.51265,
+      "bounds_blender": {
+        "x": [
+          -0.5361,
+          0.5361
+        ],
+        "y_north": [
+          0.525,
+          1.4525
+        ],
+        "z_up": [
+          0.085,
+          1.145
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "cataphract_centipede_bridge",
+      "triangles": 998,
+      "non_manifold_edges": 0,
+      "volume": 0.14029,
+      "bounds_blender": {
+        "x": [
+          -0.401,
+          0.401
+        ],
+        "y_north": [
+          -0.78,
+          0.3748
+        ],
+        "z_up": [
+          1.136,
+          1.92
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "cataphract_centipede_weapon_fy",
+      "triangles": 1238,
+      "non_manifold_edges": 0,
+      "volume": 0.13164,
+      "bounds_blender": {
+        "x": [
+          0.774,
+          1.1235
+        ],
+        "y_north": [
+          -0.312,
+          0.7371
+        ],
+        "z_up": [
+          0.4485,
+          1.3043
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "cataphract_centipede_weapon_sr",
+      "triangles": 1138,
+      "non_manifold_edges": 0,
+      "volume": 0.10972,
+      "bounds_blender": {
+        "x": [
+          0.774,
+          1.092
+        ],
+        "y_north": [
+          -0.306,
+          0.7204
+        ],
+        "z_up": [
+          0.4934,
+          1.2466
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "revision": "v3",
+  "mounted_scale": 1.15,
+  "mount_blender": [
+    1.025,
+    0.2,
+    0.87
+  ],
+  "total_triangles": 5346,
+  "equipped_triangles": {
+    "FY": 5346,
+    "SR": 5246
+  },
+  "equipment_variants": [
+    "CataphractCentipede_FY",
+    "CataphractCentipede_SR"
+  ],
+  "defName": "R3D_GWD5_CataphractCentipede",
+  "thingDef": "Mech_CataphractCentipede",
+  "preview": {
+    "outline_mode": "isorim",
+    "head_target": [
+      0,
+      0.85,
+      0.99
+    ],
+    "head_ortho_scale": 1.72
+  },
+  "notes": [
+    "Accepted v2 centipede body, SR and all MTL files are byte-identical.",
+    "V3 changes only FY fuel cells and their mounting rail; original non-ammo export frame retained."
+  ],
+  "fy_standalone_origin_canonical": [
+    0.06371480226516724,
+    0.01090000569820404,
+    0.005550414323806763
+  ]
+}

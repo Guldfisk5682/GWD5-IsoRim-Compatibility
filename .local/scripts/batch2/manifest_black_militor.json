@@ -1,0 +1,192 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "black_mech.mtl",
+  "body": "Models/black_militor_body.obj",
+  "parts": [
+    {
+      "model": "Models/black_militor_upper.obj",
+      "motion": "upper",
+      "pivot": [
+        0.0,
+        0.5,
+        -0.015
+      ]
+    },
+    {
+      "model": "Models/black_militor_head.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0.9,
+        0
+      ],
+      "parent": "black_militor_upper"
+    },
+    {
+      "model": "Models/black_militor_weapon.obj",
+      "motion": "weapon",
+      "pivot": [
+        0.375,
+        0.445,
+        0.025
+      ],
+      "parent": "black_militor_upper",
+      "weapon": "Gun_MiniShotgun"
+    },
+    {
+      "model": "Models/black_militor_wheel.obj",
+      "motion": "wheel",
+      "pivot": [
+        0.0,
+        0.18,
+        0.005
+      ],
+      "radius": 0.18
+    }
+  ],
+  "smoothShading": true,
+  "stats": [
+    {
+      "name": "black_militor_body",
+      "triangles": 1118,
+      "non_manifold_edges": 0,
+      "volume": 0.03965,
+      "bounds_blender": {
+        "x": [
+          -0.3063,
+          0.3063
+        ],
+        "y_north": [
+          -0.2836,
+          0.297
+        ],
+        "z_up": [
+          0.01,
+          0.5261
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_militor_upper",
+      "triangles": 1580,
+      "non_manifold_edges": 0,
+      "volume": 0.02761,
+      "bounds_blender": {
+        "x": [
+          -0.2975,
+          0.2975
+        ],
+        "y_north": [
+          -0.2325,
+          0.2505
+        ],
+        "z_up": [
+          0.508,
+          0.745
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_militor_head",
+      "triangles": 682,
+      "non_manifold_edges": 0,
+      "volume": 0.04609,
+      "bounds_blender": {
+        "x": [
+          -0.288,
+          0.288
+        ],
+        "y_north": [
+          -0.326,
+          0.256
+        ],
+        "z_up": [
+          0.601,
+          1.099
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_militor_weapon",
+      "triangles": 226,
+      "non_manifold_edges": 0,
+      "volume": 0.00192,
+      "bounds_blender": {
+        "x": [
+          0.31,
+          0.426
+        ],
+        "y_north": [
+          -0.083,
+          0.246
+        ],
+        "z_up": [
+          0.394,
+          0.485
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_militor_wheel",
+      "triangles": 160,
+      "non_manifold_edges": 0,
+      "volume": 0.02221,
+      "bounds_blender": {
+        "x": [
+          -0.18,
+          0.18
+        ],
+        "y_north": [
+          -0.175,
+          0.185
+        ],
+        "z_up": [
+          0.0,
+          0.36
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "total_triangles": 3766,
+  "bounds_blender": {
+    "x": [
+      -0.3063,
+      0.426
+    ],
+    "y_north": [
+      -0.326,
+      0.297
+    ],
+    "z_up": [
+      0.0,
+      1.099
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim",
+    "head_target": [
+      0,
+      0,
+      0.9
+    ],
+    "head_ortho_scale": 0.66
+  },
+  "defName": "R3D_GWD5_BlackMilitor",
+  "thingDef": "Mech_BlackMilitor",
+  "drawSize": 1.25,
+  "chassis_source": "/home/txc_king/dev/MechModel/.local/scripts",
+  "fixed_noir_colors": true,
+  "age_stage": "Cutout, no mask",
+  "waist_clearance": "Closed horizontal seam; full yaw checked on exported OBJ",
+  "revision": "batch2_v2",
+  "waist_mount_blender": [
+    0.3749999701976776,
+    0.02500000037252903,
+    0.445000022649765
+  ]
+}

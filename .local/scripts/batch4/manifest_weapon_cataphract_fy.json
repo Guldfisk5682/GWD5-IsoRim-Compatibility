@@ -1,0 +1,39 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "weapon_cataphract_fy.mtl",
+  "body": "Models/weapon_cataphract_fy.obj",
+  "parts": [],
+  "factionMaterials": [],
+  "smoothShading": true,
+  "centered_weapon": true,
+  "total_triangles": 1182,
+  "stats": [
+    {
+      "name": "weapon_cataphract_fy",
+      "triangles": 1182,
+      "non_manifold_edges": 0,
+      "volume": 1.63369,
+      "bounds_blender": {
+        "x": [
+          -1.2163,
+          1.2163
+        ],
+        "y_north": [
+          -0.3021,
+          0.4712
+        ],
+        "z_up": [
+          -0.9923,
+          0.9923
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "defName": "R3D_GWD5_CataphractCentipede_FY",
+  "thingDef": "CataphractCentipede_FY",
+  "preview": {
+    "outline_mode": "isorim"
+  },
+  "revision": "v3"
+}

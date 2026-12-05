@@ -1,0 +1,57 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "marine_lancer.mtl",
+  "smoothShading": true,
+  "factionMaterials": [],
+  "body": "Models/weapon_marine_psy_lance.obj",
+  "parts": [],
+  "stats": [
+    {
+      "name": "weapon_marine_psy_lance",
+      "triangles": 236,
+      "non_manifold_edges": 0,
+      "volume": 0.02221,
+      "bounds_blender": {
+        "x": [
+          -0.615,
+          0.615
+        ],
+        "y_north": [
+          -0.05,
+          0.05
+        ],
+        "z_up": [
+          -0.14,
+          0.14
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "total_triangles": 236,
+  "bounds_blender": {
+    "x": [
+      -0.615,
+      0.615
+    ],
+    "y_north": [
+      -0.05,
+      0.05
+    ],
+    "z_up": [
+      -0.14,
+      0.14
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim",
+    "front_ortho_scale": 1.8,
+    "head_target": [
+      0,
+      0,
+      0
+    ],
+    "head_ortho_scale": 1.5
+  },
+  "centered_weapon": true
+}

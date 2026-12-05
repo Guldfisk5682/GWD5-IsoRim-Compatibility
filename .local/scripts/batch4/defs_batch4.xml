@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_CataphractCentipede</defName>
+    <model>Models/cataphract_centipede_anchor.obj</model>
+    <mech>true</mech>
+    <scale>2.66666667</scale>
+    <stride>0.8</stride>
+    <factionMaterials>
+      <li>cataphract_centipede_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/cataphract_centipede_body.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_seg2.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>cataphract_centipede_body</parent>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_seg3.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>cataphract_centipede_body</parent>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_seg4.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>cataphract_centipede_body</parent>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_seg5.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>cataphract_centipede_body</parent>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_seg6.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>cataphract_centipede_body</parent>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>cataphract_centipede_body</parent>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_bridge.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0, 0)</pivot>
+        <parent>cataphract_centipede_body</parent>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_weapon_fy.obj</model>
+        <motion>weapon</motion>
+        <pivot>(1.025, 0.87, 0.2)</pivot>
+        <parent>cataphract_centipede_body</parent>
+        <weapon>CataphractCentipede_FY</weapon>
+      </li>
+      <li>
+        <model>Models/cataphract_centipede_weapon_sr.obj</model>
+        <motion>weapon</motion>
+        <pivot>(1.025, 0.87, 0.2)</pivot>
+        <parent>cataphract_centipede_body</parent>
+        <weapon>CataphractCentipede_SR</weapon>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_CataphractCentipede_FY</defName>
+    <model>Models/weapon_cataphract_fy.obj</model>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_CataphractCentipede_SR</defName>
+    <model>Models/weapon_cataphract_sr.obj</model>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+  </IsoRim.ModelDef>
+</Defs>

@@ -1,0 +1,238 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Expanded_Ergate</defName>
+    <model>Models/exp_ergate_anchor.obj</model>
+    <scale>1</scale>
+    <mech>true</mech>
+    <stride>1.2</stride>
+    <factionMaterials>
+      <li>exp_ergate_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/exp_ergate_body.obj</model>
+        <motion>upper</motion>
+        <pivot>(0.0, 0, 0.2601)</pivot>
+      </li>
+      <li>
+        <model>Models/exp_ergate_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0.0, 0, 0.2601)</pivot>
+        <parent>exp_ergate_body</parent>
+      </li>
+      <li>
+        <model>Models/exp_ergate_leg_l1.obj</model>
+        <motion>leg</motion>
+        <pivot>(-0.6507, 0.3593, 0.4718)</pivot>
+        <parent>exp_ergate_body</parent>
+        <beat>0.0</beat>
+        <swing>5</swing>
+      </li>
+      <li>
+        <model>Models/exp_ergate_leg_r1.obj</model>
+        <motion>leg</motion>
+        <pivot>(0.6507, 0.3593, 0.4718)</pivot>
+        <parent>exp_ergate_body</parent>
+        <beat>0.5</beat>
+        <swing>5</swing>
+      </li>
+      <li>
+        <model>Models/exp_ergate_leg_l2.obj</model>
+        <motion>leg</motion>
+        <pivot>(-0.7557, 0.4593, -0.1211)</pivot>
+        <parent>exp_ergate_body</parent>
+        <beat>0.5</beat>
+        <swing>5</swing>
+      </li>
+      <li>
+        <model>Models/exp_ergate_leg_r2.obj</model>
+        <motion>leg</motion>
+        <pivot>(0.7557, 0.4593, -0.1211)</pivot>
+        <parent>exp_ergate_body</parent>
+        <beat>0.0</beat>
+        <swing>5</swing>
+      </li>
+      <li>
+        <model>Models/exp_ergate_leg_l3.obj</model>
+        <motion>leg</motion>
+        <pivot>(-0.7347, 0.5393, -0.7353)</pivot>
+        <parent>exp_ergate_body</parent>
+        <beat>0.0</beat>
+        <swing>5</swing>
+      </li>
+      <li>
+        <model>Models/exp_ergate_leg_r3.obj</model>
+        <motion>leg</motion>
+        <pivot>(0.7347, 0.5393, -0.7353)</pivot>
+        <parent>exp_ergate_body</parent>
+        <beat>0.5</beat>
+        <swing>5</swing>
+      </li>
+      <li>
+        <model>Models/exp_ergate_weapon_mount.obj</model>
+        <motion>weapon</motion>
+        <pivot>(1.2805, 1.1, -0.1211)</pivot>
+        <parent>exp_ergate_body</parent>
+        <weapon>Gun_BuildingDestroyer</weapon>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Expanded_March</defName>
+    <model>Models/exp_march_anchor.obj</model>
+    <scale>1</scale>
+    <mech>true</mech>
+    <stride>1.2</stride>
+    <factionMaterials>
+      <li>exp_march_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/exp_march_body.obj</model>
+        <motion>upper</motion>
+        <pivot>(0.0, 0, 0.1136)</pivot>
+      </li>
+      <li>
+        <model>Models/exp_march_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0.0, 0, 0.1136)</pivot>
+        <parent>exp_march_body</parent>
+      </li>
+      <li>
+        <model>Models/exp_march_claw_l.obj</model>
+        <motion>leg</motion>
+        <pivot>(-1.2298, 1.65, 1.1129)</pivot>
+        <parent>exp_march_body</parent>
+        <beat>0.5</beat>
+        <swing>3</swing>
+      </li>
+      <li>
+        <model>Models/exp_march_leg_lfront.obj</model>
+        <motion>leg</motion>
+        <pivot>(-1.3643, 0.5681, -0.3703)</pivot>
+        <parent>exp_march_body</parent>
+        <beat>0.5</beat>
+        <swing>3</swing>
+      </li>
+      <li>
+        <model>Models/exp_march_leg_lrear.obj</model>
+        <motion>leg</motion>
+        <pivot>(-1.1914, 0.5681, -1.1066)</pivot>
+        <parent>exp_march_body</parent>
+        <beat>0</beat>
+        <swing>3</swing>
+      </li>
+      <li>
+        <model>Models/exp_march_claw_r.obj</model>
+        <motion>leg</motion>
+        <pivot>(1.2298, 1.65, 1.1129)</pivot>
+        <parent>exp_march_body</parent>
+        <beat>0</beat>
+        <swing>3</swing>
+      </li>
+      <li>
+        <model>Models/exp_march_leg_rfront.obj</model>
+        <motion>leg</motion>
+        <pivot>(1.3643, 0.5681, -0.3703)</pivot>
+        <parent>exp_march_body</parent>
+        <beat>0</beat>
+        <swing>3</swing>
+      </li>
+      <li>
+        <model>Models/exp_march_leg_rrear.obj</model>
+        <motion>leg</motion>
+        <pivot>(1.1914, 0.5681, -1.1066)</pivot>
+        <parent>exp_march_body</parent>
+        <beat>0.5</beat>
+        <swing>3</swing>
+      </li>
+      <li>
+        <model>Models/exp_march_cannon.obj</model>
+        <motion>weapon</motion>
+        <pivot>(2.3059, 1.35, 0.6921)</pivot>
+        <parent>exp_march_body</parent>
+        <weapon>QCWF_MarchingDestroyerCannon</weapon>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Expanded_Tyrant</defName>
+    <model>Models/exp_tyrant_anchor.obj</model>
+    <scale>1</scale>
+    <mech>true</mech>
+    <stride>1.2</stride>
+    <factionMaterials>
+      <li>exp_tyrant_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/exp_tyrant_body.obj</model>
+        <motion>upper</motion>
+        <pivot>(0.0, 0, 0.4523)</pivot>
+      </li>
+      <li>
+        <model>Models/exp_tyrant_claw_l.obj</model>
+        <motion>leg</motion>
+        <pivot>(-1.7456, 1.6, 0.8827)</pivot>
+        <parent>exp_tyrant_body</parent>
+        <beat>0.5</beat>
+        <swing>3</swing>
+      </li>
+      <li>
+        <model>Models/exp_tyrant_leg_l1.obj</model>
+        <motion>leg</motion>
+        <pivot>(-0.5165, 0.25, -0.4852)</pivot>
+        <parent>exp_tyrant_body</parent>
+        <beat>0.0</beat>
+        <swing>2</swing>
+      </li>
+      <li>
+        <model>Models/exp_tyrant_leg_l2.obj</model>
+        <motion>leg</motion>
+        <pivot>(-0.3919, 0.25, -1.4226)</pivot>
+        <parent>exp_tyrant_body</parent>
+        <beat>0.5</beat>
+        <swing>2</swing>
+      </li>
+      <li>
+        <model>Models/exp_tyrant_claw_r.obj</model>
+        <motion>leg</motion>
+        <pivot>(1.7456, 1.6, 0.8827)</pivot>
+        <parent>exp_tyrant_body</parent>
+        <beat>0</beat>
+        <swing>3</swing>
+      </li>
+      <li>
+        <model>Models/exp_tyrant_leg_r1.obj</model>
+        <motion>leg</motion>
+        <pivot>(0.5165, 0.25, -0.4852)</pivot>
+        <parent>exp_tyrant_body</parent>
+        <beat>0.5</beat>
+        <swing>2</swing>
+      </li>
+      <li>
+        <model>Models/exp_tyrant_leg_r2.obj</model>
+        <motion>leg</motion>
+        <pivot>(0.3919, 0.25, -1.4226)</pivot>
+        <parent>exp_tyrant_body</parent>
+        <beat>0.0</beat>
+        <swing>2</swing>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Expanded_BuildingDestroyer</defName>
+    <model>Models/exp_ergate_weapon.obj</model>
+    <scale>1</scale>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Expanded_MarchingDestroyerCannon</defName>
+    <model>Models/exp_march_weapon.obj</model>
+    <scale>1</scale>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+  </IsoRim.ModelDef>
+</Defs>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- STAGED ONLY. Coordinator integrates after reviewing Batch 6. Api 69+. -->
+  <IsoRim.ApparelModelDef>
+    <defName>R3D_GWD5_BlackHat</defName>
+    <apparel>Apparel_GD_BlackHat</apparel>
+    <slot>Head</slot>
+    <model>Models/apparel_gd_black_hat.obj</model>
+  </IsoRim.ApparelModelDef>
+  <IsoRim.ApparelModelDef>
+    <defName>R3D_GWD5_BlackWindbreaker</defName>
+    <apparel>Apparel_GD_BlackWindbreaker</apparel>
+    <slot>Body</slot>
+    <under>Hidden</under>
+    <model>Models/apparel_gd_black_windbreaker_male.obj</model>
+    <bodyModels>
+      <male>Models/apparel_gd_black_windbreaker_male.obj</male>
+      <female>Models/apparel_gd_black_windbreaker_female.obj</female>
+      <thin>Models/apparel_gd_black_windbreaker_thin.obj</thin>
+      <fat>Models/apparel_gd_black_windbreaker_fat.obj</fat>
+      <hulk>Models/apparel_gd_black_windbreaker_hulk.obj</hulk>
+    </bodyModels>
+  </IsoRim.ApparelModelDef>
+  <IsoRim.WornGearDef>
+    <defName>R3D_GWD5_PolarizedLight</defName>
+    <apparel>GD_PolarizedLight</apparel>
+    <model>Models/apparel_gd_polarized_light.obj</model>
+    <mount>belt</mount>
+  </IsoRim.WornGearDef>
+</Defs>

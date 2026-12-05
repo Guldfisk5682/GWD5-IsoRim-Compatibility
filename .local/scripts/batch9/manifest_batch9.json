@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "axes": "Blender X east, Y north, Z up; local weapons +X; native OBJ loader restores Z north",
+  "stats": {
+    "exostrider_leg_master": {
+      "name": "exostrider_leg_master",
+      "triangles": 652,
+      "non_manifold_edges": 0,
+      "volume": 5.19054,
+      "bounds_blender": {
+        "x": [
+          -0.3614,
+          3.54
+        ],
+        "y_north": [
+          -1.2241,
+          1.4983
+        ],
+        "z_up": [
+          0.0,
+          3.7241
+        ]
+      },
+      "inward_components_repaired": 0,
+      "group": "leg_reference",
+      "sha256": "94584093382f666b6cca4b9bf1d8c16d385fb34f80a49d676bc5e89d50190c29"
+    },
+    "exostrider_hull": {
+      "name": "exostrider_hull",
+      "triangles": 8080,
+      "non_manifold_edges": 0,
+      "volume": 67.70041,
+      "bounds_blender": {
+        "x": [
+          -5.76,
+          5.76
+        ],
+        "y_north": [
+          -4.2632,
+          4.58
+        ],
+        "z_up": [
+          0.0,
+          4.62
+        ]
+      },
+      "inward_components_repaired": 0,
+      "group": "hull",
+      "sha256": "31916dfe09e79077ea4f9d413ee592b8c76a255125fe15fb1cc5f1887f8fd2e4"
+    },
+    "exostrider_hull_wounded": {
+      "name": "exostrider_hull_wounded",
+      "triangles": 9052,
+      "non_manifold_edges": 0,
+      "volume": 67.43086,
+      "bounds_blender": {
+        "x": [
+          -5.76,
+          5.76
+        ],
+        "y_north": [
+          -4.2632,
+          4.58
+        ],
+        "z_up": [
+          0.0,
+          4.62
+        ]
+      },
+      "inward_components_repaired": 0,
+      "group": "hull",
+      "sha256": "89ec1a54a78b931bfcbf0881c95b088b94673b4aa5caa498ab86b1443540694d"
+    },
+    "exostrider_cannon_main": {
+      "name": "exostrider_cannon_main",
+      "triangles": 1204,
+      "non_manifold_edges": 0,
+      "volume": 3.91743,
+      "bounds_blender": {
+        "x": [
+          -1.3,
+          2.91
+        ],
+        "y_north": [
+          -1.18,
+          1.18
+        ],
+        "z_up": [
+          0.0,
+          1.1406
+        ]
+      },
+      "inward_components_repaired": 0,
+      "group": "main",
+      "sha256": "1c3fbb6d47e62d5d9c144c3e508ca4abf57ec329d4c30e711408c7d539990f9c"
+    },
+    "exostrider_cannon_sub": {
+      "name": "exostrider_cannon_sub",
+      "triangles": 460,
+      "non_manifold_edges": 0,
+      "volume": 0.79174,
+      "bounds_blender": {
+        "x": [
+          -0.59,
+          0.86
+        ],
+        "y_north": [
+          -0.68,
+          0.68
+        ],
+        "z_up": [
+          0.0,
+          0.66
+        ]
+      },
+      "inward_components_repaired": 0,
+      "group": "sub",
+      "sha256": "26dd3a8f14c891002b14bbf3f4a08f52dcbf4a189f2dbe399bcfa0bbd8429e05"
+    },
+    "exostrider_cannon_charge": {
+      "name": "exostrider_cannon_charge",
+      "triangles": 376,
+      "non_manifold_edges": 0,
+      "volume": 0.42526,
+      "bounds_blender": {
+        "x": [
+          -0.55,
+          0.87
+        ],
+        "y_north": [
+          -0.47,
+          0.47
+        ],
+        "z_up": [
+          0.0,
+          0.591
+        ]
+      },
+      "inward_components_repaired": 0,
+      "group": "charge",
+      "sha256": "10f7d7a8a5ebcb23c442196e9381aeeceb4eff3160c468869931d05c84f5400b"
+    },
+    "bldg_gwd5_puzzle_pillar": {
+      "name": "bldg_gwd5_puzzle_pillar",
+      "triangles": 444,
+      "non_manifold_edges": 0,
+      "volume": 0.70857,
+      "bounds_blender": {
+        "x": [
+          -0.36,
+          0.36
+        ],
+        "y_north": [
+          -0.36,
+          0.36
+        ],
+        "z_up": [
+          0.0,
+          2.25
+        ]
+      },
+      "inward_components_repaired": 0,
+      "group": "pillar",
+      "sha256": "b433f203d45c2c6ac58ea69123fcfaca8bd880759b1f7dd997ccb691d5986592"
+    },
+    "bldg_gwd5_puzzle_pillar_lit": {
+      "name": "bldg_gwd5_puzzle_pillar_lit",
+      "triangles": 444,
+      "non_manifold_edges": 0,
+      "volume": 0.70857,
+      "bounds_blender": {
+        "x": [
+          -0.36,
+          0.36
+        ],
+        "y_north": [
+          -0.36,
+          0.36
+        ],
+        "z_up": [
+          0.0,
+          2.25
+        ]
+      },
+      "inward_components_repaired": 0,
+      "group": "pillar",
+      "sha256": "530287eb1722cb46d9106c734ccde4eb9375a53930e0a57d9beba572a84a495f"
+    }
+  },
+  "main_height": 4.64,
+  "mounts_blender": {
+    "sub_l": [
+      -2.45,
+      3.2,
+      4.14
+    ],
+    "sub_r": [
+      2.45,
+      3.2,
+      4.14
+    ],
+    "charge_l": [
+      -2.52,
+      0.6,
+      4.14
+    ],
+    "charge_r": [
+      2.52,
+      0.6,
+      4.14
+    ]
+  },
+  "mounts_isorim": {
+    "sub_l": [
+      -2.45,
+      4.14,
+      3.2
+    ],
+    "sub_r": [
+      2.45,
+      4.14,
+      3.2
+    ],
+    "charge_l": [
+      -2.52,
+      4.14,
+      0.6
+    ],
+    "charge_r": [
+      2.52,
+      4.14,
+      0.6
+    ]
+  },
+  "leg_rig": {
+    "lf": [
+      [
+        -2.6,
+        -1.5,
+        0
+      ],
+      [
+        -0.64278761,
+        -0.76604444
+      ]
+    ],
+    "rf": [
+      [
+        2.6,
+        -1.5,
+        0
+      ],
+      [
+        0.64278761,
+        -0.76604444
+      ]
+    ],
+    "lm": [
+      [
+        -2.22,
+        -0.095,
+        0
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "rm": [
+      [
+        2.22,
+        -0.095,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "lh": [
+      [
+        -1.784,
+        1.575,
+        0
+      ],
+      [
+        -0.96592583,
+        0.25881905
+      ]
+    ],
+    "rh": [
+      [
+        1.784,
+        1.575,
+        0
+      ],
+      [
+        0.96592583,
+        0.25881905
+      ]
+    ]
+  },
+  "palette": {
+    "exo_armor": [
+      0.7607843137254902,
+      0.7647058823529411,
+      0.7098039215686275
+    ],
+    "exo_edge": [
+      0.6823529411764706,
+      0.6862745098039216,
+      0.6313725490196078
+    ],
+    "exo_high": [
+      0.8313725490196079,
+      0.8313725490196079,
+      0.792156862745098
+    ],
+    "exo_dark": [
+      0.20392156862745098,
+      0.21568627450980393,
+      0.23529411764705882
+    ],
+    "exo_steel": [
+      0.3333333333333333,
+      0.34901960784313724,
+      0.3764705882352941
+    ],
+    "exo_recess": [
+      0.12549019607843137,
+      0.13725490196078433,
+      0.1568627450980392
+    ],
+    "exo_lens": [
+      0.08627450980392157,
+      0.09803921568627451,
+      0.10588235294117647
+    ],
+    "exo_glint": [
+      0.44313725490196076,
+      0.4666666666666667,
+      0.4745098039215686
+    ],
+    "exo_bronze": [
+      0.5568627450980392,
+      0.4980392156862745,
+      0.43137254901960786
+    ],
+    "exo_bronze_dark": [
+      0.4470588235294118,
+      0.39215686274509803,
+      0.33725490196078434
+    ],
+    "exo_bronze_high": [
+      0.6823529411764706,
+      0.6313725490196078,
+      0.5529411764705883
+    ],
+    "exo_rust": [
+      0.4549019607843137,
+      0.3764705882352941,
+      0.30196078431372547
+    ],
+    "exo_scorch": [
+      0.3176470588235294,
+      0.2784313725490196,
+      0.24313725490196078
+    ],
+    "glow_thermal": [
+      0.6509803921568628,
+      0.16862745098039217,
+      0.21176470588235294
+    ],
+    "glow_styx": [
+      0.9333333333333333,
+      0.41568627450980394,
+      0.10196078431372549
+    ],
+    "exo_etch": [
+      0.8117647058823529,
+      0.803921568627451,
+      0.5137254901960784
+    ],
+    "glow_puzzle": [
+      0.8745098039215686,
+      0.8666666666666667,
+      0.396078431372549
+    ]
+  },
+  "native_main_top": true,
+  "hull_pitch_degrees": 0,
+  "source_puzzle_true_color": "red; requested Batch 9 yellow overrides original red overlay",
+  "live_triangles": 10956
+}

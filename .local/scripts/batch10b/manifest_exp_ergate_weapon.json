@@ -1,0 +1,16 @@
+{
+  "label": "BuildingDestroyer",
+  "thingDef": "Gun_BuildingDestroyer",
+  "defName": "R3D_GWD5_Expanded_BuildingDestroyer",
+  "scale": 1,
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "exp_ergate.mtl",
+  "body": "Models/exp_ergate_weapon.obj",
+  "parts": [],
+  "centered_weapon": true,
+  "smoothShading": true,
+  "preview": {
+    "outline_mode": "isorim"
+  },
+  "factionMaterials": []
+}

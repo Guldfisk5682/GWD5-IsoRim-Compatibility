@@ -1,0 +1,55 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "black_mech.mtl",
+  "body": "Models/weapon_high_charge_lance.obj",
+  "parts": [],
+  "smoothShading": true,
+  "stats": [
+    {
+      "name": "weapon_high_charge_lance",
+      "triangles": 438,
+      "non_manifold_edges": 0,
+      "volume": 0.01295,
+      "bounds_blender": {
+        "x": [
+          -0.46,
+          0.46
+        ],
+        "y_north": [
+          -0.044,
+          0.044
+        ],
+        "z_up": [
+          -0.19,
+          0.19
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "total_triangles": 438,
+  "bounds_blender": {
+    "x": [
+      -0.46,
+      0.46
+    ],
+    "y_north": [
+      -0.044,
+      0.044
+    ],
+    "z_up": [
+      -0.19,
+      0.19
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim",
+    "head_target": [
+      0,
+      0,
+      0
+    ],
+    "head_ortho_scale": 0.66
+  },
+  "centered_weapon": true
+}

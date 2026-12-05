@@ -1,0 +1,192 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "black_mech.mtl",
+  "body": "Models/black_tesseron_body.obj",
+  "parts": [
+    {
+      "model": "Models/black_tesseron_upper.obj",
+      "motion": "upper",
+      "pivot": [
+        0,
+        0.68,
+        0
+      ]
+    },
+    {
+      "model": "Models/black_tesseron_head.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        1.19,
+        0
+      ],
+      "parent": "black_tesseron_upper"
+    },
+    {
+      "model": "Models/black_tesseron_weapon.obj",
+      "motion": "weapon",
+      "pivot": [
+        0.496,
+        0.61,
+        0.025
+      ],
+      "parent": "black_tesseron_upper",
+      "weapon": "Gun_BeamGraser"
+    },
+    {
+      "model": "Models/black_tesseron_wheel.obj",
+      "motion": "wheel",
+      "pivot": [
+        0,
+        0.22,
+        0.03
+      ],
+      "radius": 0.22
+    }
+  ],
+  "smoothShading": true,
+  "stats": [
+    {
+      "name": "black_tesseron_body",
+      "triangles": 966,
+      "non_manifold_edges": 0,
+      "volume": 0.04893,
+      "bounds_blender": {
+        "x": [
+          -0.344,
+          0.344
+        ],
+        "y_north": [
+          -0.393,
+          0.2891
+        ],
+        "z_up": [
+          0.0326,
+          0.651
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_tesseron_upper",
+      "triangles": 1298,
+      "non_manifold_edges": 0,
+      "volume": 0.02896,
+      "bounds_blender": {
+        "x": [
+          -0.346,
+          0.346
+        ],
+        "y_north": [
+          -0.314,
+          0.2592
+        ],
+        "z_up": [
+          0.656,
+          0.977
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_tesseron_head",
+      "triangles": 982,
+      "non_manifold_edges": 0,
+      "volume": 0.04185,
+      "bounds_blender": {
+        "x": [
+          -0.281,
+          0.281
+        ],
+        "y_north": [
+          -0.323,
+          0.363
+        ],
+        "z_up": [
+          0.6937,
+          1.3767
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_tesseron_weapon",
+      "triangles": 332,
+      "non_manifold_edges": 0,
+      "volume": 0.00434,
+      "bounds_blender": {
+        "x": [
+          0.346,
+          0.546
+        ],
+        "y_north": [
+          -0.211,
+          0.261
+        ],
+        "z_up": [
+          0.535,
+          0.693
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_tesseron_wheel",
+      "triangles": 160,
+      "non_manifold_edges": 0,
+      "volume": 0.04055,
+      "bounds_blender": {
+        "x": [
+          -0.22,
+          0.22
+        ],
+        "y_north": [
+          -0.19,
+          0.25
+        ],
+        "z_up": [
+          0.0,
+          0.44
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "total_triangles": 3738,
+  "bounds_blender": {
+    "x": [
+      -0.346,
+      0.546
+    ],
+    "y_north": [
+      -0.393,
+      0.363
+    ],
+    "z_up": [
+      0.0,
+      1.3767
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim",
+    "head_target": [
+      0,
+      0,
+      1.19
+    ],
+    "head_ortho_scale": 0.66
+  },
+  "defName": "R3D_GWD5_BlackTesseron",
+  "thingDef": "Mech_BlackTesseron",
+  "drawSize": 1.6,
+  "chassis_source": "/home/txc_king/dev/MechModel/.local/scripts",
+  "fixed_noir_colors": true,
+  "age_stage": "Cutout, no mask",
+  "waist_clearance": "Closed horizontal seam; full yaw checked on exported OBJ",
+  "revision": "batch2_v2",
+  "waist_mount_blender": [
+    0.4959999918937683,
+    0.02500000037252903,
+    0.6100000143051147
+  ]
+}

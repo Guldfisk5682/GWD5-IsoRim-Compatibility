@@ -1,0 +1,49 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models",
+  "mtl": "black_mech.mtl",
+  "body": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/showcase_black_cane.obj",
+  "parts": [],
+  "smoothShading": true,
+  "total_triangles": 264,
+  "stats": [
+    {
+      "name": "showcase_black_cane",
+      "triangles": 264,
+      "non_manifold_edges": 0,
+      "volume": 0.00097,
+      "bounds_blender": {
+        "x": [
+          -0.0909,
+          0.0909
+        ],
+        "y_north": [
+          -0.021,
+          0.021
+        ],
+        "z_up": [
+          -0.4457,
+          0.4457
+        ]
+      }
+    }
+  ],
+  "bounds_blender": {
+    "x": [
+      -0.0909,
+      0.0909
+    ],
+    "y_north": [
+      -0.021,
+      0.021
+    ],
+    "z_up": [
+      -0.4457,
+      0.4457
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim"
+  },
+  "preview_only": true,
+  "centered_weapon": true
+}

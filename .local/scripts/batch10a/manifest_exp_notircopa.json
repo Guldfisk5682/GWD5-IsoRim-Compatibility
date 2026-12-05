@@ -1,0 +1,170 @@
+{
+  "key": "exp_notircopa",
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "exp_notircopa_palette.mtl",
+  "body": "Models/exp_notircopa_anchor.obj",
+  "parts": [
+    {
+      "model": "Models/exp_notircopa_body.obj",
+      "motion": "upper",
+      "pivot": [
+        0,
+        -0.04177515581250191,
+        0
+      ]
+    },
+    {
+      "model": "Models/exp_notircopa_head.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        -0.04177515581250191,
+        0
+      ],
+      "parent": "exp_notircopa_body"
+    },
+    {
+      "model": "Models/exp_notircopa_weapon.obj",
+      "motion": "weapon",
+      "pivot": [
+        0.55,
+        0.9582248441874981,
+        0.39
+      ],
+      "parent": "exp_notircopa_body",
+      "weapon": "Gun_ToxicNeedle"
+    }
+  ],
+  "stats": [
+    {
+      "name": "exp_notircopa_anchor",
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "volume": 1e-05,
+      "bounds_blender": {
+        "x": [
+          -0.012,
+          0.012
+        ],
+        "y_north": [
+          -0.062,
+          -0.038
+        ],
+        "z_up": [
+          0.9462,
+          0.9702
+        ]
+      },
+      "minimum_area": 0.00028799986466765404
+    },
+    {
+      "name": "exp_notircopa_body",
+      "triangles": 1416,
+      "non_manifold_edges": 0,
+      "volume": 0.2868,
+      "bounds_blender": {
+        "x": [
+          -0.6705,
+          0.6705
+        ],
+        "y_north": [
+          -0.5751,
+          0.3428
+        ],
+        "z_up": [
+          0.0,
+          1.6134
+        ]
+      },
+      "minimum_area": 1.321173749602167e-05
+    },
+    {
+      "name": "exp_notircopa_head",
+      "triangles": 470,
+      "non_manifold_edges": 0,
+      "volume": 0.09094,
+      "bounds_blender": {
+        "x": [
+          -0.2325,
+          0.2325
+        ],
+        "y_north": [
+          -0.1822,
+          0.5802
+        ],
+        "z_up": [
+          1.1777,
+          1.9582
+        ]
+      },
+      "minimum_area": 2.0642110030166805e-05
+    },
+    {
+      "name": "exp_notircopa_weapon",
+      "triangles": 268,
+      "non_manifold_edges": 0,
+      "volume": 0.01797,
+      "bounds_blender": {
+        "x": [
+          0.485,
+          0.615
+        ],
+        "y_north": [
+          -0.07,
+          0.85
+        ],
+        "z_up": [
+          0.7082,
+          1.2082
+        ]
+      },
+      "minimum_area": 6.192054570419714e-05
+    }
+  ],
+  "total_triangles": 2166,
+  "bounds_blender": {
+    "x": [
+      -0.6705,
+      0.6705
+    ],
+    "y_north": [
+      -0.5751,
+      0.85
+    ],
+    "z_up": [
+      0.0,
+      1.9582
+    ]
+  },
+  "thingDef": "Mech_Notircopa",
+  "defName": "R3D_GWD5_Exp10A_Mech_Notircopa",
+  "drawSize": 2,
+  "scale": 1,
+  "smoothShading": true,
+  "factionMaterials": [
+    "exp_notircopa_faction"
+  ],
+  "outlineMinSize": 0.025,
+  "notes": [
+    "Independent locally generated S-spine / six crescent wings / seven optics, using approved vanilla Apocriton proportions. Weapon is owned by this pack; no private OBJ dependency."
+  ],
+  "triangle_budget": 2200,
+  "centered_weapon": false,
+  "preview": {
+    "outline_mode": "isorim",
+    "material_properties": {
+      "exp_notircopa_visor": {
+        "Roughness": 0.24
+      },
+      "exp_notircopa_cyan": {
+        "Roughness": 0.2
+      }
+    },
+    "head_target": [
+      0,
+      0.2,
+      1.3707399999999998
+    ],
+    "head_ortho_scale": 0.9791
+  }
+}

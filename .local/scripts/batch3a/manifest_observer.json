@@ -1,0 +1,118 @@
+{
+  "name": "observer",
+  "label": "Observer",
+  "thingDef": "Mech_Observer",
+  "defName": "R3D_GWD5_Observer",
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "observer.mtl",
+  "body": "Models/observer_anchor.obj",
+  "parts": [
+    {
+      "model": "Models/observer_body.obj",
+      "motion": "upper",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Models/observer_cowl.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "observer_body"
+    }
+  ],
+  "stats": [
+    {
+      "name": "observer_anchor",
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "volume": 0.0,
+      "bounds_blender": {
+        "x": [
+          -0.003,
+          0.003
+        ],
+        "y_north": [
+          -0.003,
+          0.003
+        ],
+        "z_up": [
+          0.0,
+          0.006
+        ]
+      },
+      "model": "Models/observer_anchor.obj"
+    },
+    {
+      "name": "observer_body",
+      "triangles": 640,
+      "non_manifold_edges": 0,
+      "volume": 0.11089,
+      "bounds_blender": {
+        "x": [
+          -0.325,
+          0.325
+        ],
+        "y_north": [
+          -0.3,
+          0.3
+        ],
+        "z_up": [
+          0.255,
+          0.845
+        ]
+      },
+      "model": "Models/observer_body.obj"
+    },
+    {
+      "name": "observer_cowl",
+      "triangles": 2394,
+      "non_manifold_edges": 0,
+      "volume": 0.01469,
+      "bounds_blender": {
+        "x": [
+          -0.3439,
+          0.3439
+        ],
+        "y_north": [
+          -0.64,
+          0.3745
+        ],
+        "z_up": [
+          0.2575,
+          0.944
+        ]
+      },
+      "model": "Models/observer_cowl.obj"
+    }
+  ],
+  "total_triangles": 3046,
+  "triangle_budget": 3200,
+  "factionMaterials": [
+    "observer_faction"
+  ],
+  "smoothShading": true,
+  "scale": 1,
+  "outlineMinSize": 0.02,
+  "preview": {
+    "outline_mode": "isorim",
+    "head_target": [
+      0,
+      0.34,
+      0.55
+    ],
+    "head_ortho_scale": 0.72
+  },
+  "notes": [
+    "V4 real dark 40-segment spheroid inside a hollow porcelain helmet, with positive armor clearance.",
+    "Open lateral cheek cutouts and split white dorsal/chin prongs expose the same spherical inner body.",
+    "Exactly seven raised convex lens domes: one oval primary and three mirrored pairs; no cheek sensors.",
+    "Pointed crown, two dorsal intake ports and continuous brow/flank/back faction band."
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "name": "archo_hunter",
+  "label": "ArchoHunter",
+  "thingDef": "Drone_ArchoHunter",
+  "defName": "R3D_GWD5_ArchoHunter",
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "archo_hunter.mtl",
+  "body": "Models/archo_hunter_anchor.obj",
+  "parts": [
+    {
+      "model": "Models/archo_hunter_cradle.obj",
+      "motion": "upper",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Models/archo_hunter_core.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "archo_hunter_cradle"
+    }
+  ],
+  "stats": [
+    {
+      "name": "archo_hunter_anchor",
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "volume": 0.0,
+      "bounds_blender": {
+        "x": [
+          -0.003,
+          0.003
+        ],
+        "y_north": [
+          -0.003,
+          0.003
+        ],
+        "z_up": [
+          0.0,
+          0.006
+        ]
+      },
+      "model": "Models/archo_hunter_anchor.obj"
+    },
+    {
+      "name": "archo_hunter_cradle",
+      "triangles": 384,
+      "non_manifold_edges": 0,
+      "volume": 0.08161,
+      "bounds_blender": {
+        "x": [
+          -0.5599,
+          0.5599
+        ],
+        "y_north": [
+          -0.3681,
+          0.6314
+        ],
+        "z_up": [
+          0.1306,
+          0.545
+        ]
+      },
+      "model": "Models/archo_hunter_cradle.obj"
+    },
+    {
+      "name": "archo_hunter_core",
+      "triangles": 116,
+      "non_manifold_edges": 0,
+      "volume": 0.03152,
+      "bounds_blender": {
+        "x": [
+          -0.2719,
+          0.2719
+        ],
+        "y_north": [
+          -0.2984,
+          0.1725
+        ],
+        "z_up": [
+          0.539,
+          1.0369
+        ]
+      },
+      "model": "Models/archo_hunter_core.obj"
+    }
+  ],
+  "total_triangles": 512,
+  "triangle_budget": 1500,
+  "factionMaterials": [],
+  "smoothShading": true,
+  "scale": 1,
+  "outlineMinSize": 0.02,
+  "preview": {
+    "outline_mode": "isorim",
+    "head_target": [
+      0,
+      0,
+      0.64
+    ],
+    "head_ortho_scale": 0.72
+  },
+  "notes": [
+    "120-degree threefold notched bronze tripod; full 0.19-cell thickness, crisp single-segment perimeter chamfer.",
+    "Single closed chamfered triangular pyramid, 0.485-cell height, three recessed luminous face glyphs.",
+    "Fixed Cutout palette; core seated above cradle with real clearance."
+  ]
+}

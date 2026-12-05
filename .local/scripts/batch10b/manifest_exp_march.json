@@ -1,0 +1,197 @@
+{
+  "label": "March",
+  "thingDef": "Mech_march",
+  "defName": "R3D_GWD5_Expanded_March",
+  "drawSize": 6,
+  "bodySize": 12.8,
+  "scale": 1,
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "exp_march.mtl",
+  "body": "Models/exp_march_anchor.obj",
+  "smoothShading": true,
+  "factionMaterials": [
+    "exp_march_faction"
+  ],
+  "budget": [
+    4500,
+    6800
+  ],
+  "parts": [
+    {
+      "motion": "upper",
+      "pivot_blender": [
+        0.0,
+        0.11360098433087273,
+        0
+      ],
+      "pivot": [
+        0.0,
+        0,
+        0.1136
+      ],
+      "parent": null,
+      "beat": 0,
+      "swing": 4,
+      "weapon": null,
+      "model": "Models/exp_march_body.obj"
+    },
+    {
+      "motion": "fixed",
+      "pivot_blender": [
+        0.0,
+        0.11360098433087273,
+        0
+      ],
+      "pivot": [
+        0.0,
+        0,
+        0.1136
+      ],
+      "parent": "exp_march_body",
+      "beat": 0,
+      "swing": 4,
+      "weapon": null,
+      "model": "Models/exp_march_head.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        -1.229803924560547,
+        1.1128729433972637,
+        1.65
+      ],
+      "pivot": [
+        -1.2298,
+        1.65,
+        1.1129
+      ],
+      "parent": "exp_march_body",
+      "beat": 0.5,
+      "swing": 3,
+      "weapon": null,
+      "model": "Models/exp_march_claw_l.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        -1.3643137288093565,
+        -0.3702570169012745,
+        0.568136447519064
+      ],
+      "pivot": [
+        -1.3643,
+        0.5681,
+        -0.3703
+      ],
+      "parent": "exp_march_body",
+      "beat": 0.5,
+      "swing": 3,
+      "weapon": null,
+      "model": "Models/exp_march_leg_lfront.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        -1.1913725519180298,
+        -1.1065626709501941,
+        0.568136447519064
+      ],
+      "pivot": [
+        -1.1914,
+        0.5681,
+        -1.1066
+      ],
+      "parent": "exp_march_body",
+      "beat": 0,
+      "swing": 3,
+      "weapon": null,
+      "model": "Models/exp_march_leg_lrear.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        1.229803924560547,
+        1.1128729433972637,
+        1.65
+      ],
+      "pivot": [
+        1.2298,
+        1.65,
+        1.1129
+      ],
+      "parent": "exp_march_body",
+      "beat": 0,
+      "swing": 3,
+      "weapon": null,
+      "model": "Models/exp_march_claw_r.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        1.3643137288093565,
+        -0.3702570169012745,
+        0.568136447519064
+      ],
+      "pivot": [
+        1.3643,
+        0.5681,
+        -0.3703
+      ],
+      "parent": "exp_march_body",
+      "beat": 0,
+      "swing": 3,
+      "weapon": null,
+      "model": "Models/exp_march_leg_rfront.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        1.1913725519180298,
+        -1.1065626709501941,
+        0.568136447519064
+      ],
+      "pivot": [
+        1.1914,
+        0.5681,
+        -1.1066
+      ],
+      "parent": "exp_march_body",
+      "beat": 0.5,
+      "swing": 3,
+      "weapon": null,
+      "model": "Models/exp_march_leg_rrear.obj"
+    },
+    {
+      "motion": "weapon",
+      "pivot_blender": [
+        2.3058823585510253,
+        0.6921268553693096,
+        1.35
+      ],
+      "pivot": [
+        2.3059,
+        1.35,
+        0.6921
+      ],
+      "parent": "exp_march_body",
+      "beat": 0,
+      "swing": 4,
+      "weapon": "QCWF_MarchingDestroyerCannon",
+      "model": "Models/exp_march_cannon.obj"
+    }
+  ],
+  "preview": {
+    "outline_mode": "isorim",
+    "material_properties": {
+      "exp_march_lens": {
+        "Roughness": 0.2,
+        "Specular IOR Level": 0.48
+      }
+    }
+  },
+  "target_world_footprint": [
+    4.9,
+    5.2
+  ],
+  "revision": "v3"
+}

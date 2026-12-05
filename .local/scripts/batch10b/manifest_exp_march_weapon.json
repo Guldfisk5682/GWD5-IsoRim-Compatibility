@@ -1,0 +1,16 @@
+{
+  "label": "MarchingDestroyerCannon",
+  "thingDef": "QCWF_MarchingDestroyerCannon",
+  "defName": "R3D_GWD5_Expanded_MarchingDestroyerCannon",
+  "scale": 1,
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "exp_march.mtl",
+  "body": "Models/exp_march_weapon.obj",
+  "parts": [],
+  "centered_weapon": true,
+  "smoothShading": true,
+  "preview": {
+    "outline_mode": "isorim"
+  },
+  "factionMaterials": []
+}

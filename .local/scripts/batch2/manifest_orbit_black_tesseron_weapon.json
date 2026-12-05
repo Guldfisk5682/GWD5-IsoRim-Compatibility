@@ -1,0 +1,48 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models",
+  "mtl": "black_mech.mtl",
+  "body": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/orbit_black_tesseron_weapon.obj",
+  "parts": [],
+  "smoothShading": true,
+  "total_triangles": 332,
+  "stats": [
+    {
+      "name": "orbit_black_tesseron_weapon",
+      "triangles": 332,
+      "non_manifold_edges": 0,
+      "volume": 0.00526,
+      "bounds_blender": {
+        "x": [
+          0.3691,
+          0.5824
+        ],
+        "y_north": [
+          -0.2251,
+          0.2784
+        ],
+        "z_up": [
+          0.5707,
+          0.7392
+        ]
+      }
+    }
+  ],
+  "bounds_blender": {
+    "x": [
+      0.3691,
+      0.5824
+    ],
+    "y_north": [
+      -0.2251,
+      0.2784
+    ],
+    "z_up": [
+      0.5707,
+      0.7392
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim"
+  },
+  "preview_only": true
+}

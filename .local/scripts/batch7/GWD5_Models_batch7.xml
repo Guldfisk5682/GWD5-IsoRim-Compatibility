@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Turret_GiantChargeBlaster</defName>
+    <model>Models/turret_gwd5_giant_base_charge.obj</model>
+    <builtFor>(4, 4)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_giant_top_charge.obj</topModel>
+    <topHeight>1.535</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PlayerTurret_GiantChargeBlaster</defName>
+    <model>Models/turret_gwd5_giant_base_charge.obj</model>
+    <builtFor>(4, 4)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_giant_top_charge.obj</topModel>
+    <topHeight>1.535</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Turret_GiantChargeInferno</defName>
+    <model>Models/turret_gwd5_giant_base_inferno.obj</model>
+    <builtFor>(4, 4)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_giant_top_inferno.obj</topModel>
+    <topHeight>1.535</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Turret_GiantAutoMortar</defName>
+    <model>Models/turret_gwd5_giant_base_mortar.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_giant_top_mortar.obj</topModel>
+    <topHeight>1.815</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Turret_GiantAutoMortar_Script</defName>
+    <model>Models/turret_gwd5_giant_base_mortar.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_giant_top_mortar.obj</topModel>
+    <topHeight>1.815</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PlayerTurret_EMPArtillery</defName>
+    <model>Models/turret_gwd5_emp_artillery_base.obj</model>
+    <builtFor>(3, 3)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_emp_artillery_top.obj</topModel>
+    <topHeight>1.115</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PlayerTurret_AntiAirMachineGun</defName>
+    <model>Models/turret_gwd5_aa_base.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_aa_mg_top.obj</topModel>
+    <topHeight>0.975</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PlayerTurret_AntiAirRocketPod</defName>
+    <model>Models/turret_gwd5_aa_base.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_aa_rocket_top.obj</topModel>
+    <topHeight>0.975</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PlayerTurret_ChargeSleetTurret</defName>
+    <model>Models/turret_gwd5_mech_base_2x2.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_charge_sleet_top.obj</topModel>
+    <topHeight>0.915</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PlayerTurret_RailgunTurret</defName>
+    <model>Models/turret_gwd5_mech_base_2x2.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_railgun_top.obj</topModel>
+    <topHeight>0.915</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PlayerTurret_ArcTurret</defName>
+    <model>Models/turret_gwd5_mech_base_2x2.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_arc_top.obj</topModel>
+    <topHeight>0.915</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Turret_LandingAutoMortar</defName>
+    <model>Models/turret_gwd5_landing_mortar_base.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_mech_mortar_top.obj</topModel>
+    <topHeight>0.875</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PlayerTurret_LandingAutoMortar</defName>
+    <model>Models/turret_gwd5_landing_mortar_base.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_mech_mortar_top.obj</topModel>
+    <topHeight>0.875</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PlayerTurret_Broken</defName>
+    <model>Models/turret_gwd5_broken.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PlayerTurret_AutoMiniTurret</defName>
+    <model>Models/turret_gwd5_mech_base_1x1.obj</model>
+    <builtFor>(1, 1)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_mech_mini_top.obj</topModel>
+    <topHeight>0.835</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PlayerTurret_AutoChargeBlaster</defName>
+    <model>Models/turret_gwd5_mech_base_2x2.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_mech_charge_top.obj</topModel>
+    <topHeight>0.915</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PlayerTurret_AutoInferno</defName>
+    <model>Models/turret_gwd5_mech_base_2x2.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_mech_inferno_top.obj</topModel>
+    <topHeight>0.915</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PlayerTurret_AutoMortar</defName>
+    <model>Models/turret_gwd5_mech_base_2x2.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <topModel>Models/turret_gwd5_mech_mortar_top.obj</topModel>
+    <topHeight>0.915</topHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_GD_FullAngelShieldProjector</defName>
+    <model>Models/shield_gwd5_high_angle.obj</model>
+    <builtFor>(1, 1)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_GD_LowAngelShieldProjector</defName>
+    <model>Models/shield_gwd5_low_angle.obj</model>
+    <builtFor>(1, 1)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_GD_AbilityShieldProjector</defName>
+    <model>Models/shield_gwd5_high_angle.obj</model>
+    <builtFor>(1, 1)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+  </IsoRim.ModelDef>
+</Defs>

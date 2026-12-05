@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_BandNode</defName>
+    <model>Models/exp_bldg_band_node.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0.22</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_WirelessCharge</defName>
+    <model>Models/exp_bldg_wireless_charge.obj</model>
+    <builtFor>(1, 1)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_PrecisionArmouredBattery</defName>
+    <model>Models/exp_bldg_precision_battery.obj</model>
+    <builtFor>(1, 2)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_HighEnergyPulseReactor</defName>
+    <model>Models/exp_bldg_pulse_reactor.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_SealerBox</defName>
+    <model>Models/exp_bldg_sealer_box.obj</model>
+    <builtFor>(3, 3)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_ShortWaveReceiver</defName>
+    <model>Models/exp_bldg_shortwave_receiver.obj</model>
+    <builtFor>(1, 1)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_RooLeeAh</defName>
+    <model>Models/exp_bldg_rooleeah.obj</model>
+    <builtFor>(1, 1)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_ShieldGenerator</defName>
+    <model>Models/exp_bldg_broadshield.obj</model>
+    <builtFor>(1, 1)</builtFor>
+    <scale>1</scale>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_AbilityShieldProjector</defName>
+    <model>Models/exp_bldg_broadshield.obj</model>
+    <builtFor>(1, 1)</builtFor>
+    <scale>0.7</scale>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_marchMechCapsule</defName>
+    <model>Models/exp_bldg_march_capsule.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_marchMechCapsule_Empty</defName>
+    <model>Models/exp_bldg_march_capsule_empty.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_tyrantMechCapsule</defName>
+    <model>Models/exp_bldg_tyrant_capsule.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+    <ignoreRotation>true</ignoreRotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_tyrantMechCapsule_Empty</defName>
+    <model>Models/exp_bldg_tyrant_capsule_empty.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+    <ignoreRotation>true</ignoreRotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_MechAssemblerLegionHermitCrab</defName>
+    <model>Models/exp_bldg_mech_assembler.obj</model>
+    <builtFor>(3, 3)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_MechAssemblerBayonetHermitCrab</defName>
+    <model>Models/exp_bldg_mech_assembler.obj</model>
+    <builtFor>(3, 3)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_MechAssemblerDUN</defName>
+    <model>Models/exp_bldg_mech_assembler.obj</model>
+    <builtFor>(3, 3)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_ApocritonMechCapsule</defName>
+    <model>Models/exp_bldg_small_capsule_closed.obj</model>
+    <builtFor>(2, 3)</builtFor>
+    <emptyModel>Models/exp_bldg_small_capsule_open.obj</emptyModel>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_TunnelerMechCapsule</defName>
+    <model>Models/exp_bldg_small_capsule_closed.obj</model>
+    <builtFor>(2, 3)</builtFor>
+    <emptyModel>Models/exp_bldg_small_capsule_open.obj</emptyModel>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_ScytherMechCapsule</defName>
+    <model>Models/exp_bldg_small_capsule_closed.obj</model>
+    <builtFor>(2, 3)</builtFor>
+    <emptyModel>Models/exp_bldg_small_capsule_open.obj</emptyModel>
+    <surfaceHeight>0</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_InactivePsychicBerserkMarrow</defName>
+    <model>Models/bldg_gwd5_psychic_berserk.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <rotation>0</rotation>
+    <surfaceHeight>0.00</surfaceHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_UnfinishedGiantChargeBlaster</defName>
+    <model>Models/turret_gwd5_giant_base_charge.obj</model>
+    <builtFor>(4, 4)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_UnfinishedGiantChargeInferno</defName>
+    <model>Models/turret_gwd5_giant_base_inferno.obj</model>
+    <builtFor>(4, 4)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_UnfinishedGiantAutoMortar</defName>
+    <model>Models/turret_gwd5_giant_base_mortar.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_ClusterSmallTurretFoundation</defName>
+    <model>Models/turret_gwd5_mech_base_2x2.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0</surfaceHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_MineMechanicalContainer</defName>
+    <model>Models/bldg_gwd5_mech_container.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <rotation>0</rotation>
+    <surfaceHeight>0.00</surfaceHeight>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exp11_QCWF_ClusterMechanicalContainer</defName>
+    <model>Models/bldg_gwd5_mech_container.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <rotation>0</rotation>
+    <surfaceHeight>0.00</surfaceHeight>
+  </IsoRim.ModelDef>
+</Defs>

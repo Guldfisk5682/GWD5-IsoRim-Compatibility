@@ -1,0 +1,52 @@
+from pathlib import Path
+import json, math
+HERE=Path(__file__).resolve().parent
+ROOT=HERE.parents[2]
+OUT=ROOT/'.local/renders/batch11'
+MODELS=ROOT/'Models'
+PREFIX='exp_bldg_'
+EXP=Path('/mnt/h/Steam/steamapps/workshop/content/294100/3550578949')
+TEX=EXP/'Cont/Textures/Things/Building'
+ASSETS={
+ 'band_node':((2,2),'Power/QCWF_BandNode'),
+ 'wireless_charge':((1,1),'Power/QCWF_WirelessCharge'),
+ 'precision_battery':((1,2),'Power/PrecisionArmouredBattery_north'),
+ 'pulse_reactor':((2,2),'Power/HighEnergyPulseReactor'),
+ 'sealer_box':((3,3),'QCWF_SealerBox'),
+ 'shortwave_receiver':((1,1),'QCWF_ShortWaveReceiver_north'),
+ 'rooleeah':((1,1),'QCWF_RooLeeAh_north'),
+ 'broadshield':((1,1),'QCWF_BroadshieldProjector'),
+ 'march_capsule':((5,5),'LargeMechCapsule/MarchMechanicalCompartment'),
+ 'march_capsule_empty':((5,5),'LargeMechCapsule/MarchMechanicalCompartment_Empty'),
+ 'tyrant_capsule':((5,5),'LargeMechCapsule/TyrantMechanicalCompartment'),
+ 'tyrant_capsule_empty':((5,5),'LargeMechCapsule/TyrantMechanicalCompartment_Empty'),
+ 'mech_assembler':((3,3),None),
+ 'small_capsule_closed':((2,3),None),
+ 'small_capsule_open':((2,3),None),
+}
+PALETTE={k:tuple(int(v[i:i+2],16)/255 for i in (0,2,4)) for k,v in {
+ 'ivory':'DFE0D4','shade':'BFC2B5','edge':'9DAD9C','sage':'737E6B',
+ 'steel':'686E70','slate':'4C5051','charcoal':'333639','recess':'22282C',
+ 'taupe':'777A68','gold':'D5CE45','eye':'F4EE93','cyan':'5799AE',
+ 'screen':'354C58','bronze':'A89569','orange':'C16E45','red':'9D4833',
+}.items()}
+# Canonical North directional models point +Y. South sprite sees the front after 180 degrees.
+BINDINGS={
+ 'QCWF_BandNode':'band_node','QCWF_WirelessCharge':'wireless_charge',
+ 'QCWF_PrecisionArmouredBattery':'precision_battery','QCWF_HighEnergyPulseReactor':'pulse_reactor',
+ 'QCWF_SealerBox':'sealer_box','QCWF_ShortWaveReceiver':'shortwave_receiver','QCWF_RooLeeAh':'rooleeah',
+ 'QCWF_ShieldGenerator':'broadshield','QCWF_AbilityShieldProjector':'broadshield',
+ 'QCWF_marchMechCapsule':'march_capsule','QCWF_marchMechCapsule_Empty':'march_capsule_empty',
+ 'QCWF_tyrantMechCapsule':'tyrant_capsule','QCWF_tyrantMechCapsule_Empty':'tyrant_capsule_empty',
+ 'QCWF_MechAssemblerLegionHermitCrab':'mech_assembler','QCWF_MechAssemblerBayonetHermitCrab':'mech_assembler','QCWF_MechAssemblerDUN':'mech_assembler',
+ 'QCWF_ApocritonMechCapsule':'small_capsule_closed','QCWF_TunnelerMechCapsule':'small_capsule_closed','QCWF_ScytherMechCapsule':'small_capsule_closed',
+}
+REUSE={
+ 'QCWF_InactivePsychicBerserkMarrow':'bldg_gwd5_psychic_berserk',
+ 'QCWF_UnfinishedGiantChargeBlaster':'turret_gwd5_giant_base_charge',
+ 'QCWF_UnfinishedGiantChargeInferno':'turret_gwd5_giant_base_inferno',
+ 'QCWF_UnfinishedGiantAutoMortar':'turret_gwd5_giant_base_mortar',
+ 'QCWF_ClusterSmallTurretFoundation':'turret_gwd5_mech_base_2x2',
+ 'QCWF_MineMechanicalContainer':'bldg_gwd5_mech_container',
+ 'QCWF_ClusterMechanicalContainer':'bldg_gwd5_mech_container',
+}

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="IsoRimPackGate.PatchOperation_IfIsoRimApi">
+    <minVersion>69</minVersion>
+    <apply Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Expanded_Ergate"]</xpath>
+          <value>
+            <thingDef>Mech_Ergate</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Expanded_March"]</xpath>
+          <value>
+            <thingDef>Mech_march</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Expanded_Tyrant"]</xpath>
+          <value>
+            <thingDef>Mech_tyrant</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Expanded_BuildingDestroyer"]</xpath>
+          <value>
+            <thingDef>Gun_BuildingDestroyer</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Expanded_MarchingDestroyerCannon"]</xpath>
+          <value>
+            <thingDef>QCWF_MarchingDestroyerCannon</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+      </operations>
+    </apply>
+  </Operation>
+</Patch>

@@ -1,0 +1,406 @@
+{
+  "assets": {
+    "band_node": {
+      "name": "bldg_gwd5_band_node",
+      "triangles": 1300,
+      "non_manifold_edges": 0,
+      "volume": 3.82796,
+      "bounds_blender": {
+        "x": [
+          -0.96,
+          0.96
+        ],
+        "y_north": [
+          -0.91,
+          0.91
+        ],
+        "z_up": [
+          0.0,
+          2.78
+        ]
+      }
+    },
+    "comm_station": {
+      "name": "bldg_gwd5_comm_station",
+      "triangles": 724,
+      "non_manifold_edges": 0,
+      "volume": 1.60246,
+      "bounds_blender": {
+        "x": [
+          -0.47,
+          0.47
+        ],
+        "y_north": [
+          -0.955,
+          0.955
+        ],
+        "z_up": [
+          0.0,
+          2.6
+        ]
+      }
+    },
+    "central_recharger": {
+      "name": "bldg_gwd5_central_recharger",
+      "triangles": 2548,
+      "non_manifold_edges": 0,
+      "volume": 33.14422,
+      "bounds_blender": {
+        "x": [
+          -5.47,
+          5.47
+        ],
+        "y_north": [
+          -4.97,
+          5.425
+        ],
+        "z_up": [
+          0.0,
+          1.062
+        ]
+      }
+    },
+    "charge_enhancer": {
+      "name": "bldg_gwd5_charge_enhancer",
+      "triangles": 1624,
+      "non_manifold_edges": 0,
+      "volume": 9.20358,
+      "bounds_blender": {
+        "x": [
+          -1.455,
+          1.455
+        ],
+        "y_north": [
+          -1.455,
+          1.455
+        ],
+        "z_up": [
+          0.0,
+          1.61
+        ]
+      }
+    },
+    "plasma_enhancer": {
+      "name": "bldg_gwd5_plasma_enhancer",
+      "triangles": 1608,
+      "non_manifold_edges": 0,
+      "volume": 8.4753,
+      "bounds_blender": {
+        "x": [
+          -1.455,
+          1.455
+        ],
+        "y_north": [
+          -1.455,
+          1.455
+        ],
+        "z_up": [
+          0.0,
+          1.69
+        ]
+      }
+    },
+    "shortwave_receiver": {
+      "name": "bldg_gwd5_shortwave_receiver",
+      "triangles": 632,
+      "non_manifold_edges": 0,
+      "volume": 0.52728,
+      "bounds_blender": {
+        "x": [
+          -0.475,
+          0.475
+        ],
+        "y_north": [
+          -0.4965,
+          0.47
+        ],
+        "z_up": [
+          0.0,
+          1.4
+        ]
+      }
+    },
+    "large_capsule": {
+      "name": "bldg_gwd5_large_capsule",
+      "triangles": 2712,
+      "non_manifold_edges": 0,
+      "volume": 23.60219,
+      "bounds_blender": {
+        "x": [
+          -2.45,
+          2.45
+        ],
+        "y_north": [
+          -2.4,
+          2.4
+        ],
+        "z_up": [
+          0.0,
+          2.79
+        ]
+      }
+    },
+    "large_capsule_empty": {
+      "name": "bldg_gwd5_large_capsule_empty",
+      "triangles": 2576,
+      "non_manifold_edges": 0,
+      "volume": 22.22162,
+      "bounds_blender": {
+        "x": [
+          -3.0548,
+          3.0548
+        ],
+        "y_north": [
+          -2.4,
+          2.4
+        ],
+        "z_up": [
+          0.0,
+          3.1514
+        ]
+      }
+    },
+    "aircraft_facility": {
+      "name": "bldg_gwd5_aircraft_facility",
+      "triangles": 1620,
+      "non_manifold_edges": 0,
+      "volume": 28.25087,
+      "bounds_blender": {
+        "x": [
+          -2.95,
+          2.95
+        ],
+        "y_north": [
+          -1.95,
+          1.95
+        ],
+        "z_up": [
+          0.0,
+          3.19
+        ]
+      }
+    },
+    "mech_container": {
+      "name": "bldg_gwd5_mech_container",
+      "triangles": 1528,
+      "non_manifold_edges": 0,
+      "volume": 46.50065,
+      "bounds_blender": {
+        "x": [
+          -2.46,
+          2.46
+        ],
+        "y_north": [
+          -2.44,
+          2.44
+        ],
+        "z_up": [
+          0.0,
+          2.33
+        ]
+      }
+    },
+    "archo_booby_mine": {
+      "name": "bldg_gwd5_archo_booby_mine",
+      "triangles": 656,
+      "non_manifold_edges": 0,
+      "volume": 0.18555,
+      "bounds_blender": {
+        "x": [
+          -0.38,
+          0.38
+        ],
+        "y_north": [
+          -0.48,
+          0.48
+        ],
+        "z_up": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    "psychic_radio": {
+      "name": "bldg_gwd5_psychic_radio",
+      "triangles": 1752,
+      "non_manifold_edges": 0,
+      "volume": 62.00341,
+      "bounds_blender": {
+        "x": [
+          -2.43,
+          2.43
+        ],
+        "y_north": [
+          -2.425,
+          2.425
+        ],
+        "z_up": [
+          0.0,
+          3.752
+        ]
+      }
+    },
+    "psychic_suppression": {
+      "name": "bldg_gwd5_psychic_suppression",
+      "triangles": 2020,
+      "non_manifold_edges": 0,
+      "volume": 63.93711,
+      "bounds_blender": {
+        "x": [
+          -2.43,
+          2.43
+        ],
+        "y_north": [
+          -2.425,
+          2.425
+        ],
+        "z_up": [
+          0.0,
+          4.2668
+        ]
+      }
+    },
+    "psychic_berserk": {
+      "name": "bldg_gwd5_psychic_berserk",
+      "triangles": 1840,
+      "non_manifold_edges": 0,
+      "volume": 65.29994,
+      "bounds_blender": {
+        "x": [
+          -2.43,
+          2.43
+        ],
+        "y_north": [
+          -2.425,
+          2.425
+        ],
+        "z_up": [
+          0.0,
+          4.6075
+        ]
+      }
+    },
+    "mech_server_normal": {
+      "name": "bldg_gwd5_mech_server_normal",
+      "triangles": 872,
+      "non_manifold_edges": 0,
+      "volume": 1.89204,
+      "bounds_blender": {
+        "x": [
+          -0.46,
+          0.46
+        ],
+        "y_north": [
+          -0.455,
+          0.455
+        ],
+        "z_up": [
+          0.0,
+          2.37
+        ]
+      }
+    },
+    "mech_server_true": {
+      "name": "bldg_gwd5_mech_server_true",
+      "triangles": 872,
+      "non_manifold_edges": 0,
+      "volume": 1.89204,
+      "bounds_blender": {
+        "x": [
+          -0.46,
+          0.46
+        ],
+        "y_north": [
+          -0.455,
+          0.455
+        ],
+        "z_up": [
+          0.0,
+          2.37
+        ]
+      }
+    },
+    "mech_server_false": {
+      "name": "bldg_gwd5_mech_server_false",
+      "triangles": 872,
+      "non_manifold_edges": 0,
+      "volume": 1.89204,
+      "bounds_blender": {
+        "x": [
+          -0.46,
+          0.46
+        ],
+        "y_north": [
+          -0.455,
+          0.455
+        ],
+        "z_up": [
+          0.0,
+          2.37
+        ]
+      }
+    }
+  },
+  "original_geometry": true,
+  "axes": "Blender X east Y north Z up; OBJ X east Y up Z south; native loader negates OBJ Z",
+  "surface_heights": {
+    "band_node": 0.0,
+    "comm_station": 0.81,
+    "central_recharger": 0.26,
+    "charge_enhancer": 0.0,
+    "plasma_enhancer": 0.0,
+    "shortwave_receiver": 0.0,
+    "large_capsule": 0.0,
+    "large_capsule_empty": 0.0,
+    "archo_booby_mine": 0.0,
+    "mech_server_normal": 0.0,
+    "mech_server_true": 0.0,
+    "mech_server_false": 0.0,
+    "aircraft_facility": 0.0,
+    "mech_container": 0.0,
+    "psychic_radio": 0.0,
+    "psychic_suppression": 0.0,
+    "psychic_berserk": 0.0
+  },
+  "bindings": {
+    "GD_BandNode": "band_node",
+    "GD_CommunicationStation": "comm_station",
+    "CentralRecharger": "central_recharger",
+    "GiantChargeEnhancer": "charge_enhancer",
+    "GiantPlasmaEnhancer": "plasma_enhancer",
+    "GD_ShortWaveReceiver": "shortwave_receiver",
+    "LargeMechCapsule": "large_capsule",
+    "LargeMechCapsule_Empty": "large_capsule_empty",
+    "ArchoTrap_BoobyMine": "archo_booby_mine",
+    "MechServer_Normal": "mech_server_normal",
+    "MechServer_True": "mech_server_true",
+    "MechServer_False": "mech_server_false",
+    "MechAircraftFacility": "aircraft_facility",
+    "GD_MechanicalContainer": "mech_container",
+    "PsychicRadio": "psychic_radio",
+    "PsychicSuppressionMarrow": "psychic_suppression",
+    "PsychicBerserkMarrow": "psychic_berserk",
+    "PsychicShieldMarrow": "psychic_radio"
+  },
+  "mesh_hashes": {
+    "bldg_gwd5_band_node.obj": "27f359786c652072137d1616b722f5134c27b0fa52adde56558998d97d8558a6",
+    "bldg_gwd5_comm_station.obj": "91d7cbdf8a7aabcac1348229197a015d0e1e89f7ee186f7c37abf7a28e0c4532",
+    "bldg_gwd5_central_recharger.obj": "5b34dee44a032c468fb88d3968e8f163a3701fa9f9b8c6deffc6456405f3ace6",
+    "bldg_gwd5_charge_enhancer.obj": "4676be0960e41f78ce9588be4a3ccf1344a1432e08cc9b5c77a7f02b38f0a80e",
+    "bldg_gwd5_plasma_enhancer.obj": "7c2bdaae301615fcfde3cbb91257eadcbbadb73ff6ca0fa057df9172bb130d12",
+    "bldg_gwd5_shortwave_receiver.obj": "e7ebb89dc98821aff9d6af0dceacfa93c1af67c6860a631c8f2621c3fc2d5d95",
+    "bldg_gwd5_large_capsule.obj": "cf012e17ea9bf99b8b3978f022372786ea88058c83fb24e5413b0f1f2176b100",
+    "bldg_gwd5_large_capsule_empty.obj": "b975078dd4cba6d7b15fe99d78f2c3767552626b32f491457641a0fa1d8c3179",
+    "bldg_gwd5_aircraft_facility.obj": "0c1e6c885fbb7ca8313681052e1bd64a5ee837e52ab28bfc952d8ed341a5b945",
+    "bldg_gwd5_mech_container.obj": "b3f6bfe36c5737093de483cc54380768f89718347e41b7c1af7d19302deeba84",
+    "bldg_gwd5_archo_booby_mine.obj": "0b4004675bdba1a5c285a6393c7b1610c8d3ace94dc6a2e303280be089a6954d",
+    "bldg_gwd5_psychic_radio.obj": "d024145199476c8f633cce520cbc998fbeb3d12ae150afc5f1010542506dc5d6",
+    "bldg_gwd5_psychic_suppression.obj": "cdcd21b198f01a2e574860a88be52ecbab2e0f0d19806c404c908c2a0f823a4a",
+    "bldg_gwd5_psychic_berserk.obj": "3cecc2d0afa4ec2aaa22fd5c2645e26ab10c85acba9a7cbbe3e5a5049738728d",
+    "bldg_gwd5_mech_server_normal.obj": "bc941b91ef253910d09c82564dff6fd1149cbc6bbd656426f54f53ec2a23beae",
+    "bldg_gwd5_mech_server_true.obj": "d04eb636d5a7f05979ee5defab4512b9e124c1918f3e9c8f0967842c5d999b19",
+    "bldg_gwd5_mech_server_false.obj": "e64a52781c3e618a4b4300ff8af17ea22cac185b9ac58a8c8d461df198e9bfb6"
+  },
+  "version": 2,
+  "palette_direction": "Matte vanilla pale warm grey-white; muted sprite-faithful accents; no emissive building materials."
+}

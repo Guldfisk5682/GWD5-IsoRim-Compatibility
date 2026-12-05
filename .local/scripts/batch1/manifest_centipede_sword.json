@@ -1,0 +1,311 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "centipede_sword.mtl",
+  "smoothShading": true,
+  "factionMaterials": [
+    "centipede_faction"
+  ],
+  "body": "Models/centipede_sword_anchor.obj",
+  "parts": [
+    {
+      "model": "Models/centipede_sword_body.obj",
+      "motion": "upper",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Models/centipede_sword_seg2.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0.5050000003352761,
+        0.115
+      ],
+      "parent": "centipede_sword_body"
+    },
+    {
+      "model": "Models/centipede_sword_seg3.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0.4670000003352761,
+        -0.19
+      ],
+      "parent": "centipede_sword_body"
+    },
+    {
+      "model": "Models/centipede_sword_seg4.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0.42900000033527613,
+        -0.47
+      ],
+      "parent": "centipede_sword_body"
+    },
+    {
+      "model": "Models/centipede_sword_seg5.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0.39000000033527615,
+        -0.715
+      ],
+      "parent": "centipede_sword_body"
+    },
+    {
+      "model": "Models/centipede_sword_seg6.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0.43500000033527614,
+        -0.92
+      ],
+      "parent": "centipede_sword_body"
+    },
+    {
+      "model": "Models/centipede_sword_head.obj",
+      "motion": "fixed",
+      "pivot": [
+        0.0,
+        0.6000000003352761,
+        0.7
+      ],
+      "parent": "centipede_sword_body"
+    },
+    {
+      "model": "Models/centipede_sword_weapon.obj",
+      "motion": "weapon",
+      "pivot": [
+        0.88,
+        0.63,
+        0.1
+      ],
+      "parent": "centipede_sword_body",
+      "weapon": "HeavyPlasmaSword"
+    }
+  ],
+  "stats": [
+    {
+      "name": "centipede_sword_anchor",
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "volume": 1e-05,
+      "bounds_blender": {
+        "x": [
+          -0.012,
+          0.012
+        ],
+        "y_north": [
+          -0.012,
+          0.012
+        ],
+        "z_up": [
+          0.063,
+          0.087
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "centipede_sword_body",
+      "triangles": 876,
+      "non_manifold_edges": 0,
+      "volume": 0.31988,
+      "bounds_blender": {
+        "x": [
+          -0.7359,
+          0.7359
+        ],
+        "y_north": [
+          -0.88,
+          1.0
+        ],
+        "z_up": [
+          0.0,
+          1.31
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "centipede_sword_seg2",
+      "triangles": 362,
+      "non_manifold_edges": 0,
+      "volume": 0.06165,
+      "bounds_blender": {
+        "x": [
+          -0.688,
+          0.688
+        ],
+        "y_north": [
+          -0.3742,
+          0.1952
+        ],
+        "z_up": [
+          0.1225,
+          1.197
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "centipede_sword_seg3",
+      "triangles": 282,
+      "non_manifold_edges": 0,
+      "volume": 0.02986,
+      "bounds_blender": {
+        "x": [
+          -0.6444,
+          0.6444
+        ],
+        "y_north": [
+          -0.6588,
+          -0.2135
+        ],
+        "z_up": [
+          0.1121,
+          1.109
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "centipede_sword_seg4",
+      "triangles": 306,
+      "non_manifold_edges": 0,
+      "volume": 0.01931,
+      "bounds_blender": {
+        "x": [
+          -0.5789,
+          0.5789
+        ],
+        "y_north": [
+          -0.9149,
+          -0.5252
+        ],
+        "z_up": [
+          0.1062,
+          0.9999
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "centipede_sword_seg5",
+      "triangles": 260,
+      "non_manifold_edges": 0,
+      "volume": 0.01138,
+      "bounds_blender": {
+        "x": [
+          -0.5135,
+          0.5135
+        ],
+        "y_north": [
+          -1.1301,
+          -0.8076
+        ],
+        "z_up": [
+          0.1025,
+          0.9001
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "centipede_sword_seg6",
+      "triangles": 286,
+      "non_manifold_edges": 0,
+      "volume": 0.04279,
+      "bounds_blender": {
+        "x": [
+          -0.3824,
+          0.3824
+        ],
+        "y_north": [
+          -1.3,
+          -0.7367
+        ],
+        "z_up": [
+          0.006,
+          0.8236
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "centipede_sword_head",
+      "triangles": 544,
+      "non_manifold_edges": 0,
+      "volume": 0.12188,
+      "bounds_blender": {
+        "x": [
+          -0.4788,
+          0.4788
+        ],
+        "y_north": [
+          0.5427,
+          1.2161
+        ],
+        "z_up": [
+          0.07,
+          0.9577
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "centipede_sword_weapon",
+      "triangles": 1196,
+      "non_manifold_edges": 0,
+      "volume": 0.12512,
+      "bounds_blender": {
+        "x": [
+          0.777,
+          0.983
+        ],
+        "y_north": [
+          -0.34,
+          1.413
+        ],
+        "z_up": [
+          0.26,
+          1.0
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "total_triangles": 4124,
+  "bounds_blender": {
+    "x": [
+      -0.7359,
+      0.983
+    ],
+    "y_north": [
+      -1.3,
+      1.413
+    ],
+    "z_up": [
+      0.0,
+      1.31
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim",
+    "front_ortho_scale": 2.85,
+    "head_target": [
+      0,
+      0.85,
+      0.6450000003352762
+    ],
+    "head_ortho_scale": 1.3
+  },
+  "defName": "R3D_GWD5_CentipedeSword",
+  "thingDef": "Mech_CentipedeSword",
+  "source_body_ground_translation": -0.014999999664723873,
+  "body_parity": "Burner source geometry; no exterior redesign"
+}

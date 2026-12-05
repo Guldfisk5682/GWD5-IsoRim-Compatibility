@@ -1,0 +1,367 @@
+{
+  "key": "exp_hermit",
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "exp_hermit_palette.mtl",
+  "body": "Models/exp_hermit_anchor.obj",
+  "parts": [
+    {
+      "model": "Models/exp_hermit_body.obj",
+      "motion": "upper",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Models/exp_hermit_shell.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "exp_hermit_body"
+    },
+    {
+      "model": "Models/exp_hermit_leg_lfront.obj",
+      "motion": "leg",
+      "pivot": [
+        0,
+        0.02,
+        -0.1
+      ],
+      "parent": "exp_hermit_body",
+      "beat": 0.0,
+      "swing": 4
+    },
+    {
+      "model": "Models/exp_hermit_leg_lrear.obj",
+      "motion": "leg",
+      "pivot": [
+        0,
+        0.02,
+        -0.36
+      ],
+      "parent": "exp_hermit_body",
+      "beat": 0.5,
+      "swing": 4
+    },
+    {
+      "model": "Models/exp_hermit_leg_rfront.obj",
+      "motion": "leg",
+      "pivot": [
+        0,
+        0.02,
+        -0.1
+      ],
+      "parent": "exp_hermit_body",
+      "beat": 0.0,
+      "swing": 4
+    },
+    {
+      "model": "Models/exp_hermit_leg_rrear.obj",
+      "motion": "leg",
+      "pivot": [
+        0,
+        0.02,
+        -0.36
+      ],
+      "parent": "exp_hermit_body",
+      "beat": 0.5,
+      "swing": 4
+    },
+    {
+      "model": "Models/exp_hermit_claw_l.obj",
+      "motion": "arm",
+      "pivot": [
+        0,
+        0.24,
+        0.32
+      ],
+      "parent": "exp_hermit_body",
+      "swing": 3,
+      "beat": 0
+    },
+    {
+      "model": "Models/exp_hermit_claw_r.obj",
+      "motion": "arm",
+      "pivot": [
+        0,
+        0.24,
+        0.32
+      ],
+      "parent": "exp_hermit_body",
+      "swing": 3,
+      "beat": 0
+    },
+    {
+      "model": "Models/exp_hermit_equipment_guard.obj",
+      "motion": "weapon",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "exp_hermit_body"
+    }
+  ],
+  "stats": [
+    {
+      "name": "exp_hermit_anchor",
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "volume": 1e-05,
+      "bounds_blender": {
+        "x": [
+          -0.012,
+          0.012
+        ],
+        "y_north": [
+          -0.132,
+          -0.108
+        ],
+        "z_up": [
+          0.348,
+          0.372
+        ]
+      },
+      "minimum_area": 0.0002879999519791454
+    },
+    {
+      "name": "exp_hermit_body",
+      "triangles": 516,
+      "non_manifold_edges": 0,
+      "volume": 0.04206,
+      "bounds_blender": {
+        "x": [
+          -0.2016,
+          0.2016
+        ],
+        "y_north": [
+          -0.413,
+          0.5191
+        ],
+        "z_up": [
+          0.055,
+          0.35
+        ]
+      },
+      "minimum_area": 6.71668749419041e-05
+    },
+    {
+      "name": "exp_hermit_shell",
+      "triangles": 1208,
+      "non_manifold_edges": 0,
+      "volume": 0.27196,
+      "bounds_blender": {
+        "x": [
+          -0.4339,
+          0.4291
+        ],
+        "y_north": [
+          -0.74,
+          0.3159
+        ],
+        "z_up": [
+          0.05,
+          0.78
+        ]
+      },
+      "minimum_area": 7.719190034549683e-05
+    },
+    {
+      "name": "exp_hermit_leg_lfront",
+      "triangles": 92,
+      "non_manifold_edges": 0,
+      "volume": 0.00043,
+      "bounds_blender": {
+        "x": [
+          -0.4498,
+          -0.3377
+        ],
+        "y_north": [
+          -0.281,
+          -0.0774
+        ],
+        "z_up": [
+          0.0,
+          0.1682
+        ]
+      },
+      "minimum_area": 1.1984915545326658e-05
+    },
+    {
+      "name": "exp_hermit_leg_lrear",
+      "triangles": 94,
+      "non_manifold_edges": 0,
+      "volume": 0.00044,
+      "bounds_blender": {
+        "x": [
+          -0.4098,
+          -0.2977
+        ],
+        "y_north": [
+          -0.551,
+          -0.3374
+        ],
+        "z_up": [
+          0.0,
+          0.1682
+        ]
+      },
+      "minimum_area": 1.8584620192996226e-05
+    },
+    {
+      "name": "exp_hermit_leg_rfront",
+      "triangles": 94,
+      "non_manifold_edges": 0,
+      "volume": 0.00043,
+      "bounds_blender": {
+        "x": [
+          0.3377,
+          0.4498
+        ],
+        "y_north": [
+          -0.281,
+          -0.0774
+        ],
+        "z_up": [
+          0.0,
+          0.1682
+        ]
+      },
+      "minimum_area": 1.725388938211836e-05
+    },
+    {
+      "name": "exp_hermit_leg_rrear",
+      "triangles": 90,
+      "non_manifold_edges": 0,
+      "volume": 0.00044,
+      "bounds_blender": {
+        "x": [
+          0.2977,
+          0.4098
+        ],
+        "y_north": [
+          -0.551,
+          -0.3374
+        ],
+        "z_up": [
+          0.0,
+          0.1682
+        ]
+      },
+      "minimum_area": 1.8584618374006823e-05
+    },
+    {
+      "name": "exp_hermit_claw_l",
+      "triangles": 224,
+      "non_manifold_edges": 0,
+      "volume": 0.01698,
+      "bounds_blender": {
+        "x": [
+          -0.4998,
+          -0.1402
+        ],
+        "y_north": [
+          0.0798,
+          0.6828
+        ],
+        "z_up": [
+          0.0,
+          0.5477
+        ]
+      },
+      "minimum_area": 4.4634136429522187e-05
+    },
+    {
+      "name": "exp_hermit_claw_r",
+      "triangles": 228,
+      "non_manifold_edges": 0,
+      "volume": 0.01699,
+      "bounds_blender": {
+        "x": [
+          0.1402,
+          0.4998
+        ],
+        "y_north": [
+          0.0798,
+          0.6837
+        ],
+        "z_up": [
+          0.0,
+          0.5476
+        ]
+      },
+      "minimum_area": 8.534183871233836e-05
+    },
+    {
+      "name": "exp_hermit_equipment_guard",
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "volume": 1e-05,
+      "bounds_blender": {
+        "x": [
+          -0.011,
+          0.011
+        ],
+        "y_north": [
+          0.289,
+          0.311
+        ],
+        "z_up": [
+          0.179,
+          0.201
+        ]
+      },
+      "minimum_area": 0.00024199983454309404
+    }
+  ],
+  "total_triangles": 2570,
+  "bounds_blender": {
+    "x": [
+      -0.4998,
+      0.4998
+    ],
+    "y_north": [
+      -0.74,
+      0.6837
+    ],
+    "z_up": [
+      0.0,
+      0.78
+    ]
+  },
+  "thingDef": "Mech_LegionHermitCrab",
+  "defName": "R3D_GWD5_Exp10A_Mech_LegionHermitCrab",
+  "drawSize": 1.1,
+  "scale": 1,
+  "smoothShading": true,
+  "factionMaterials": [
+    "exp_hermit_faction"
+  ],
+  "outlineMinSize": 0.025,
+  "notes": [
+    "Simplified low-slung 3/4 carapace, 1 big + 2 small eyes, ONE pair of bold clean double-bladed pincers, and 2 pairs of short white swept-back legs."
+  ],
+  "triangle_budget": 2600,
+  "centered_weapon": false,
+  "preview": {
+    "outline_mode": "isorim",
+    "material_properties": {
+      "exp_hermit_visor": {
+        "Roughness": 0.24
+      },
+      "exp_hermit_cyan": {
+        "Roughness": 0.2
+      }
+    },
+    "head_target": [
+      0,
+      0.44,
+      0.23
+    ],
+    "head_ortho_scale": 0.55
+  }
+}

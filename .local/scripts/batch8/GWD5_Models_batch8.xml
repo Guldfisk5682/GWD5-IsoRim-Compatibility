@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_GD_BandNode</defName>
+    <model>Models/bldg_gwd5_band_node.obj</model>
+    <builtFor>(2, 2)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_GD_CommunicationStation</defName>
+    <model>Models/bldg_gwd5_comm_station.obj</model>
+    <builtFor>(1, 2)</builtFor>
+    <surfaceHeight>0.81</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_CentralRecharger</defName>
+    <model>Models/bldg_gwd5_central_recharger.obj</model>
+    <builtFor>(11, 10)</builtFor>
+    <surfaceHeight>0.26</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_GiantChargeEnhancer</defName>
+    <model>Models/bldg_gwd5_charge_enhancer.obj</model>
+    <builtFor>(3, 3)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_GiantPlasmaEnhancer</defName>
+    <model>Models/bldg_gwd5_plasma_enhancer.obj</model>
+    <builtFor>(3, 3)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_GD_ShortWaveReceiver</defName>
+    <model>Models/bldg_gwd5_shortwave_receiver.obj</model>
+    <builtFor>(1, 1)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_LargeMechCapsule</defName>
+    <model>Models/bldg_gwd5_large_capsule.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_LargeMechCapsule_Empty</defName>
+    <model>Models/bldg_gwd5_large_capsule_empty.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_ArchoTrap_BoobyMine</defName>
+    <model>Models/bldg_gwd5_archo_booby_mine.obj</model>
+    <builtFor>(1, 1)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_MechServer_Normal</defName>
+    <model>Models/bldg_gwd5_mech_server_normal.obj</model>
+    <builtFor>(1, 1)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_MechServer_True</defName>
+    <model>Models/bldg_gwd5_mech_server_true.obj</model>
+    <builtFor>(1, 1)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_MechServer_False</defName>
+    <model>Models/bldg_gwd5_mech_server_false.obj</model>
+    <builtFor>(1, 1)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_MechAircraftFacility</defName>
+    <model>Models/bldg_gwd5_aircraft_facility.obj</model>
+    <builtFor>(6, 4)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_GD_MechanicalContainer</defName>
+    <model>Models/bldg_gwd5_mech_container.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PsychicRadio</defName>
+    <model>Models/bldg_gwd5_psychic_radio.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PsychicSuppressionMarrow</defName>
+    <model>Models/bldg_gwd5_psychic_suppression.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PsychicBerserkMarrow</defName>
+    <model>Models/bldg_gwd5_psychic_berserk.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PsychicShieldMarrow</defName>
+    <model>Models/bldg_gwd5_psychic_radio.obj</model>
+    <builtFor>(5, 5)</builtFor>
+    <surfaceHeight>0.00</surfaceHeight>
+    <rotation>0</rotation>
+  </IsoRim.ModelDef>
+</Defs>

@@ -1,0 +1,49 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models",
+  "mtl": "black_mech.mtl",
+  "body": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/showcase_mini_shotgun.obj",
+  "parts": [],
+  "smoothShading": true,
+  "total_triangles": 226,
+  "stats": [
+    {
+      "name": "showcase_mini_shotgun",
+      "triangles": 226,
+      "non_manifold_edges": 0,
+      "volume": 0.00192,
+      "bounds_blender": {
+        "x": [
+          -0.1645,
+          0.1645
+        ],
+        "y_north": [
+          -0.058,
+          0.058
+        ],
+        "z_up": [
+          -0.0455,
+          0.0455
+        ]
+      }
+    }
+  ],
+  "bounds_blender": {
+    "x": [
+      -0.1645,
+      0.1645
+    ],
+    "y_north": [
+      -0.058,
+      0.058
+    ],
+    "z_up": [
+      -0.0455,
+      0.0455
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim"
+  },
+  "preview_only": true,
+  "centered_weapon": true
+}

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="IsoRimPackGate.PatchOperation_IfIsoRimApi">
+    <minVersion>69</minVersion>
+    <apply Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_MarineLancer"]</xpath>
+          <value>
+            <thingDef>Mech_MarineLancer</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_ReconScyther"]</xpath>
+          <value>
+            <thingDef>Mech_ReconScyther</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_CentipedeSword"]</xpath>
+          <value>
+            <thingDef>Mech_CentipedeSword</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Gun_MarineChargeLance"]</xpath>
+          <value>
+            <thingDef>Gun_MarineChargeLance</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Gun_MarinePsyLance"]</xpath>
+          <value>
+            <thingDef>Gun_MarinePsyLance</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_HeavyPlasmaSword"]</xpath>
+          <value>
+            <thingDef>HeavyPlasmaSword</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+      </operations>
+    </apply>
+  </Operation>
+</Patch>

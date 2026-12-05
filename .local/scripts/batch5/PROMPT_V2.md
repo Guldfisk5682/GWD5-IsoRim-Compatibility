@@ -1,0 +1,27 @@
+# Batch 5 v2 Refinement — Fix Annihilator Proportions, Chunky Armored Silhouette & Connection Integrity
+
+I visually inspected all 6 rendered PNGs from Batch 5 v1 (`annihilator_comparison.png`, `annihilator_silhouette_overlay.png`, `annihilator_parts_and_turrets.png`, `annihilator_corpse_comparison.png`, `annihilator_states.png`, `annihilator_scale_comparison.png`).
+
+The engineering (7,956 tris, 0 BVH overlap, Api 82 checks, scale lineup, modular C# runtime) is solid — **HOWEVER, visually the silhouette IoU is only `0.640` because the torso and all 6 legs are far too skinny/stick-like compared to the massive chunky armored titan in `Annihilator.png`!**
+
+Fix these **5 exact visual issues** in v2 (keep total live tris `<= 9,000` and preserve strict concurrency isolation — ONLY touch `Models/annihilator*`, `Models/turret_annihilator*`, `.local/scripts/batch5/`, `.local/renders/batch5/`):
+
+1. **Massively Bulk Up All 6 Legs to Match the 2D Orange Silhouette (Target top-down IoU >= `0.82`!)**:
+   - Look directly at `annihilator_silhouette_overlay.png` (2D orange vs 3D cyan): huge orange regions around the hind legs, mid legs, and front legs are currently empty air!
+   - **Hind Legs (`LH` / `RH`)**: Rebuild as **massive, broad, chunky multi-faceted dark-grey/mid-grey armored shoulder-bastions & heavy stabilizer legs** that hug tightly against the upper torso flanks (matching the giant sweeping angular dark-grey shoulder pods in `Annihilator.png`). NO skinny disconnected sticks! They must visibly anchor solidly into the torso/chassis truss with zero floating gap in BOTH grounded and `flying` poses!
+   - **Middle Legs (`LM` / `RM`)**: Widen by ~`1.7–1.9×` into **heavy tapered armored flank limbs** with the tall beveled upper shoulder blade rising right alongside the torso's circular emitter cheeks, hugging tightly beside the front legs with crisp bevels and the side cyan light strip.
+   - **Front Legs (`LF` / `RF`)**: Widen by ~`1.5–1.7×` into **chunky trapezoidal flared lower greaves** (flaring wider toward the ankle/foot just like `Annihilator.png`!) with clean stepped bevel armor panels (REPLACE those 3 skinny little raised rectangular domino blocks with smooth stepped faceted mecha armor plates!), a crisp horizontal cyan accent bar above the ankle, and heavy dark wedge claws seamlessly cupped by the flared shin armor.
+2. **Broaden & Unify the Central Torso (Close the Artificial Black Gaps)**:
+   - Widen the central torso carapace by ~`20–25%` so the cheek armor plates flanking the two dark circular emitter wells fill out the full 2D torso width and meet the leg roots tightly.
+   - **Close the overly wide dark centerline chasm** between the two central dorsal ridges into a **tight, crisp recessed panel seam** (like `Torso_Normal.png`), and **close the dark transverse gap** between the upper wedge command prow and the main dorsal glacis so the upper prow integrates smoothly into the main hull with a single clean dark horizontal visor/vent slot underneath it!
+   - Match the two swept ear-fins (`Torso_Normal.png`): slightly shorter/stockier, mounted solidly inside the upper torso shoulder recess rather than sticking way out.
+3. **Fix Flight Pose Detachment & Seat Turrets Solidly**:
+   - In v1's `annihilator_states.png` (`player: flying`), the hind leg (`RH`) and its arc turret visibly separated/floated away from the hull! Fix the leg root pivot & flight fold transforms in both Blender and `AnnihilatorRender.cs` so ALL 6 legs stay **physically socketed into the chassis truss** during grounded, ambient, jump, and flying states (while keeping 0 BVH overlap!).
+   - Mount the 4 turrets (`Charge` on LF/RF, `Arc` on LH/RH) on sturdy integrated armored turret rings flush with the upper leg/shoulder decks (not perched on thin floating stalks).
+   - Polish `turret_annihilator_arc.obj` slightly: add the subtle twin-rail metallic silver inner step & rear vent plate from `ArcThrower_Top.png` so it reads even closer to the 2D reference (~400–450 tris).
+4. **Fix Ancient Live Glow Color (`Annihilator_Ancient.png`)**:
+   - Look at `2D ancient` in `annihilator_comparison.png`: the live `Annihilator_Ancient` still has **cyan/ice-blue (`#38D8EE`)** energy slits on its torso and legs (NOT red! Only the dead/ruined `AnnihilatorCorpse` has small red lights on the fallen legs). Update live Ancient material accents to match `Annihilator_Ancient.png`'s muted cyan lights while keeping its olive-taupe weathered hull!
+5. **Tighten & Bulk Up `AnnihilatorCorpse` / `AnnihilatorCorpse_Ancient` (`7×7` Wreckage)**:
+   - Rebuild the collapsed ruin from the new **chunky** torso + **chunky** broken legs: pile the snapped massive legs **tightly inward & overlapping diagonally across the tilted cracked torso** (matching `AnnihilatorCorpse.png`'s dense compact silhouette — NO skinny sticks scattered away and NO disconnected small chunk floating off to the top-right!). Include the exposed heavy dark-grey cubic joint blocks jutting around the perimeter, crisp brown-rust streaks, and subtle red dead-indicator lights on the collapsed legs matching `AnnihilatorCorpse.png`!
+
+Re-run full build (`compose_batch5.py`), verification (`verify_batch5.py`, 0 tiny faces, 0 BVH overlaps, live tris `<= 9,000`, top-down silhouette IoU `>= 0.80`!), `AnnihilatorRender.cs` compile check, and regenerate all 6 review PNGs under `.local/renders/batch5/`. Visually inspect every updated PNG yourself before reporting back!

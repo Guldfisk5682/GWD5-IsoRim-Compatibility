@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="IsoRimPackGate.PatchOperation_IfIsoRimApi">
+    <minVersion>69</minVersion>
+    <apply Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Turret_GiantChargeBlaster"]</xpath>
+          <value>
+            <thingDef>Turret_GiantChargeBlaster</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PlayerTurret_GiantChargeBlaster"]</xpath>
+          <value>
+            <thingDef>PlayerTurret_GiantChargeBlaster</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Turret_GiantChargeInferno"]</xpath>
+          <value>
+            <thingDef>Turret_GiantChargeInferno</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Turret_GiantAutoMortar"]</xpath>
+          <value>
+            <thingDef>Turret_GiantAutoMortar</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Turret_GiantAutoMortar_Script"]</xpath>
+          <value>
+            <thingDef>Turret_GiantAutoMortar_Script</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PlayerTurret_EMPArtillery"]</xpath>
+          <value>
+            <thingDef>PlayerTurret_EMPArtillery</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PlayerTurret_AntiAirMachineGun"]</xpath>
+          <value>
+            <thingDef>PlayerTurret_AntiAirMachineGun</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PlayerTurret_AntiAirRocketPod"]</xpath>
+          <value>
+            <thingDef>PlayerTurret_AntiAirRocketPod</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PlayerTurret_ChargeSleetTurret"]</xpath>
+          <value>
+            <thingDef>PlayerTurret_ChargeSleetTurret</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PlayerTurret_RailgunTurret"]</xpath>
+          <value>
+            <thingDef>PlayerTurret_RailgunTurret</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PlayerTurret_ArcTurret"]</xpath>
+          <value>
+            <thingDef>PlayerTurret_ArcTurret</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_Turret_LandingAutoMortar"]</xpath>
+          <value>
+            <thingDef>Turret_LandingAutoMortar</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PlayerTurret_LandingAutoMortar"]</xpath>
+          <value>
+            <thingDef>PlayerTurret_LandingAutoMortar</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PlayerTurret_Broken"]</xpath>
+          <value>
+            <thingDef>PlayerTurret_Broken</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PlayerTurret_AutoMiniTurret"]</xpath>
+          <value>
+            <thingDef>PlayerTurret_AutoMiniTurret</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PlayerTurret_AutoChargeBlaster"]</xpath>
+          <value>
+            <thingDef>PlayerTurret_AutoChargeBlaster</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PlayerTurret_AutoInferno"]</xpath>
+          <value>
+            <thingDef>PlayerTurret_AutoInferno</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PlayerTurret_AutoMortar"]</xpath>
+          <value>
+            <thingDef>PlayerTurret_AutoMortar</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_GD_FullAngelShieldProjector"]</xpath>
+          <value>
+            <thingDef>GD_FullAngelShieldProjector</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_GD_LowAngelShieldProjector"]</xpath>
+          <value>
+            <thingDef>GD_LowAngelShieldProjector</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_GD_AbilityShieldProjector"]</xpath>
+          <value>
+            <thingDef>GD_AbilityShieldProjector</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+      </operations>
+    </apply>
+  </Operation>
+</Patch>

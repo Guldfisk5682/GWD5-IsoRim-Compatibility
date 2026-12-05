@@ -1,0 +1,428 @@
+{
+  "name": "firefly",
+  "label": "Firefly",
+  "thingDef": "Mech_Firefly",
+  "defName": "R3D_GWD5_Firefly",
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "firefly.mtl",
+  "body": "Models/firefly_anchor.obj",
+  "parts": [
+    {
+      "model": "Models/firefly_abdomen.obj",
+      "motion": "upper",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Models/firefly_head.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "firefly_abdomen"
+    },
+    {
+      "model": "Models/firefly_thorax.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "firefly_abdomen"
+    },
+    {
+      "model": "Models/firefly_collar.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "firefly_abdomen"
+    },
+    {
+      "model": "Models/firefly_leg_-1_0.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "firefly_abdomen"
+    },
+    {
+      "model": "Models/firefly_leg_-1_1.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "firefly_abdomen"
+    },
+    {
+      "model": "Models/firefly_leg_-1_2.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "firefly_abdomen"
+    },
+    {
+      "model": "Models/firefly_leg_1_0.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "firefly_abdomen"
+    },
+    {
+      "model": "Models/firefly_leg_1_1.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "firefly_abdomen"
+    },
+    {
+      "model": "Models/firefly_leg_1_2.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "firefly_abdomen"
+    },
+    {
+      "model": "Models/firefly_wing_-1.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "firefly_abdomen"
+    },
+    {
+      "model": "Models/firefly_wing_1.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "firefly_abdomen"
+    }
+  ],
+  "stats": [
+    {
+      "name": "firefly_anchor",
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "volume": 0.0,
+      "bounds_blender": {
+        "x": [
+          -0.003,
+          0.003
+        ],
+        "y_north": [
+          -0.003,
+          0.003
+        ],
+        "z_up": [
+          0.0,
+          0.006
+        ]
+      },
+      "model": "Models/firefly_anchor.obj"
+    },
+    {
+      "name": "firefly_abdomen",
+      "triangles": 960,
+      "non_manifold_edges": 0,
+      "volume": 0.10998,
+      "bounds_blender": {
+        "x": [
+          -0.309,
+          0.309
+        ],
+        "y_north": [
+          -0.525,
+          0.045
+        ],
+        "z_up": [
+          0.055,
+          0.665
+        ]
+      },
+      "model": "Models/firefly_abdomen.obj"
+    },
+    {
+      "name": "firefly_head",
+      "triangles": 702,
+      "non_manifold_edges": 0,
+      "volume": 0.04437,
+      "bounds_blender": {
+        "x": [
+          -0.29,
+          0.29
+        ],
+        "y_north": [
+          0.157,
+          0.503
+        ],
+        "z_up": [
+          0.22,
+          0.58
+        ]
+      },
+      "model": "Models/firefly_head.obj"
+    },
+    {
+      "name": "firefly_thorax",
+      "triangles": 492,
+      "non_manifold_edges": 0,
+      "volume": 0.01327,
+      "bounds_blender": {
+        "x": [
+          -0.35,
+          0.35
+        ],
+        "y_north": [
+          -0.5174,
+          0.084
+        ],
+        "z_up": [
+          0.0976,
+          0.7102
+        ]
+      },
+      "model": "Models/firefly_thorax.obj"
+    },
+    {
+      "name": "firefly_collar",
+      "triangles": 188,
+      "non_manifold_edges": 0,
+      "volume": 0.00894,
+      "bounds_blender": {
+        "x": [
+          -0.272,
+          0.272
+        ],
+        "y_north": [
+          0.09,
+          0.151
+        ],
+        "z_up": [
+          0.208,
+          0.592
+        ]
+      },
+      "model": "Models/firefly_collar.obj"
+    },
+    {
+      "name": "firefly_leg_-1_0",
+      "triangles": 138,
+      "non_manifold_edges": 0,
+      "volume": 0.0008,
+      "bounds_blender": {
+        "x": [
+          -0.4295,
+          -0.2598
+        ],
+        "y_north": [
+          0.2422,
+          0.3457
+        ],
+        "z_up": [
+          0.0,
+          0.3146
+        ]
+      },
+      "model": "Models/firefly_leg_-1_0.obj"
+    },
+    {
+      "name": "firefly_leg_-1_1",
+      "triangles": 138,
+      "non_manifold_edges": 0,
+      "volume": 0.00076,
+      "bounds_blender": {
+        "x": [
+          -0.4077,
+          -0.2382
+        ],
+        "y_north": [
+          0.0867,
+          0.1901
+        ],
+        "z_up": [
+          0.0,
+          0.2846
+        ]
+      },
+      "model": "Models/firefly_leg_-1_1.obj"
+    },
+    {
+      "name": "firefly_leg_-1_2",
+      "triangles": 138,
+      "non_manifold_edges": 0,
+      "volume": 0.00063,
+      "bounds_blender": {
+        "x": [
+          -0.4439,
+          -0.3145
+        ],
+        "y_north": [
+          -0.1275,
+          -0.0241
+        ],
+        "z_up": [
+          0.0,
+          0.2745
+        ]
+      },
+      "model": "Models/firefly_leg_-1_2.obj"
+    },
+    {
+      "name": "firefly_leg_1_0",
+      "triangles": 138,
+      "non_manifold_edges": 0,
+      "volume": 0.0008,
+      "bounds_blender": {
+        "x": [
+          0.2598,
+          0.4295
+        ],
+        "y_north": [
+          0.2422,
+          0.3457
+        ],
+        "z_up": [
+          0.0,
+          0.3146
+        ]
+      },
+      "model": "Models/firefly_leg_1_0.obj"
+    },
+    {
+      "name": "firefly_leg_1_1",
+      "triangles": 138,
+      "non_manifold_edges": 0,
+      "volume": 0.00076,
+      "bounds_blender": {
+        "x": [
+          0.2382,
+          0.4077
+        ],
+        "y_north": [
+          0.0867,
+          0.1901
+        ],
+        "z_up": [
+          0.0,
+          0.2846
+        ]
+      },
+      "model": "Models/firefly_leg_1_1.obj"
+    },
+    {
+      "name": "firefly_leg_1_2",
+      "triangles": 138,
+      "non_manifold_edges": 0,
+      "volume": 0.00063,
+      "bounds_blender": {
+        "x": [
+          0.3145,
+          0.4439
+        ],
+        "y_north": [
+          -0.1275,
+          -0.0241
+        ],
+        "z_up": [
+          0.0,
+          0.2745
+        ]
+      },
+      "model": "Models/firefly_leg_1_2.obj"
+    },
+    {
+      "name": "firefly_wing_-1",
+      "triangles": 460,
+      "non_manifold_edges": 0,
+      "volume": 0.01384,
+      "bounds_blender": {
+        "x": [
+          -0.6871,
+          -0.2245
+        ],
+        "y_north": [
+          -0.8275,
+          -0.0137
+        ],
+        "z_up": [
+          0.5913,
+          1.2376
+        ]
+      },
+      "model": "Models/firefly_wing_-1.obj"
+    },
+    {
+      "name": "firefly_wing_1",
+      "triangles": 460,
+      "non_manifold_edges": 0,
+      "volume": 0.01384,
+      "bounds_blender": {
+        "x": [
+          0.2245,
+          0.6871
+        ],
+        "y_north": [
+          -0.8275,
+          -0.0137
+        ],
+        "z_up": [
+          0.5913,
+          1.2376
+        ]
+      },
+      "model": "Models/firefly_wing_1.obj"
+    }
+  ],
+  "total_triangles": 4102,
+  "triangle_budget": 4200,
+  "factionMaterials": [
+    "firefly_faction"
+  ],
+  "smoothShading": true,
+  "scale": 1,
+  "outlineMinSize": 0.02,
+  "preview": {
+    "outline_mode": "isorim",
+    "head_target": [
+      0,
+      0.4,
+      0.4
+    ],
+    "head_ortho_scale": 0.72
+  },
+  "notes": [
+    "V4 preserved 32-segment compound cowl with rounded ivory lip, crisp inner bezel and convex black visor.",
+    "42 curved geodesic cells, subdivided shared mortar arcs and smooth spherical envelope.",
+    "Six grounded tapered Bezier legs attach under head, broad dark thoracic band and rear skirt; wings retain their circuit chamfers.",
+    "Full-sized hollow crawler carapace wraps the front/upper half of the honeycomb sphere and ends at a diagonal rear opening."
+  ]
+}

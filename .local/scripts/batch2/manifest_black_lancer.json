@@ -1,0 +1,161 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "black_mech.mtl",
+  "body": "Models/black_lancer_body.obj",
+  "parts": [
+    {
+      "model": "Models/black_lancer_upper.obj",
+      "motion": "upper",
+      "pivot": [
+        0.0,
+        0.675,
+        0.0
+      ]
+    },
+    {
+      "model": "Models/black_lancer_head.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        1.29,
+        0
+      ],
+      "parent": "black_lancer_upper"
+    },
+    {
+      "model": "Models/black_lancer_weapon.obj",
+      "motion": "weapon",
+      "pivot": [
+        0.4214,
+        0.65,
+        0.1
+      ],
+      "parent": "black_lancer_upper",
+      "weapon": "Gun_HighChargeLance"
+    }
+  ],
+  "smoothShading": true,
+  "stats": [
+    {
+      "name": "black_lancer_body",
+      "triangles": 1128,
+      "non_manifold_edges": 0,
+      "volume": 0.20457,
+      "bounds_blender": {
+        "x": [
+          -0.4023,
+          0.4023
+        ],
+        "y_north": [
+          -0.3854,
+          0.5313
+        ],
+        "z_up": [
+          0.0,
+          0.687
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_lancer_upper",
+      "triangles": 1188,
+      "non_manifold_edges": 0,
+      "volume": 0.06599,
+      "bounds_blender": {
+        "x": [
+          -0.2867,
+          0.2867
+        ],
+        "y_north": [
+          -0.423,
+          0.2543
+        ],
+        "z_up": [
+          0.698,
+          1.4085
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_lancer_head",
+      "triangles": 700,
+      "non_manifold_edges": 0,
+      "volume": 0.04265,
+      "bounds_blender": {
+        "x": [
+          -0.277,
+          0.277
+        ],
+        "y_north": [
+          -0.3375,
+          0.2686
+        ],
+        "z_up": [
+          1.0271,
+          1.474
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_lancer_weapon",
+      "triangles": 546,
+      "non_manifold_edges": 0,
+      "volume": 0.01311,
+      "bounds_blender": {
+        "x": [
+          0.318,
+          0.5248
+        ],
+        "y_north": [
+          -0.2,
+          0.72
+        ],
+        "z_up": [
+          0.4648,
+          0.8352
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "total_triangles": 3562,
+  "bounds_blender": {
+    "x": [
+      -0.4023,
+      0.5248
+    ],
+    "y_north": [
+      -0.423,
+      0.72
+    ],
+    "z_up": [
+      0.0,
+      1.474
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim",
+    "head_target": [
+      0,
+      0,
+      1.29
+    ],
+    "head_ortho_scale": 0.66
+  },
+  "defName": "R3D_GWD5_BlackLancer",
+  "thingDef": "Mech_BlackLancer",
+  "drawSize": 1.6,
+  "chassis_source": "/home/txc_king/dev/MechModel/.local/scripts",
+  "fixed_noir_colors": true,
+  "age_stage": "Cutout, no mask",
+  "waist_clearance": "Closed horizontal seam; full yaw checked on exported OBJ",
+  "revision": "batch2_v2",
+  "waist_mount_blender": [
+    0.421411395072937,
+    0.10000000149011612,
+    0.6499999761581421
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models",
+  "mtl": "black_mech.mtl",
+  "body": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/orbit_black_tesseron_body.obj",
+  "parts": [
+    {
+      "model": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/orbit_black_tesseron_upper.obj",
+      "motion": "fixed"
+    },
+    {
+      "model": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/orbit_black_tesseron_head.obj",
+      "motion": "fixed"
+    },
+    {
+      "model": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/orbit_black_tesseron_weapon.obj",
+      "motion": "fixed"
+    },
+    {
+      "model": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/orbit_black_tesseron_wheel.obj",
+      "motion": "fixed"
+    },
+    {
+      "model": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/orbit_pod_charge.obj",
+      "motion": "fixed"
+    },
+    {
+      "model": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/orbit_pod_inferno.obj",
+      "motion": "fixed"
+    },
+    {
+      "model": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/orbit_pod_bomb.obj",
+      "motion": "fixed"
+    },
+    {
+      "model": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/orbit_pod_emp.obj",
+      "motion": "fixed"
+    }
+  ],
+  "stats": [
+    {
+      "name": "orbit_black_tesseron_body",
+      "triangles": 966,
+      "non_manifold_edges": 0,
+      "volume": 0.05939,
+      "bounds_blender": {
+        "x": [
+          -0.3669,
+          0.3669
+        ],
+        "y_north": [
+          -0.4192,
+          0.3084
+        ],
+        "z_up": [
+          0.0348,
+          0.6944
+        ]
+      }
+    },
+    {
+      "name": "orbit_black_tesseron_upper",
+      "triangles": 1298,
+      "non_manifold_edges": 0,
+      "volume": 0.03515,
+      "bounds_blender": {
+        "x": [
+          -0.369,
+          0.369
+        ],
+        "y_north": [
+          -0.3349,
+          0.2765
+        ],
+        "z_up": [
+          0.6997,
+          1.0421
+        ]
+      }
+    },
+    {
+      "name": "orbit_black_tesseron_head",
+      "triangles": 982,
+      "non_manifold_edges": 0,
+      "volume": 0.05079,
+      "bounds_blender": {
+        "x": [
+          -0.2997,
+          0.2997
+        ],
+        "y_north": [
+          -0.3445,
+          0.3872
+        ],
+        "z_up": [
+          0.7399,
+          1.4685
+        ]
+      }
+    },
+    {
+      "name": "orbit_black_tesseron_weapon",
+      "triangles": 332,
+      "non_manifold_edges": 0,
+      "volume": 0.00526,
+      "bounds_blender": {
+        "x": [
+          0.3691,
+          0.5824
+        ],
+        "y_north": [
+          -0.2251,
+          0.2784
+        ],
+        "z_up": [
+          0.5707,
+          0.7392
+        ]
+      }
+    },
+    {
+      "name": "orbit_black_tesseron_wheel",
+      "triangles": 160,
+      "non_manifold_edges": 0,
+      "volume": 0.04922,
+      "bounds_blender": {
+        "x": [
+          -0.2347,
+          0.2347
+        ],
+        "y_north": [
+          -0.2027,
+          0.2667
+        ],
+        "z_up": [
+          -0.0,
+          0.4693
+        ]
+      }
+    },
+    {
+      "name": "orbit_pod_charge",
+      "triangles": 384,
+      "non_manifold_edges": 0,
+      "volume": 0.00862,
+      "bounds_blender": {
+        "x": [
+          0.715,
+          0.879
+        ],
+        "y_north": [
+          -0.1528,
+          0.1528
+        ],
+        "z_up": [
+          0.9772,
+          1.2828
+        ]
+      }
+    },
+    {
+      "name": "orbit_pod_inferno",
+      "triangles": 384,
+      "non_manifold_edges": 0,
+      "volume": 0.00862,
+      "bounds_blender": {
+        "x": [
+          -0.1528,
+          0.1528
+        ],
+        "y_north": [
+          0.715,
+          0.879
+        ],
+        "z_up": [
+          0.9772,
+          1.2828
+        ]
+      }
+    },
+    {
+      "name": "orbit_pod_bomb",
+      "triangles": 384,
+      "non_manifold_edges": 0,
+      "volume": 0.00862,
+      "bounds_blender": {
+        "x": [
+          -0.879,
+          -0.715
+        ],
+        "y_north": [
+          -0.1528,
+          0.1528
+        ],
+        "z_up": [
+          0.9772,
+          1.2828
+        ]
+      }
+    },
+    {
+      "name": "orbit_pod_emp",
+      "triangles": 384,
+      "non_manifold_edges": 0,
+      "volume": 0.00862,
+      "bounds_blender": {
+        "x": [
+          -0.1528,
+          0.1528
+        ],
+        "y_north": [
+          -0.879,
+          -0.715
+        ],
+        "z_up": [
+          0.9772,
+          1.2828
+        ]
+      }
+    }
+  ],
+  "total_triangles": 5274,
+  "bounds_blender": {
+    "x": [
+      -0.879,
+      0.879
+    ],
+    "y_north": [
+      -0.879,
+      0.879
+    ],
+    "z_up": [
+      -0.0,
+      1.4685
+    ]
+  },
+  "smoothShading": true,
+  "preview": {
+    "outline_mode": "isorim"
+  },
+  "preview_only": true,
+  "fixture": "Adult scale 1.066667; live orbit phases/radius/height; illustrative outward aim, not a live-game screenshot."
+}

@@ -1,0 +1,587 @@
+{
+  "turret_gwd5_giant_base_charge": {
+    "name": "turret_gwd5_giant_base_charge",
+    "triangles": 900,
+    "non_manifold_edges": 0,
+    "volume": 26.34985,
+    "bounds_blender": {
+      "x": [
+        -2.3,
+        2.3
+      ],
+      "y_north": [
+        -2.3,
+        2.3
+      ],
+      "z_up": [
+        0.0,
+        1.52
+      ]
+    },
+    "kind": "base",
+    "forward_axis": null,
+    "model": "Models/turret_gwd5_giant_base_charge.obj"
+  },
+  "turret_gwd5_giant_base_inferno": {
+    "name": "turret_gwd5_giant_base_inferno",
+    "triangles": 900,
+    "non_manifold_edges": 0,
+    "volume": 26.34985,
+    "bounds_blender": {
+      "x": [
+        -2.3,
+        2.3
+      ],
+      "y_north": [
+        -2.3,
+        2.3
+      ],
+      "z_up": [
+        0.0,
+        1.52
+      ]
+    },
+    "kind": "base",
+    "forward_axis": null,
+    "model": "Models/turret_gwd5_giant_base_inferno.obj"
+  },
+  "turret_gwd5_giant_base_mortar": {
+    "name": "turret_gwd5_giant_base_mortar",
+    "triangles": 884,
+    "non_manifold_edges": 0,
+    "volume": 44.36581,
+    "bounds_blender": {
+      "x": [
+        -2.9,
+        2.9
+      ],
+      "y_north": [
+        -2.9,
+        2.9
+      ],
+      "z_up": [
+        0.0,
+        1.8
+      ]
+    },
+    "kind": "base",
+    "forward_axis": null,
+    "model": "Models/turret_gwd5_giant_base_mortar.obj"
+  },
+  "turret_gwd5_giant_top_charge": {
+    "name": "turret_gwd5_giant_top_charge",
+    "triangles": 792,
+    "non_manifold_edges": 0,
+    "volume": 6.91467,
+    "bounds_blender": {
+      "x": [
+        -1.455,
+        2.1
+      ],
+      "y_north": [
+        -1.3075,
+        1.3075
+      ],
+      "z_up": [
+        0.0,
+        1.11
+      ]
+    },
+    "kind": "top",
+    "forward_axis": "+X",
+    "model": "Models/turret_gwd5_giant_top_charge.obj",
+    "family_builder": "charge_parts",
+    "family_scale": 1.0,
+    "simplified": false,
+    "barrel_diameter": 0.44
+  },
+  "turret_gwd5_giant_top_inferno": {
+    "name": "turret_gwd5_giant_top_inferno",
+    "triangles": 804,
+    "non_manifold_edges": 0,
+    "volume": 9.3116,
+    "bounds_blender": {
+      "x": [
+        -1.48,
+        2.1191
+      ],
+      "y_north": [
+        -1.599,
+        1.599
+      ],
+      "z_up": [
+        0.0,
+        1.9586
+      ]
+    },
+    "kind": "top",
+    "forward_axis": "+X",
+    "model": "Models/turret_gwd5_giant_top_inferno.obj",
+    "family_builder": "inferno_parts",
+    "family_scale": 1.0,
+    "simplified": false,
+    "barrel_diameter": 1.4,
+    "thermal_pod_yaw": 132,
+    "thermal_pod_pitch": 10
+  },
+  "turret_gwd5_giant_top_mortar": {
+    "name": "turret_gwd5_giant_top_mortar",
+    "triangles": 564,
+    "non_manifold_edges": 0,
+    "volume": 9.87887,
+    "bounds_blender": {
+      "x": [
+        -1.31,
+        1.9377
+      ],
+      "y_north": [
+        -1.4,
+        1.4
+      ],
+      "z_up": [
+        0.0,
+        3.443
+      ]
+    },
+    "kind": "top",
+    "forward_axis": "+X",
+    "model": "Models/turret_gwd5_giant_top_mortar.obj",
+    "family_builder": "mortar_parts",
+    "family_scale": 1.0,
+    "simplified": false,
+    "barrel_diameter": 2.2
+  },
+  "turret_gwd5_emp_artillery_base": {
+    "name": "turret_gwd5_emp_artillery_base",
+    "triangles": 440,
+    "non_manifold_edges": 0,
+    "volume": 6.85726,
+    "bounds_blender": {
+      "x": [
+        -1.455,
+        1.455
+      ],
+      "y_north": [
+        -1.465,
+        1.465
+      ],
+      "z_up": [
+        0.0,
+        1.1
+      ]
+    },
+    "kind": "base",
+    "forward_axis": null,
+    "model": "Models/turret_gwd5_emp_artillery_base.obj"
+  },
+  "turret_gwd5_emp_artillery_top": {
+    "name": "turret_gwd5_emp_artillery_top",
+    "triangles": 628,
+    "non_manifold_edges": 0,
+    "volume": 1.97691,
+    "bounds_blender": {
+      "x": [
+        -1.1635,
+        1.65
+      ],
+      "y_north": [
+        -0.78,
+        0.78
+      ],
+      "z_up": [
+        0.0,
+        0.8926
+      ]
+    },
+    "kind": "top",
+    "forward_axis": "+X",
+    "model": "Models/turret_gwd5_emp_artillery_top.obj",
+    "single_barrel": true,
+    "barrel_diameter": 0.72,
+    "recessed_dorsal_slots": 3
+  },
+  "turret_gwd5_aa_base": {
+    "name": "turret_gwd5_aa_base",
+    "triangles": 514,
+    "non_manifold_edges": 0,
+    "volume": 1.91322,
+    "bounds_blender": {
+      "x": [
+        -1.08,
+        1.25
+      ],
+      "y_north": [
+        -1.025,
+        1.025
+      ],
+      "z_up": [
+        0.0,
+        0.96
+      ]
+    },
+    "kind": "base",
+    "forward_axis": null,
+    "model": "Models/turret_gwd5_aa_base.obj"
+  },
+  "turret_gwd5_aa_mg_top": {
+    "name": "turret_gwd5_aa_mg_top",
+    "triangles": 856,
+    "non_manifold_edges": 0,
+    "volume": 0.9692,
+    "bounds_blender": {
+      "x": [
+        -0.7473,
+        1.5002
+      ],
+      "y_north": [
+        -1.02,
+        1.02
+      ],
+      "z_up": [
+        0.0,
+        1.4008
+      ]
+    },
+    "kind": "top",
+    "forward_axis": "+X",
+    "model": "Models/turret_gwd5_aa_mg_top.obj"
+  },
+  "turret_gwd5_aa_rocket_top": {
+    "name": "turret_gwd5_aa_rocket_top",
+    "triangles": 768,
+    "non_manifold_edges": 0,
+    "volume": 1.39422,
+    "bounds_blender": {
+      "x": [
+        -0.465,
+        1.0693
+      ],
+      "y_north": [
+        -0.61,
+        0.61
+      ],
+      "z_up": [
+        0.0,
+        1.6149
+      ]
+    },
+    "kind": "top",
+    "forward_axis": "+X",
+    "model": "Models/turret_gwd5_aa_rocket_top.obj"
+  },
+  "turret_gwd5_mech_base_2x2": {
+    "name": "turret_gwd5_mech_base_2x2",
+    "triangles": 476,
+    "non_manifold_edges": 0,
+    "volume": 2.59002,
+    "bounds_blender": {
+      "x": [
+        -0.92,
+        0.92
+      ],
+      "y_north": [
+        -0.92,
+        0.92
+      ],
+      "z_up": [
+        0.0,
+        0.9
+      ]
+    },
+    "kind": "base",
+    "forward_axis": null,
+    "model": "Models/turret_gwd5_mech_base_2x2.obj"
+  },
+  "turret_gwd5_charge_sleet_top": {
+    "name": "turret_gwd5_charge_sleet_top",
+    "triangles": 1000,
+    "non_manifold_edges": 0,
+    "volume": 1.20429,
+    "bounds_blender": {
+      "x": [
+        -0.84,
+        1.225
+      ],
+      "y_north": [
+        -0.6,
+        0.6
+      ],
+      "z_up": [
+        0.0,
+        0.8245
+      ]
+    },
+    "kind": "top",
+    "forward_axis": "+X",
+    "model": "Models/turret_gwd5_charge_sleet_top.obj"
+  },
+  "turret_gwd5_railgun_top": {
+    "name": "turret_gwd5_railgun_top",
+    "triangles": 632,
+    "non_manifold_edges": 0,
+    "volume": 0.95337,
+    "bounds_blender": {
+      "x": [
+        -0.84,
+        1.58
+      ],
+      "y_north": [
+        -0.55,
+        0.55
+      ],
+      "z_up": [
+        0.0,
+        0.895
+      ]
+    },
+    "kind": "top",
+    "forward_axis": "+X",
+    "model": "Models/turret_gwd5_railgun_top.obj",
+    "main_rail_gap": 0.15333333333333335,
+    "v2_main_rail_gap": 0.46
+  },
+  "turret_gwd5_arc_top": {
+    "name": "turret_gwd5_arc_top",
+    "triangles": 432,
+    "non_manifold_edges": 0,
+    "volume": 0.50206,
+    "bounds_blender": {
+      "x": [
+        -0.672,
+        1.2
+      ],
+      "y_north": [
+        -0.516,
+        0.516
+      ],
+      "z_up": [
+        -0.0,
+        0.6504
+      ]
+    },
+    "kind": "top",
+    "forward_axis": "+X",
+    "model": "Models/turret_gwd5_arc_top.obj"
+  },
+  "turret_gwd5_landing_mortar_base": {
+    "name": "turret_gwd5_landing_mortar_base",
+    "triangles": 644,
+    "non_manifold_edges": 0,
+    "volume": 2.63683,
+    "bounds_blender": {
+      "x": [
+        -0.92,
+        0.92
+      ],
+      "y_north": [
+        -0.92,
+        0.92
+      ],
+      "z_up": [
+        0.0,
+        0.86
+      ]
+    },
+    "kind": "base",
+    "forward_axis": null,
+    "model": "Models/turret_gwd5_landing_mortar_base.obj"
+  },
+  "turret_gwd5_mech_mortar_top": {
+    "name": "turret_gwd5_mech_mortar_top",
+    "triangles": 484,
+    "non_manifold_edges": 0,
+    "volume": 1.08869,
+    "bounds_blender": {
+      "x": [
+        -0.6288,
+        0.9301
+      ],
+      "y_north": [
+        -0.672,
+        0.672
+      ],
+      "z_up": [
+        0.0,
+        1.6527
+      ]
+    },
+    "kind": "top",
+    "forward_axis": "+X",
+    "model": "Models/turret_gwd5_mech_mortar_top.obj",
+    "family_builder": "mortar_parts",
+    "family_scale": 0.48,
+    "simplified": true,
+    "barrel_diameter": 1.056
+  },
+  "turret_gwd5_broken": {
+    "name": "turret_gwd5_broken",
+    "triangles": 604,
+    "non_manifold_edges": 0,
+    "volume": 1.78535,
+    "bounds_blender": {
+      "x": [
+        -0.93,
+        1.0748
+      ],
+      "y_north": [
+        -0.93,
+        0.93
+      ],
+      "z_up": [
+        0.0,
+        0.715
+      ]
+    },
+    "kind": "static",
+    "forward_axis": null,
+    "model": "Models/turret_gwd5_broken.obj"
+  },
+  "turret_gwd5_mech_base_1x1": {
+    "name": "turret_gwd5_mech_base_1x1",
+    "triangles": 476,
+    "non_manifold_edges": 0,
+    "volume": 0.6156,
+    "bounds_blender": {
+      "x": [
+        -0.46,
+        0.46
+      ],
+      "y_north": [
+        -0.46,
+        0.46
+      ],
+      "z_up": [
+        0.0,
+        0.82
+      ]
+    },
+    "kind": "base",
+    "forward_axis": null,
+    "model": "Models/turret_gwd5_mech_base_1x1.obj"
+  },
+  "turret_gwd5_mech_mini_top": {
+    "name": "turret_gwd5_mech_mini_top",
+    "triangles": 408,
+    "non_manifold_edges": 0,
+    "volume": 0.08664,
+    "bounds_blender": {
+      "x": [
+        -0.36,
+        0.78
+      ],
+      "y_north": [
+        -0.27,
+        0.27
+      ],
+      "z_up": [
+        0.0,
+        0.47
+      ]
+    },
+    "kind": "top",
+    "forward_axis": "+X",
+    "model": "Models/turret_gwd5_mech_mini_top.obj"
+  },
+  "turret_gwd5_mech_charge_top": {
+    "name": "turret_gwd5_mech_charge_top",
+    "triangles": 640,
+    "non_manifold_edges": 0,
+    "volume": 0.8586,
+    "bounds_blender": {
+      "x": [
+        -0.7275,
+        1.05
+      ],
+      "y_north": [
+        -0.6538,
+        0.6538
+      ],
+      "z_up": [
+        0.0,
+        0.555
+      ]
+    },
+    "kind": "top",
+    "forward_axis": "+X",
+    "model": "Models/turret_gwd5_mech_charge_top.obj",
+    "family_builder": "charge_parts",
+    "family_scale": 0.5,
+    "simplified": true,
+    "barrel_diameter": 0.22
+  },
+  "turret_gwd5_mech_inferno_top": {
+    "name": "turret_gwd5_mech_inferno_top",
+    "triangles": 644,
+    "non_manifold_edges": 0,
+    "volume": 1.02407,
+    "bounds_blender": {
+      "x": [
+        -0.7104,
+        1.0172
+      ],
+      "y_north": [
+        -0.7675,
+        0.7675
+      ],
+      "z_up": [
+        0.0,
+        0.9401
+      ]
+    },
+    "kind": "top",
+    "forward_axis": "+X",
+    "model": "Models/turret_gwd5_mech_inferno_top.obj",
+    "family_builder": "inferno_parts",
+    "family_scale": 0.48,
+    "simplified": true,
+    "barrel_diameter": 0.6719999999999999,
+    "thermal_pod_yaw": 132,
+    "thermal_pod_pitch": 10
+  },
+  "shield_gwd5_high_angle": {
+    "name": "shield_gwd5_high_angle",
+    "triangles": 536,
+    "non_manifold_edges": 0,
+    "volume": 0.15408,
+    "bounds_blender": {
+      "x": [
+        -0.35,
+        0.35
+      ],
+      "y_north": [
+        -0.35,
+        0.35
+      ],
+      "z_up": [
+        0.0,
+        0.48
+      ]
+    },
+    "kind": "static",
+    "forward_axis": null,
+    "model": "Models/shield_gwd5_high_angle.obj"
+  },
+  "shield_gwd5_low_angle": {
+    "name": "shield_gwd5_low_angle",
+    "triangles": 536,
+    "non_manifold_edges": 0,
+    "volume": 0.15408,
+    "bounds_blender": {
+      "x": [
+        -0.35,
+        0.35
+      ],
+      "y_north": [
+        -0.35,
+        0.35
+      ],
+      "z_up": [
+        0.0,
+        0.48
+      ]
+    },
+    "kind": "static",
+    "forward_axis": null,
+    "model": "Models/shield_gwd5_low_angle.obj"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "centipede_sword.mtl",
+  "smoothShading": true,
+  "factionMaterials": [],
+  "body": "Models/weapon_heavy_plasma_sword.obj",
+  "parts": [],
+  "stats": [
+    {
+      "name": "weapon_heavy_plasma_sword",
+      "triangles": 1196,
+      "non_manifold_edges": 0,
+      "volume": 0.12512,
+      "bounds_blender": {
+        "x": [
+          -0.8765,
+          0.8765
+        ],
+        "y_north": [
+          -0.103,
+          0.103
+        ],
+        "z_up": [
+          -0.37,
+          0.37
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "total_triangles": 1196,
+  "bounds_blender": {
+    "x": [
+      -0.8765,
+      0.8765
+    ],
+    "y_north": [
+      -0.103,
+      0.103
+    ],
+    "z_up": [
+      -0.37,
+      0.37
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim",
+    "front_ortho_scale": 1.8,
+    "head_target": [
+      0,
+      0,
+      0
+    ],
+    "head_ortho_scale": 1.5
+  },
+  "centered_weapon": true
+}

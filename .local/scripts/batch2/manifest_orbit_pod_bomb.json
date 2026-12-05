@@ -1,0 +1,48 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models",
+  "mtl": "black_mech.mtl",
+  "body": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/orbit_pod_bomb.obj",
+  "parts": [],
+  "smoothShading": true,
+  "total_triangles": 384,
+  "stats": [
+    {
+      "name": "orbit_pod_bomb",
+      "triangles": 384,
+      "non_manifold_edges": 0,
+      "volume": 0.00862,
+      "bounds_blender": {
+        "x": [
+          -0.879,
+          -0.715
+        ],
+        "y_north": [
+          -0.1528,
+          0.1528
+        ],
+        "z_up": [
+          0.9772,
+          1.2828
+        ]
+      }
+    }
+  ],
+  "bounds_blender": {
+    "x": [
+      -0.879,
+      -0.715
+    ],
+    "y_north": [
+      -0.1528,
+      0.1528
+    ],
+    "z_up": [
+      0.9772,
+      1.2828
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim"
+  },
+  "preview_only": true
+}

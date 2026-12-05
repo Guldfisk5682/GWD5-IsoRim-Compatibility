@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="IsoRimPackGate.PatchOperation_IfIsoRimApi">
+    <minVersion>69</minVersion>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_GD_BandNode"]</xpath>
+          <value>
+            <thingDef>GD_BandNode</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_GD_CommunicationStation"]</xpath>
+          <value>
+            <thingDef>GD_CommunicationStation</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_CentralRecharger"]</xpath>
+          <value>
+            <thingDef>CentralRecharger</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_GiantChargeEnhancer"]</xpath>
+          <value>
+            <thingDef>GiantChargeEnhancer</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_GiantPlasmaEnhancer"]</xpath>
+          <value>
+            <thingDef>GiantPlasmaEnhancer</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_GD_ShortWaveReceiver"]</xpath>
+          <value>
+            <thingDef>GD_ShortWaveReceiver</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_LargeMechCapsule"]</xpath>
+          <value>
+            <thingDef>LargeMechCapsule</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_LargeMechCapsule_Empty"]</xpath>
+          <value>
+            <thingDef>LargeMechCapsule_Empty</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_ArchoTrap_BoobyMine"]</xpath>
+          <value>
+            <thingDef>ArchoTrap_BoobyMine</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_MechServer_Normal"]</xpath>
+          <value>
+            <thingDef>MechServer_Normal</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_MechServer_True"]</xpath>
+          <value>
+            <thingDef>MechServer_True</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_MechServer_False"]</xpath>
+          <value>
+            <thingDef>MechServer_False</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_MechAircraftFacility"]</xpath>
+          <value>
+            <thingDef>MechAircraftFacility</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_GD_MechanicalContainer"]</xpath>
+          <value>
+            <thingDef>GD_MechanicalContainer</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PsychicRadio"]</xpath>
+          <value>
+            <thingDef>PsychicRadio</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PsychicSuppressionMarrow"]</xpath>
+          <value>
+            <thingDef>PsychicSuppressionMarrow</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PsychicBerserkMarrow"]</xpath>
+          <value>
+            <thingDef>PsychicBerserkMarrow</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/IsoRim.ModelDef[defName="R3D_GWD5_PsychicShieldMarrow"]</xpath>
+          <value>
+            <thingDef>PsychicShieldMarrow</thingDef>
+            <smoothShading>true</smoothShading>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

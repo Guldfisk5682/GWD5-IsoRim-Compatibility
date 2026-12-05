@@ -1,0 +1,161 @@
+{
+  "label": "Tyrant",
+  "thingDef": "Mech_tyrant",
+  "defName": "R3D_GWD5_Expanded_Tyrant",
+  "drawSize": 6,
+  "bodySize": 12.8,
+  "scale": 1,
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "exp_tyrant.mtl",
+  "body": "Models/exp_tyrant_anchor.obj",
+  "smoothShading": true,
+  "factionMaterials": [
+    "exp_tyrant_faction"
+  ],
+  "budget": [
+    4500,
+    6800
+  ],
+  "parts": [
+    {
+      "motion": "upper",
+      "pivot_blender": [
+        0.0,
+        0.452252067986322,
+        0
+      ],
+      "pivot": [
+        0.0,
+        0,
+        0.4523
+      ],
+      "parent": null,
+      "beat": 0,
+      "swing": 4,
+      "weapon": null,
+      "model": "Models/exp_tyrant_body.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        -1.7455657696723939,
+        0.8826971817644362,
+        1.6
+      ],
+      "pivot": [
+        -1.7456,
+        1.6,
+        0.8827
+      ],
+      "parent": "exp_tyrant_body",
+      "beat": 0.5,
+      "swing": 3,
+      "weapon": null,
+      "model": "Models/exp_tyrant_claw_l.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        -0.5165449726581574,
+        -0.4851617353526825,
+        0.25
+      ],
+      "pivot": [
+        -0.5165,
+        0.25,
+        -0.4852
+      ],
+      "parent": "exp_tyrant_body",
+      "beat": 0.0,
+      "swing": 2,
+      "weapon": null,
+      "model": "Models/exp_tyrant_leg_l1.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        -0.39186170339584353,
+        -1.422575538691687,
+        0.25
+      ],
+      "pivot": [
+        -0.3919,
+        0.25,
+        -1.4226
+      ],
+      "parent": "exp_tyrant_body",
+      "beat": 0.5,
+      "swing": 2,
+      "weapon": null,
+      "model": "Models/exp_tyrant_leg_l2.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        1.7455657696723939,
+        0.8826971817644362,
+        1.6
+      ],
+      "pivot": [
+        1.7456,
+        1.6,
+        0.8827
+      ],
+      "parent": "exp_tyrant_body",
+      "beat": 0,
+      "swing": 3,
+      "weapon": null,
+      "model": "Models/exp_tyrant_claw_r.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        0.5165449726581574,
+        -0.4851617353526825,
+        0.25
+      ],
+      "pivot": [
+        0.5165,
+        0.25,
+        -0.4852
+      ],
+      "parent": "exp_tyrant_body",
+      "beat": 0.5,
+      "swing": 2,
+      "weapon": null,
+      "model": "Models/exp_tyrant_leg_r1.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        0.39186170339584353,
+        -1.422575538691687,
+        0.25
+      ],
+      "pivot": [
+        0.3919,
+        0.25,
+        -1.4226
+      ],
+      "parent": "exp_tyrant_body",
+      "beat": 0.0,
+      "swing": 2,
+      "weapon": null,
+      "model": "Models/exp_tyrant_leg_r2.obj"
+    }
+  ],
+  "preview": {
+    "outline_mode": "isorim",
+    "material_properties": {
+      "exp_tyrant_lens": {
+        "Roughness": 0.2,
+        "Specular IOR Level": 0.48
+      }
+    }
+  },
+  "target_world_footprint": [
+    5.4,
+    5.6
+  ],
+  "revision": "v4"
+}

@@ -1,0 +1,128 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "recon_scyther.mtl",
+  "smoothShading": true,
+  "factionMaterials": [
+    "recon_scyther_faction"
+  ],
+  "body": "Models/recon_scyther_body.obj",
+  "parts": [
+    {
+      "model": "Models/recon_scyther_upper.obj",
+      "motion": "upper",
+      "pivot": [
+        0,
+        0.915,
+        0
+      ]
+    },
+    {
+      "model": "Models/recon_scyther_head.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        1.27,
+        0
+      ],
+      "parent": "recon_scyther_upper"
+    }
+  ],
+  "stats": [
+    {
+      "name": "recon_scyther_body",
+      "triangles": 1008,
+      "non_manifold_edges": 0,
+      "volume": 0.32432,
+      "bounds_blender": {
+        "x": [
+          -0.4043,
+          0.4043
+        ],
+        "y_north": [
+          -0.3912,
+          0.5676
+        ],
+        "z_up": [
+          0.0,
+          0.901
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "recon_scyther_upper",
+      "triangles": 1200,
+      "non_manifold_edges": 0,
+      "volume": 0.11047,
+      "bounds_blender": {
+        "x": [
+          -0.332,
+          0.332
+        ],
+        "y_north": [
+          -0.7012,
+          0.894
+        ],
+        "z_up": [
+          0.6948,
+          1.5686
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "recon_scyther_head",
+      "triangles": 292,
+      "non_manifold_edges": 0,
+      "volume": 0.04235,
+      "bounds_blender": {
+        "x": [
+          -0.192,
+          0.235
+        ],
+        "y_north": [
+          -0.312,
+          0.4224
+        ],
+        "z_up": [
+          1.2696,
+          1.6636
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "total_triangles": 2500,
+  "bounds_blender": {
+    "x": [
+      -0.4043,
+      0.4043
+    ],
+    "y_north": [
+      -0.7012,
+      0.894
+    ],
+    "z_up": [
+      0.0,
+      1.6636
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim",
+    "front_ortho_scale": 1.94,
+    "head_target": [
+      0,
+      0.12,
+      1.45
+    ],
+    "head_ortho_scale": 0.76
+  },
+  "defName": "R3D_GWD5_ReconScyther",
+  "thingDef": "Mech_ReconScyther",
+  "reference_scale": 1.2,
+  "refinement": {
+    "jetpack_cowling_bottom_z": 0.6948,
+    "jetpack_exhaust": "Closed recessed bell, swept downward/backward",
+    "rear_skirt": "24 angular spans, half-height rings, shape-preserving cubic profile"
+  }
+}

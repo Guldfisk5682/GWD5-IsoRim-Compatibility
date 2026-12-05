@@ -1,0 +1,47 @@
+[
+  {
+    "thing": "PlayerTurret_AutoMiniTurret",
+    "world_x": -16.5,
+    "width": 1
+  },
+  {
+    "thing": "GD_FullAngelShieldProjector",
+    "world_x": -14.5,
+    "width": 1
+  },
+  {
+    "thing": "PlayerTurret_AntiAirMachineGun",
+    "world_x": -12.0,
+    "width": 2
+  },
+  {
+    "thing": "PlayerTurret_RailgunTurret",
+    "world_x": -9.0,
+    "width": 2
+  },
+  {
+    "thing": "PlayerTurret_ArcTurret",
+    "world_x": -6.0,
+    "width": 2
+  },
+  {
+    "thing": "PlayerTurret_EMPArtillery",
+    "world_x": -2.5,
+    "width": 3
+  },
+  {
+    "thing": "Turret_GiantChargeBlaster",
+    "world_x": 2.3000000000000007,
+    "width": 4.6
+  },
+  {
+    "thing": "Turret_GiantChargeInferno",
+    "world_x": 7.900000000000002,
+    "width": 4.6
+  },
+  {
+    "thing": "Turret_GiantAutoMortar",
+    "world_x": 14.100000000000001,
+    "width": 5.8
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "key": "exp_weapon_nailgun",
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "exp_weapon_nailgun_palette.mtl",
+  "body": "Models/exp_weapon_nailgun.obj",
+  "parts": [],
+  "stats": [
+    {
+      "name": "exp_weapon_nailgun",
+      "triangles": 380,
+      "non_manifold_edges": 0,
+      "volume": 0.02577,
+      "bounds_blender": {
+        "x": [
+          -0.375,
+          0.375
+        ],
+        "y_north": [
+          -0.06,
+          0.06
+        ],
+        "z_up": [
+          -0.29,
+          0.29
+        ]
+      },
+      "minimum_area": 0.00013499998021870852
+    }
+  ],
+  "total_triangles": 380,
+  "bounds_blender": {
+    "x": [
+      -0.375,
+      0.375
+    ],
+    "y_north": [
+      -0.06,
+      0.06
+    ],
+    "z_up": [
+      -0.29,
+      0.29
+    ]
+  },
+  "thingDef": "QCWFNailgun",
+  "defName": "R3D_GWD5_Exp10A_QCWFNailgun",
+  "drawSize": 1,
+  "scale": 1,
+  "smoothShading": true,
+  "factionMaterials": [],
+  "outlineMinSize": 0.025,
+  "notes": [
+    "Centered drop: +X muzzle; layFlat=true. Exact mounted source geometry."
+  ],
+  "triangle_budget": 390,
+  "centered_weapon": true,
+  "preview": {
+    "outline_mode": "isorim",
+    "material_properties": {
+      "exp_weapon_nailgun_visor": {
+        "Roughness": 0.24
+      },
+      "exp_weapon_nailgun_cyan": {
+        "Roughness": 0.2
+      }
+    },
+    "head_target": [
+      0,
+      0.2,
+      0.20299999999999999
+    ],
+    "head_ortho_scale": 0.55
+  }
+}

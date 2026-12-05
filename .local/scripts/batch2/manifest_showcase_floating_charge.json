@@ -1,0 +1,49 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models",
+  "mtl": "black_mech.mtl",
+  "body": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/showcase_floating_charge.obj",
+  "parts": [],
+  "smoothShading": true,
+  "total_triangles": 384,
+  "stats": [
+    {
+      "name": "showcase_floating_charge",
+      "triangles": 384,
+      "non_manifold_edges": 0,
+      "volume": 0.00862,
+      "bounds_blender": {
+        "x": [
+          -0.082,
+          0.082
+        ],
+        "y_north": [
+          -0.1528,
+          0.1528
+        ],
+        "z_up": [
+          -0.1528,
+          0.1528
+        ]
+      }
+    }
+  ],
+  "bounds_blender": {
+    "x": [
+      -0.082,
+      0.082
+    ],
+    "y_north": [
+      -0.1528,
+      0.1528
+    ],
+    "z_up": [
+      -0.1528,
+      0.1528
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim"
+  },
+  "preview_only": true,
+  "centered_weapon": true
+}

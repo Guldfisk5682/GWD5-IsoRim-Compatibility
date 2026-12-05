@@ -1,0 +1,197 @@
+{
+  "label": "Ergate",
+  "thingDef": "Mech_Ergate",
+  "defName": "R3D_GWD5_Expanded_Ergate",
+  "drawSize": 4.2,
+  "bodySize": 6.0,
+  "scale": 1,
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "exp_ergate.mtl",
+  "body": "Models/exp_ergate_anchor.obj",
+  "smoothShading": true,
+  "factionMaterials": [
+    "exp_ergate_faction"
+  ],
+  "budget": [
+    3800,
+    5600
+  ],
+  "parts": [
+    {
+      "motion": "upper",
+      "pivot_blender": [
+        0.0,
+        0.2600761014039037,
+        0
+      ],
+      "pivot": [
+        0.0,
+        0,
+        0.2601
+      ],
+      "parent": null,
+      "beat": 0,
+      "swing": 4,
+      "weapon": null,
+      "model": "Models/exp_ergate_body.obj"
+    },
+    {
+      "motion": "fixed",
+      "pivot_blender": [
+        0.0,
+        0.2600761014039037,
+        0
+      ],
+      "pivot": [
+        0.0,
+        0,
+        0.2601
+      ],
+      "parent": "exp_ergate_body",
+      "beat": 0,
+      "swing": 4,
+      "weapon": null,
+      "model": "Models/exp_ergate_head.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        -0.6507255434989929,
+        0.4718482810074804,
+        0.35928593821823596
+      ],
+      "pivot": [
+        -0.6507,
+        0.3593,
+        0.4718
+      ],
+      "parent": "exp_ergate_body",
+      "beat": 0.0,
+      "swing": 5,
+      "weapon": null,
+      "model": "Models/exp_ergate_leg_l1.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        0.6507255434989929,
+        0.4718482810074804,
+        0.35928593821823596
+      ],
+      "pivot": [
+        0.6507,
+        0.3593,
+        0.4718
+      ],
+      "parent": "exp_ergate_body",
+      "beat": 0.5,
+      "swing": 5,
+      "weapon": null,
+      "model": "Models/exp_ergate_leg_r1.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        -0.7556812763214111,
+        -0.12111382188253428,
+        0.459285938218236
+      ],
+      "pivot": [
+        -0.7557,
+        0.4593,
+        -0.1211
+      ],
+      "parent": "exp_ergate_body",
+      "beat": 0.5,
+      "swing": 5,
+      "weapon": null,
+      "model": "Models/exp_ergate_leg_l2.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        0.7556812763214111,
+        -0.12111382188253428,
+        0.459285938218236
+      ],
+      "pivot": [
+        0.7557,
+        0.4593,
+        -0.1211
+      ],
+      "parent": "exp_ergate_body",
+      "beat": 0.0,
+      "swing": 5,
+      "weapon": null,
+      "model": "Models/exp_ergate_leg_r2.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        -0.7346901297569275,
+        -0.7352531427329065,
+        0.539285938218236
+      ],
+      "pivot": [
+        -0.7347,
+        0.5393,
+        -0.7353
+      ],
+      "parent": "exp_ergate_body",
+      "beat": 0.0,
+      "swing": 5,
+      "weapon": null,
+      "model": "Models/exp_ergate_leg_l3.obj"
+    },
+    {
+      "motion": "leg",
+      "pivot_blender": [
+        0.7346901297569275,
+        -0.7352531427329065,
+        0.539285938218236
+      ],
+      "pivot": [
+        0.7347,
+        0.5393,
+        -0.7353
+      ],
+      "parent": "exp_ergate_body",
+      "beat": 0.5,
+      "swing": 5,
+      "weapon": null,
+      "model": "Models/exp_ergate_leg_r3.obj"
+    },
+    {
+      "motion": "weapon",
+      "pivot_blender": [
+        1.2804599404335022,
+        -0.12111382188253428,
+        1.1
+      ],
+      "pivot": [
+        1.2805,
+        1.1,
+        -0.1211
+      ],
+      "parent": "exp_ergate_body",
+      "beat": 0,
+      "swing": 4,
+      "weapon": "Gun_BuildingDestroyer",
+      "model": "Models/exp_ergate_weapon_mount.obj"
+    }
+  ],
+  "preview": {
+    "outline_mode": "isorim",
+    "material_properties": {
+      "exp_ergate_lens": {
+        "Roughness": 0.2,
+        "Specular IOR Level": 0.48
+      }
+    }
+  },
+  "target_world_footprint": [
+    2.5,
+    3.8
+  ],
+  "revision": "v7"
+}

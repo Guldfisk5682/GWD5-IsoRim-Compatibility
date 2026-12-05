@@ -1,0 +1,622 @@
+{
+  "axes": "Blender X east, Y north, Z up; exported OBJ X east, Y up, Z south; ObjLoader flips Z back to map North",
+  "version": 3,
+  "world_anchored_legs": true,
+  "pivots_blender": {
+    "lf": [
+      2.4,
+      -0.85,
+      2.56
+    ],
+    "lm": [
+      2.9,
+      0.35,
+      2.4
+    ],
+    "lh": [
+      2.9,
+      2.6,
+      2.65
+    ],
+    "rf": [
+      -2.4,
+      -0.85,
+      2.56
+    ],
+    "rm": [
+      -2.9,
+      0.35,
+      2.4
+    ],
+    "rh": [
+      -2.9,
+      2.6,
+      2.65
+    ]
+  },
+  "foot_centers_blender": {
+    "lf": [
+      3.35,
+      -4.2,
+      0
+    ],
+    "rf": [
+      -3.35,
+      -4.2,
+      0
+    ],
+    "lm": [
+      4.35,
+      0.35,
+      0
+    ],
+    "rm": [
+      -4.35,
+      0.35,
+      0
+    ],
+    "lh": [
+      3.5,
+      3.7,
+      0
+    ],
+    "rh": [
+      -3.5,
+      3.7,
+      0
+    ]
+  },
+  "stance": "front forward/outward; middle lateral; hind rearward/outward",
+  "middle_hind_bearing": "spherical gimbal radius 0.25 in new radial chassis C-cup radius 0.29; approved outer shoulder armor unchanged",
+  "fold_axes_blender": {
+    "lf": [
+      -0.9620639681816101,
+      -0.27282410860061646,
+      0
+    ],
+    "rf": [
+      -0.9620639681816101,
+      0.27282410860061646,
+      0
+    ],
+    "lm": [
+      0.0,
+      -0.9999999403953552,
+      0
+    ],
+    "rm": [
+      0.0,
+      0.9999999403953552,
+      0
+    ],
+    "lh": [
+      0.8778955936431885,
+      -0.47885215282440186,
+      0
+    ],
+    "rh": [
+      0.8778955936431885,
+      0.47885215282440186,
+      0
+    ]
+  },
+  "fold_axes_isorim": {
+    "lf": [
+      -0.9620639681816101,
+      0,
+      -0.27282410860061646
+    ],
+    "rf": [
+      -0.9620639681816101,
+      0,
+      0.27282410860061646
+    ],
+    "lm": [
+      0.0,
+      0,
+      -0.9999999403953552
+    ],
+    "rm": [
+      0.0,
+      0,
+      0.9999999403953552
+    ],
+    "lh": [
+      0.8778955936431885,
+      0,
+      -0.47885215282440186
+    ],
+    "rh": [
+      0.8778955936431885,
+      0,
+      0.47885215282440186
+    ]
+  },
+  "fold_degrees": 18,
+  "fold_angles": {
+    "lf": 18,
+    "rf": 18,
+    "lm": 18,
+    "rm": 18,
+    "lh": 18,
+    "rh": 18
+  },
+  "socket_inner_radius": 0.29,
+  "axle_radius": 0.25,
+  "fixed_shoulders_in_torso": true,
+  "pivots_isorim": {
+    "lf": [
+      2.4,
+      2.56,
+      -0.85
+    ],
+    "lm": [
+      2.9,
+      2.4,
+      0.35
+    ],
+    "lh": [
+      2.9,
+      2.65,
+      2.6
+    ],
+    "rf": [
+      -2.4,
+      2.56,
+      -0.85
+    ],
+    "rm": [
+      -2.9,
+      2.4,
+      0.35
+    ],
+    "rh": [
+      -2.9,
+      2.65,
+      2.6
+    ]
+  },
+  "turret_mounts_blender": {
+    "lf": [
+      2.85,
+      -0.62,
+      4.22
+    ],
+    "rf": [
+      -2.85,
+      -0.62,
+      4.22
+    ],
+    "lh": [
+      2.65,
+      3.65,
+      4.65
+    ],
+    "rh": [
+      -2.65,
+      3.65,
+      4.65
+    ]
+  },
+  "turret_mounts_isorim": {
+    "lf": [
+      2.85,
+      4.22,
+      -0.62
+    ],
+    "rf": [
+      -2.85,
+      4.22,
+      -0.62
+    ],
+    "lh": [
+      2.65,
+      4.65,
+      3.65
+    ],
+    "rh": [
+      -2.65,
+      4.65,
+      3.65
+    ]
+  },
+  "native_East_yaw": 90,
+  "custom_yaw": 0,
+  "model_scale": 1,
+  "stats": {
+    "annihilator_torso": {
+      "name": "annihilator_torso",
+      "triangles": 3952,
+      "non_manifold_edges": 0,
+      "volume": 52.87251,
+      "bounds_blender": {
+        "x": [
+          -3.5583,
+          3.5583
+        ],
+        "y_north": [
+          -2.4444,
+          4.75
+        ],
+        "z_up": [
+          1.585,
+          5.1448
+        ]
+      }
+    },
+    "annihilator_torso_dmg": {
+      "name": "annihilator_torso_dmg",
+      "triangles": 4096,
+      "non_manifold_edges": 0,
+      "volume": 52.87421,
+      "bounds_blender": {
+        "x": [
+          -3.5583,
+          3.5583
+        ],
+        "y_north": [
+          -2.4444,
+          4.75
+        ],
+        "z_up": [
+          1.585,
+          5.1448
+        ]
+      }
+    },
+    "annihilator_joints": {
+      "name": "annihilator_joints",
+      "triangles": 796,
+      "non_manifold_edges": 0,
+      "volume": 5.12875,
+      "bounds_blender": {
+        "x": [
+          -3.96,
+          3.96
+        ],
+        "y_north": [
+          -1.1,
+          3.4
+        ],
+        "z_up": [
+          1.45,
+          3.25
+        ]
+      }
+    },
+    "turret_annihilator_arc": {
+      "name": "turret_annihilator_arc",
+      "triangles": 432,
+      "non_manifold_edges": 0,
+      "volume": 0.29054,
+      "bounds_blender": {
+        "x": [
+          -0.43,
+          0.43
+        ],
+        "y_north": [
+          -0.56,
+          1.0
+        ],
+        "z_up": [
+          0.0,
+          0.542
+        ]
+      }
+    },
+    "turret_annihilator_charge": {
+      "name": "turret_annihilator_charge",
+      "triangles": 436,
+      "non_manifold_edges": 0,
+      "volume": 0.31977,
+      "bounds_blender": {
+        "x": [
+          -0.37,
+          0.37
+        ],
+        "y_north": [
+          -0.42,
+          1.055
+        ],
+        "z_up": [
+          0.0,
+          0.535
+        ]
+      }
+    },
+    "annihilator_leg_lf": {
+      "name": "annihilator_leg_lf",
+      "triangles": 448,
+      "non_manifold_edges": 0,
+      "volume": 7.18728,
+      "bounds_blender": {
+        "x": [
+          1.7524,
+          4.1895
+        ],
+        "y_north": [
+          -4.7849,
+          -0.5305
+        ],
+        "z_up": [
+          0.0,
+          2.8005
+        ]
+      }
+    },
+    "annihilator_leg_rf": {
+      "name": "annihilator_leg_rf",
+      "triangles": 448,
+      "non_manifold_edges": 0,
+      "volume": 7.18728,
+      "bounds_blender": {
+        "x": [
+          -4.1895,
+          -1.7524
+        ],
+        "y_north": [
+          -4.7849,
+          -0.5305
+        ],
+        "z_up": [
+          0.0,
+          2.8005
+        ]
+      }
+    },
+    "annihilator_leg_lm": {
+      "name": "annihilator_leg_lm",
+      "triangles": 308,
+      "non_manifold_edges": 0,
+      "volume": 3.4953,
+      "bounds_blender": {
+        "x": [
+          2.6835,
+          4.74
+        ],
+        "y_north": [
+          -0.87,
+          1.57
+        ],
+        "z_up": [
+          0.0,
+          2.65
+        ]
+      }
+    },
+    "annihilator_leg_rm": {
+      "name": "annihilator_leg_rm",
+      "triangles": 308,
+      "non_manifold_edges": 0,
+      "volume": 3.4953,
+      "bounds_blender": {
+        "x": [
+          -4.74,
+          -2.6835
+        ],
+        "y_north": [
+          -0.87,
+          1.57
+        ],
+        "z_up": [
+          0.0,
+          2.65
+        ]
+      }
+    },
+    "annihilator_leg_lh": {
+      "name": "annihilator_leg_lh",
+      "triangles": 312,
+      "non_manifold_edges": 0,
+      "volume": 2.82486,
+      "bounds_blender": {
+        "x": [
+          2.3428,
+          4.4599
+        ],
+        "y_north": [
+          2.3835,
+          4.3777
+        ],
+        "z_up": [
+          0.0,
+          2.9
+        ]
+      }
+    },
+    "annihilator_leg_rh": {
+      "name": "annihilator_leg_rh",
+      "triangles": 312,
+      "non_manifold_edges": 0,
+      "volume": 2.82486,
+      "bounds_blender": {
+        "x": [
+          -4.4599,
+          -2.3428
+        ],
+        "y_north": [
+          2.3835,
+          4.3777
+        ],
+        "z_up": [
+          0.0,
+          2.9
+        ]
+      }
+    },
+    "annihilator_leg_lf_dmg": {
+      "name": "annihilator_leg_lf_dmg",
+      "triangles": 120,
+      "non_manifold_edges": 0,
+      "volume": 0.25648,
+      "bounds_blender": {
+        "x": [
+          2.0528,
+          2.8028
+        ],
+        "y_north": [
+          -1.5129,
+          -0.5305
+        ],
+        "z_up": [
+          2.09,
+          2.8005
+        ]
+      }
+    },
+    "annihilator_leg_rf_dmg": {
+      "name": "annihilator_leg_rf_dmg",
+      "triangles": 120,
+      "non_manifold_edges": 0,
+      "volume": 0.25648,
+      "bounds_blender": {
+        "x": [
+          -2.8028,
+          -2.0528
+        ],
+        "y_north": [
+          -1.5129,
+          -0.5305
+        ],
+        "z_up": [
+          2.09,
+          2.8005
+        ]
+      }
+    },
+    "annihilator_leg_lm_dmg": {
+      "name": "annihilator_leg_lm_dmg",
+      "triangles": 116,
+      "non_manifold_edges": 0,
+      "volume": 0.15393,
+      "bounds_blender": {
+        "x": [
+          2.6835,
+          3.46
+        ],
+        "y_north": [
+          0.025,
+          0.5665
+        ],
+        "z_up": [
+          1.61,
+          2.65
+        ]
+      }
+    },
+    "annihilator_leg_rm_dmg": {
+      "name": "annihilator_leg_rm_dmg",
+      "triangles": 116,
+      "non_manifold_edges": 0,
+      "volume": 0.15393,
+      "bounds_blender": {
+        "x": [
+          -3.46,
+          -2.6835
+        ],
+        "y_north": [
+          0.025,
+          0.5665
+        ],
+        "z_up": [
+          1.61,
+          2.65
+        ]
+      }
+    },
+    "annihilator_leg_lh_dmg": {
+      "name": "annihilator_leg_lh_dmg",
+      "triangles": 116,
+      "non_manifold_edges": 0,
+      "volume": 0.15393,
+      "bounds_blender": {
+        "x": [
+          2.6835,
+          3.3797
+        ],
+        "y_north": [
+          2.3835,
+          3.0821
+        ],
+        "z_up": [
+          1.86,
+          2.9
+        ]
+      }
+    },
+    "annihilator_leg_rh_dmg": {
+      "name": "annihilator_leg_rh_dmg",
+      "triangles": 116,
+      "non_manifold_edges": 0,
+      "volume": 0.15393,
+      "bounds_blender": {
+        "x": [
+          -3.3797,
+          -2.6835
+        ],
+        "y_north": [
+          2.3835,
+          3.0821
+        ],
+        "z_up": [
+          1.86,
+          2.9
+        ]
+      }
+    },
+    "annihilator_assembled": {
+      "name": "annihilator_assembled",
+      "triangles": 8620,
+      "non_manifold_edges": 0,
+      "volume": 86.24104,
+      "bounds_blender": {
+        "x": [
+          -4.74,
+          4.74
+        ],
+        "y_north": [
+          -4.7849,
+          4.75
+        ],
+        "z_up": [
+          0.0,
+          5.192
+        ]
+      }
+    },
+    "annihilator_corpse": {
+      "name": "annihilator_corpse",
+      "triangles": 5484,
+      "non_manifold_edges": 0,
+      "volume": 26.07918,
+      "bounds_blender": {
+        "x": [
+          -3.42,
+          3.42
+        ],
+        "y_north": [
+          -3.42,
+          3.42
+        ],
+        "z_up": [
+          0.0,
+          2.2558
+        ]
+      }
+    }
+  },
+  "live_triangles": 8620,
+  "world_dimensions": {
+    "width": 9.48,
+    "length": 9.5349,
+    "height": 5.192
+  },
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "body": "Models/annihilator_assembled.obj",
+  "mtl": "annihilator_assembled.mtl",
+  "parts": [],
+  "smoothShading": true,
+  "preview": {
+    "outline_mode": "isorim"
+  }
+}

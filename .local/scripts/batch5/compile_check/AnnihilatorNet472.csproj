@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- For a genuine .NET Framework RimWorld/IsoRim reference bundle only.
+       Installed Waylith 1.7/Api82 binaries target .NET10 and cannot be used. -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework><LangVersion>7.3</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <OutputPath>bin_net472/</OutputPath><DebugType>none</DebugType>
+    <ReferenceBundle Condition="'$(ReferenceBundle)' == ''">/mnt/h/Steam/steamapps/common/RimWorld</ReferenceBundle>
+    <IsoRimPath Condition="'$(IsoRimPath)' == ''">/mnt/h/Steam/steamapps/workshop/content/294100/3819577715/1.7/Assemblies/IsoRim.dll</IsoRimPath>
+    <HarmonyPath Condition="'$(HarmonyPath)' == ''">/mnt/h/Steam/steamapps/workshop/content/294100/2009463077/1.7/Assemblies/0Harmony.dll</HarmonyPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../AnnihilatorRender.cs" />
+    <Reference Include="Assembly-CSharp"><HintPath>$(ReferenceBundle)/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityStubs"><HintPath>$(ReferenceBundle)/UnityStubs.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="IsoRim"><HintPath>$(IsoRimPath)</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(HarmonyPath)</HintPath><Private>false</Private></Reference>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" />
+  </ItemGroup>
+</Project>

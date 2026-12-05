@@ -1,0 +1,74 @@
+{
+  "key": "exp_weapon_big_sniper",
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "exp_weapon_big_sniper_palette.mtl",
+  "body": "Models/exp_weapon_big_sniper.obj",
+  "parts": [],
+  "stats": [
+    {
+      "name": "exp_weapon_big_sniper",
+      "triangles": 336,
+      "non_manifold_edges": 0,
+      "volume": 0.01127,
+      "bounds_blender": {
+        "x": [
+          -0.565,
+          0.565
+        ],
+        "y_north": [
+          -0.037,
+          0.037
+        ],
+        "z_up": [
+          -0.1597,
+          0.1597
+        ]
+      },
+      "minimum_area": 4.861628985963762e-05
+    }
+  ],
+  "total_triangles": 336,
+  "bounds_blender": {
+    "x": [
+      -0.565,
+      0.565
+    ],
+    "y_north": [
+      -0.037,
+      0.037
+    ],
+    "z_up": [
+      -0.1597,
+      0.1597
+    ]
+  },
+  "thingDef": "BigSniper",
+  "defName": "R3D_GWD5_Exp10A_BigSniper",
+  "drawSize": 1,
+  "scale": 1,
+  "smoothShading": true,
+  "factionMaterials": [],
+  "outlineMinSize": 0.025,
+  "notes": [
+    "Centered drop: +X muzzle; layFlat=true. Exact mounted source geometry."
+  ],
+  "triangle_budget": 360,
+  "centered_weapon": true,
+  "preview": {
+    "outline_mode": "isorim",
+    "material_properties": {
+      "exp_weapon_big_sniper_visor": {
+        "Roughness": 0.24
+      },
+      "exp_weapon_big_sniper_cyan": {
+        "Roughness": 0.2
+      }
+    },
+    "head_target": [
+      0,
+      0.2,
+      0.11179
+    ],
+    "head_ortho_scale": 0.55
+  }
+}

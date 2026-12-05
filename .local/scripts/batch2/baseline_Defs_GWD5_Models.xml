@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_MarineLancer</defName>
+    <model>Models/marine_lancer_body.obj</model>
+    <mech>true</mech>
+    <factionMaterials>
+      <li>marine_lancer_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/marine_lancer_upper.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0.915, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/marine_lancer_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 1.26, 0)</pivot>
+        <parent>marine_lancer_upper</parent>
+      </li>
+      <li>
+        <model>Models/marine_lancer_weapon_charge.obj</model>
+        <motion>weapon</motion>
+        <pivot>(0.43, 1.04, 0.1)</pivot>
+        <parent>marine_lancer_upper</parent>
+        <weapon>Gun_MarineChargeLance</weapon>
+      </li>
+      <li>
+        <model>Models/marine_lancer_weapon_psy.obj</model>
+        <motion>weapon</motion>
+        <pivot>(0.43, 1.04, 0.1)</pivot>
+        <parent>marine_lancer_upper</parent>
+        <weapon>Gun_MarinePsyLance</weapon>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_ReconScyther</defName>
+    <model>Models/recon_scyther_body.obj</model>
+    <mech>true</mech>
+    <factionMaterials>
+      <li>recon_scyther_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/recon_scyther_upper.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0.915, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/recon_scyther_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 1.27, 0)</pivot>
+        <parent>recon_scyther_upper</parent>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_CentipedeSword</defName>
+    <model>Models/centipede_sword_anchor.obj</model>
+    <mech>true</mech>
+    <stride>0.7</stride>
+    <factionMaterials>
+      <li>centipede_faction</li>
+    </factionMaterials>
+    <mechParts>
+      <li>
+        <model>Models/centipede_sword_body.obj</model>
+        <motion>upper</motion>
+        <pivot>(0, 0, 0)</pivot>
+      </li>
+      <li>
+        <model>Models/centipede_sword_seg2.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0.505, 0.115)</pivot>
+        <parent>centipede_sword_body</parent>
+      </li>
+      <li>
+        <model>Models/centipede_sword_seg3.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0.467, -0.19)</pivot>
+        <parent>centipede_sword_body</parent>
+      </li>
+      <li>
+        <model>Models/centipede_sword_seg4.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0.429, -0.47)</pivot>
+        <parent>centipede_sword_body</parent>
+      </li>
+      <li>
+        <model>Models/centipede_sword_seg5.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0.39, -0.715)</pivot>
+        <parent>centipede_sword_body</parent>
+      </li>
+      <li>
+        <model>Models/centipede_sword_seg6.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0.435, -0.92)</pivot>
+        <parent>centipede_sword_body</parent>
+      </li>
+      <li>
+        <model>Models/centipede_sword_head.obj</model>
+        <motion>fixed</motion>
+        <pivot>(0, 0.6, 0.7)</pivot>
+        <parent>centipede_sword_body</parent>
+      </li>
+      <li>
+        <model>Models/centipede_sword_weapon.obj</model>
+        <motion>weapon</motion>
+        <pivot>(0.88, 0.63, 0.1)</pivot>
+        <parent>centipede_sword_body</parent>
+        <weapon>HeavyPlasmaSword</weapon>
+      </li>
+    </mechParts>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Gun_MarineChargeLance</defName>
+    <model>Models/weapon_marine_charge_lance.obj</model>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Gun_MarinePsyLance</defName>
+    <model>Models/weapon_marine_psy_lance.obj</model>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_HeavyPlasmaSword</defName>
+    <model>Models/weapon_heavy_plasma_sword.obj</model>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+  </IsoRim.ModelDef>
+</Defs>

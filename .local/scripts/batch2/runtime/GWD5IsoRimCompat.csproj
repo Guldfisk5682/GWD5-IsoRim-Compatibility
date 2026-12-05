@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings><Nullable>disable</Nullable>
+    <AssemblyName>GWD5IsoRimCompat</AssemblyName>
+    <OutputPath>../../../../1.7/Assemblies/</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DebugType>none</DebugType><GenerateDependencyFile>false</GenerateDependencyFile>
+    <Optimize>true</Optimize>
+    <RimWorldDir>/mnt/h/Steam/steamapps/common/RimWorld</RimWorldDir>
+    <IsoRimPath>/mnt/h/Steam/steamapps/workshop/content/294100/3819577715/1.7/Assemblies/IsoRim.dll</IsoRimPath>
+    <HarmonyPath>/mnt/h/Steam/steamapps/workshop/content/294100/2009463077/1.7/Assemblies/0Harmony.dll</HarmonyPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../batch1/runtime/MarineWeaponSelection.cs" Link="MarineWeaponSelection.cs" />
+    <Reference Include="Assembly-CSharp"><HintPath>$(RimWorldDir)/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityStubs"><HintPath>$(RimWorldDir)/UnityStubs.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="IsoRim"><HintPath>$(IsoRimPath)</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(HarmonyPath)</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

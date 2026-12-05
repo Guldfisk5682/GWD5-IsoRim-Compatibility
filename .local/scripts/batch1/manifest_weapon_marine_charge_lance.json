@@ -1,0 +1,57 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "marine_lancer.mtl",
+  "smoothShading": true,
+  "factionMaterials": [],
+  "body": "Models/weapon_marine_charge_lance.obj",
+  "parts": [],
+  "stats": [
+    {
+      "name": "weapon_marine_charge_lance",
+      "triangles": 672,
+      "non_manifold_edges": 0,
+      "volume": 0.0369,
+      "bounds_blender": {
+        "x": [
+          -0.6225,
+          0.6225
+        ],
+        "y_north": [
+          -0.055,
+          0.055
+        ],
+        "z_up": [
+          -0.285,
+          0.285
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "total_triangles": 672,
+  "bounds_blender": {
+    "x": [
+      -0.6225,
+      0.6225
+    ],
+    "y_north": [
+      -0.055,
+      0.055
+    ],
+    "z_up": [
+      -0.285,
+      0.285
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim",
+    "front_ortho_scale": 1.8,
+    "head_target": [
+      0,
+      0,
+      0
+    ],
+    "head_ortho_scale": 1.5
+  },
+  "centered_weapon": true
+}

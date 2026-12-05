@@ -1,0 +1,55 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "black_mech.mtl",
+  "body": "Models/weapon_needle_launcher_defence.obj",
+  "parts": [],
+  "smoothShading": true,
+  "stats": [
+    {
+      "name": "weapon_needle_launcher_defence",
+      "triangles": 132,
+      "non_manifold_edges": 0,
+      "volume": 0.00338,
+      "bounds_blender": {
+        "x": [
+          -0.29,
+          0.29
+        ],
+        "y_north": [
+          -0.049,
+          0.049
+        ],
+        "z_up": [
+          -0.062,
+          0.062
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "total_triangles": 132,
+  "bounds_blender": {
+    "x": [
+      -0.29,
+      0.29
+    ],
+    "y_north": [
+      -0.049,
+      0.049
+    ],
+    "z_up": [
+      -0.062,
+      0.062
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim",
+    "head_target": [
+      0,
+      0,
+      0
+    ],
+    "head_ortho_scale": 0.66
+  },
+  "centered_weapon": true
+}

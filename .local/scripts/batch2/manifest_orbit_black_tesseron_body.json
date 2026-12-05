@@ -1,0 +1,48 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models",
+  "mtl": "black_mech.mtl",
+  "body": "/home/txc_king/dev/GWD5-IsoRim-Compatability/.local/scripts/batch2/showcase_models/orbit_black_tesseron_body.obj",
+  "parts": [],
+  "smoothShading": true,
+  "total_triangles": 966,
+  "stats": [
+    {
+      "name": "orbit_black_tesseron_body",
+      "triangles": 966,
+      "non_manifold_edges": 0,
+      "volume": 0.05939,
+      "bounds_blender": {
+        "x": [
+          -0.3669,
+          0.3669
+        ],
+        "y_north": [
+          -0.4192,
+          0.3084
+        ],
+        "z_up": [
+          0.0348,
+          0.6944
+        ]
+      }
+    }
+  ],
+  "bounds_blender": {
+    "x": [
+      -0.3669,
+      0.3669
+    ],
+    "y_north": [
+      -0.4192,
+      0.3084
+    ],
+    "z_up": [
+      0.0348,
+      0.6944
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim"
+  },
+  "preview_only": true
+}

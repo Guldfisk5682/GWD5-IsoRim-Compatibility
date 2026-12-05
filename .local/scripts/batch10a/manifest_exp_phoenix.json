@@ -1,0 +1,201 @@
+{
+  "key": "exp_phoenix",
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "exp_phoenix_palette.mtl",
+  "body": "Models/exp_phoenix_base.obj",
+  "parts": [
+    {
+      "model": "Models/exp_phoenix_wheel.obj",
+      "motion": "wheel",
+      "pivot": [
+        0,
+        0.2552,
+        0.035
+      ],
+      "radius": 0.2552
+    },
+    {
+      "model": "Models/exp_phoenix_torso.obj",
+      "motion": "upper",
+      "pivot": [
+        0,
+        0.69,
+        0
+      ]
+    },
+    {
+      "model": "Models/exp_phoenix_head.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "exp_phoenix_torso"
+    },
+    {
+      "model": "Models/exp_phoenix_weapon.obj",
+      "motion": "weapon",
+      "pivot": [
+        0.43,
+        0.77,
+        0.15
+      ],
+      "parent": "exp_phoenix_torso",
+      "weapon": "DeathRays"
+    }
+  ],
+  "stats": [
+    {
+      "name": "exp_phoenix_base",
+      "triangles": 458,
+      "non_manifold_edges": 0,
+      "volume": 0.04469,
+      "bounds_blender": {
+        "x": [
+          -0.32,
+          0.32
+        ],
+        "y_north": [
+          -0.33,
+          0.3361
+        ],
+        "z_up": [
+          0.0372,
+          0.6525
+        ]
+      },
+      "minimum_area": 1.4509165339404717e-05
+    },
+    {
+      "name": "exp_phoenix_wheel",
+      "triangles": 160,
+      "non_manifold_edges": 0,
+      "volume": 0.0633,
+      "bounds_blender": {
+        "x": [
+          -0.2552,
+          0.2552
+        ],
+        "y_north": [
+          -0.2204,
+          0.29
+        ],
+        "z_up": [
+          0.0,
+          0.5104
+        ]
+      },
+      "minimum_area": 0.003229547059163451
+    },
+    {
+      "name": "exp_phoenix_torso",
+      "triangles": 1886,
+      "non_manifold_edges": 0,
+      "volume": 0.07076,
+      "bounds_blender": {
+        "x": [
+          -0.4628,
+          0.4628
+        ],
+        "y_north": [
+          -0.318,
+          0.25
+        ],
+        "z_up": [
+          0.66,
+          1.62
+        ]
+      },
+      "minimum_area": 1.0502428267500363e-05
+    },
+    {
+      "name": "exp_phoenix_head",
+      "triangles": 746,
+      "non_manifold_edges": 0,
+      "volume": 0.05556,
+      "bounds_blender": {
+        "x": [
+          -0.188,
+          0.188
+        ],
+        "y_north": [
+          -0.24,
+          0.44
+        ],
+        "z_up": [
+          0.8168,
+          1.605
+        ]
+      },
+      "minimum_area": 1.2833675100409891e-05
+    },
+    {
+      "name": "exp_phoenix_weapon",
+      "triangles": 280,
+      "non_manifold_edges": 0,
+      "volume": 0.01712,
+      "bounds_blender": {
+        "x": [
+          0.3707,
+          0.4893
+        ],
+        "y_north": [
+          -0.1152,
+          0.4386
+        ],
+        "z_up": [
+          0.6296,
+          0.97
+        ]
+      },
+      "minimum_area": 0.00011025336425518617
+    }
+  ],
+  "total_triangles": 3530,
+  "bounds_blender": {
+    "x": [
+      -0.4628,
+      0.4893
+    ],
+    "y_north": [
+      -0.33,
+      0.44
+    ],
+    "z_up": [
+      0.0,
+      1.62
+    ]
+  },
+  "thingDef": "Mech_PhoenixTesseron",
+  "defName": "R3D_GWD5_Exp10A_Mech_PhoenixTesseron",
+  "drawSize": 2,
+  "scale": 1,
+  "smoothShading": true,
+  "factionMaterials": [
+    "exp_phoenix_faction"
+  ],
+  "outlineMinSize": 0.025,
+  "notes": [
+    "Thick squat waist column, deepened chest/shoulders, forward-canted dark neck bridging directly into lowered phoenix head."
+  ],
+  "triangle_budget": 3900,
+  "centered_weapon": false,
+  "preview": {
+    "outline_mode": "isorim",
+    "material_properties": {
+      "exp_phoenix_visor": {
+        "Roughness": 0.24
+      },
+      "exp_phoenix_cyan": {
+        "Roughness": 0.2
+      }
+    },
+    "head_target": [
+      0,
+      0.2,
+      1.134
+    ],
+    "head_ortho_scale": 0.81
+  }
+}

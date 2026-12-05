@@ -1,0 +1,133 @@
+{
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "black_mech.mtl",
+  "body": "Models/black_apocriton_body.obj",
+  "parts": [
+    {
+      "model": "Models/black_apocriton_upper.obj",
+      "motion": "upper",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "model": "Models/black_apocriton_cane.obj",
+      "motion": "fixed",
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "parent": "black_apocriton_upper"
+    }
+  ],
+  "smoothShading": true,
+  "stats": [
+    {
+      "name": "black_apocriton_body",
+      "triangles": 12,
+      "non_manifold_edges": 0,
+      "volume": 3e-05,
+      "bounds_blender": {
+        "x": [
+          -0.015,
+          0.015
+        ],
+        "y_north": [
+          -0.065,
+          -0.035
+        ],
+        "z_up": [
+          0.985,
+          1.015
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_apocriton_upper",
+      "triangles": 4434,
+      "non_manifold_edges": 0,
+      "volume": 0.45692,
+      "bounds_blender": {
+        "x": [
+          -0.6705,
+          0.6705
+        ],
+        "y_north": [
+          -0.5751,
+          0.7292
+        ],
+        "z_up": [
+          0.04,
+          1.9916
+        ]
+      },
+      "zero_area_faces": 0
+    },
+    {
+      "name": "black_apocriton_cane",
+      "triangles": 264,
+      "non_manifold_edges": 0,
+      "volume": 0.00097,
+      "bounds_blender": {
+        "x": [
+          0.4531,
+          0.6349
+        ],
+        "y_north": [
+          0.0731,
+          0.5834
+        ],
+        "z_up": [
+          0.3314,
+          1.0951
+        ]
+      },
+      "zero_area_faces": 0
+    }
+  ],
+  "total_triangles": 4710,
+  "bounds_blender": {
+    "x": [
+      -0.6705,
+      0.6705
+    ],
+    "y_north": [
+      -0.5751,
+      0.7292
+    ],
+    "z_up": [
+      0.04,
+      1.9916
+    ]
+  },
+  "preview": {
+    "outline_mode": "isorim",
+    "head_target": [
+      0,
+      0.34,
+      1.73
+    ],
+    "head_ortho_scale": 1.02
+  },
+  "defName": "R3D_GWD5_BlackApocriton",
+  "thingDef": "Mech_BlackApocriton",
+  "drawSize": 3.0,
+  "chassis_source": "/home/txc_king/dev/MechModel/.local/scripts",
+  "fixed_noir_colors": true,
+  "age_stage": "Cutout, no mask",
+  "waist_clearance": "Closed horizontal seam; full yaw checked on exported OBJ",
+  "revision": "batch2_v3",
+  "hat_center_blender": [
+    0.0,
+    0.36000001430511475,
+    1.815000057220459
+  ],
+  "hat_forward_translation": 0.22,
+  "hat_seat_drop": 0.02,
+  "native_cane_node_hidden": true,
+  "cane_mode": "3D diagonal waist mount; native throw/fade node is skipped by IsoRim"
+}

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_Exostrider</defName>
+    <model>Models/exostrider_hull.obj</model>
+    <scale>1</scale>
+    <builtFor>(9, 9)</builtFor>
+    <ignoreRotation>true</ignoreRotation>
+    <topModel>Models/exostrider_cannon_main.obj</topModel>
+    <topHeight>4.64</topHeight>
+    <byState>
+      <li>
+        <state>gwd5_exostrider_wounded</state>
+        <model>Models/exostrider_hull_wounded.obj</model>
+      </li>
+    </byState>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_ExostriderMain</defName>
+    <model>Models/exostrider_cannon_main.obj</model>
+    <scale>1</scale>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+    <overArt>true</overArt>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_ExostriderSub</defName>
+    <model>Models/exostrider_cannon_sub.obj</model>
+    <scale>1</scale>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+    <overArt>true</overArt>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_ExostriderCharge</defName>
+    <model>Models/exostrider_cannon_charge.obj</model>
+    <scale>1</scale>
+    <rotation>-18</rotation>
+    <layFlat>true</layFlat>
+    <overArt>true</overArt>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PuzzlePillarTrue</defName>
+    <model>Models/bldg_gwd5_puzzle_pillar.obj</model>
+    <scale>1</scale>
+    <builtFor>(1, 1)</builtFor>
+    <ignoreRotation>true</ignoreRotation>
+    <byState>
+      <li>
+        <state>gwd5_puzzle_lit</state>
+        <model>Models/bldg_gwd5_puzzle_pillar_lit.obj</model>
+      </li>
+    </byState>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PuzzlePillarFalse</defName>
+    <model>Models/bldg_gwd5_puzzle_pillar.obj</model>
+    <scale>1</scale>
+    <builtFor>(1, 1)</builtFor>
+    <ignoreRotation>true</ignoreRotation>
+    <byState>
+      <li>
+        <state>gwd5_puzzle_lit</state>
+        <model>Models/bldg_gwd5_puzzle_pillar_lit.obj</model>
+      </li>
+    </byState>
+  </IsoRim.ModelDef>
+  <IsoRim.ModelDef>
+    <defName>R3D_GWD5_PuzzlePillarCenter</defName>
+    <model>Models/bldg_gwd5_puzzle_pillar_lit.obj</model>
+    <scale>1</scale>
+    <builtFor>(1, 1)</builtFor>
+    <ignoreRotation>true</ignoreRotation>
+    <byState>
+      <li>
+        <state>gwd5_puzzle_lit</state>
+        <model>Models/bldg_gwd5_puzzle_pillar_lit.obj</model>
+      </li>
+    </byState>
+  </IsoRim.ModelDef>
+</Defs>

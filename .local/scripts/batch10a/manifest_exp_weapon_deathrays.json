@@ -1,0 +1,74 @@
+{
+  "key": "exp_weapon_deathrays",
+  "model_dir": "/home/txc_king/dev/GWD5-IsoRim-Compatability/Models",
+  "mtl": "exp_weapon_deathrays_palette.mtl",
+  "body": "Models/exp_weapon_deathrays.obj",
+  "parts": [],
+  "stats": [
+    {
+      "name": "exp_weapon_deathrays",
+      "triangles": 280,
+      "non_manifold_edges": 0,
+      "volume": 0.03607,
+      "bounds_blender": {
+        "x": [
+          -0.355,
+          0.355
+        ],
+        "y_north": [
+          -0.076,
+          0.076
+        ],
+        "z_up": [
+          -0.2182,
+          0.2182
+        ]
+      },
+      "minimum_area": 0.00018121846369467676
+    }
+  ],
+  "total_triangles": 280,
+  "bounds_blender": {
+    "x": [
+      -0.355,
+      0.355
+    ],
+    "y_north": [
+      -0.076,
+      0.076
+    ],
+    "z_up": [
+      -0.2182,
+      0.2182
+    ]
+  },
+  "thingDef": "DeathRays",
+  "defName": "R3D_GWD5_Exp10A_DeathRays",
+  "drawSize": 1,
+  "scale": 1,
+  "smoothShading": true,
+  "factionMaterials": [],
+  "outlineMinSize": 0.025,
+  "notes": [
+    "Centered drop: +X muzzle; layFlat=true. Exact mounted source geometry."
+  ],
+  "triangle_budget": 360,
+  "centered_weapon": true,
+  "preview": {
+    "outline_mode": "isorim",
+    "material_properties": {
+      "exp_weapon_deathrays_visor": {
+        "Roughness": 0.24
+      },
+      "exp_weapon_deathrays_cyan": {
+        "Roughness": 0.2
+      }
+    },
+    "head_target": [
+      0,
+      0.2,
+      0.15274
+    ],
+    "head_ortho_scale": 0.55
+  }
+}
